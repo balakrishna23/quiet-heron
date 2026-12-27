@@ -5,6 +5,9 @@ round,coin,bot,side,seen,price,spent,chance,delay,mark,profit
 28 Dec 00:00,sol,instant,up,0.4,0.403,20.0,0.4538,0.0219,waiting,0.0
 28 Dec 00:00,sol,fast,up,0.4,0.403,20.0,0.4538,0.2588,waiting,0.0
 28 Dec 00:00,sol,late,up,0.4,0.4,20.0,0.4538,1.0039,waiting,0.0
+28 Dec 00:00,hype,instant,up,0.22,0.2258,2.71,0.2749,0.0286,waiting,0.0
+28 Dec 00:00,hype,fast,up,0.22,0.2012,20.0,0.2749,0.2626,waiting,0.0
+28 Dec 00:00,hype,late,up,0.22,0.2155,5.7901,0.2749,1.0051,waiting,0.0
 28 Dec 00:00,eth,instant,up,0.38,0.38,20.0,0.4403,0.0158,waiting,0.0
 28 Dec 00:00,doge,instant,down,0.33,0.3375,6.75,0.3889,0.0165,waiting,0.0
 28 Dec 00:00,doge,fast,down,0.33,0.34,5.1,0.3889,0.2566,waiting,0.0

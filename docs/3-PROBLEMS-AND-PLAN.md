@@ -73,7 +73,7 @@ Changes to know about:
 
 ## Leaked secrets
 
-These are in the old repo's GitHub history (not in `polymarket-lab`, which starts clean), so removing the lines does not make them safe. Anyone with access to the repo can read them. No money should be put in either wallet.
+These are in the old repo's GitHub history (not in `quiet-heron`, which starts clean), so removing the lines does not make them safe. Anyone with access to the repo can read them. No money should be put in either wallet.
 
 | Secret | Where | Proper fix |
 |---|---|---|

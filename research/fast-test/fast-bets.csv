@@ -5,6 +5,7 @@ round,coin,bot,side,seen,price,spent,chance,delay,mark,profit
 28 Dec 00:00,sol,formula,up,0.12,0.1251,11.3775,0.2123,0.1531,waiting,0.0
 28 Dec 00:00,hype,toss,down,0.3,0.31,9.3,0.5,0.1875,waiting,0.0
 28 Dec 00:00,eth,toss,up,0.6,0.6055,20.0,0.5,0.1778,waiting,0.0
+28 Dec 00:00,eth,formula,up,0.25,0.255,15.3,0.3814,0.1501,waiting,0.0
 28 Dec 00:00,doge,toss,down,0.35,0.3568,16.77,0.5,0.196,waiting,0.0
 28 Dec 00:00,btc,toss,up,0.53,0.53,20.0,0.5,0.1778,waiting,0.0
 28 Dec 00:00,btc,formula,up,0.21,0.21,20.0,0.2957,0.144,waiting,0.0

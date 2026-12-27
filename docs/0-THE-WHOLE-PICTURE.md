@@ -38,7 +38,7 @@ All of it uses pretend money and public prices. No wallet, login or order code.
 | `research/` | Every idea tested: plan, scripts, result. Start with `research/README.md` |
 | `polymarket/` | The project's code from GitHub. Older bots at the top, newer engine in `polymarket/polymarket/`. Our fixes are listed in [CHANGES.md](../CHANGES.md) |
 | `telegram/` | Optional phone chat, not connected |
-| `tools/` | Updates the private GitHub copy, `balakrishna23/polymarket-lab` |
+| `tools/` | Updates the public GitHub copy, `balakrishna23/quiet-heron` |
 | `.claude/skills/` | Skills used for checking tests |
 | `%LOCALAPPDATA%\polymarket-tracker\` | The permanent records (about 0.8 GB): `live.db`, `fast.db`, `stream.db`, the lesson book, logs, and the Python the bots use. **Do not delete** |
 

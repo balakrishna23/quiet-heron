@@ -9,8 +9,8 @@ The history starts with the old project, so GitHub can show every changed line:
 
 | Compare | Link |
 |---|---|
-| Changes to the old code only | [old-project...code-fixes](https://github.com/balakrishna23/polymarket-lab/compare/old-project...code-fixes) |
-| Everything | [old-project...main](https://github.com/balakrishna23/polymarket-lab/compare/old-project...main) |
+| Changes to the old code only | [old-project...code-fixes](https://github.com/balakrishna23/quiet-heron/compare/old-project...code-fixes) |
+| Everything | [old-project...main](https://github.com/balakrishna23/quiet-heron/compare/old-project...main) |
 
 ## At a glance
 

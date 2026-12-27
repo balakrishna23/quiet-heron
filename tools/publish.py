@@ -1,10 +1,10 @@
-"""Updates the private GitHub copy from this folder.   python tools/publish.py "what changed"
+"""Updates the public GitHub copy from this folder.   python tools/publish.py "what changed"
 It copies the project into a temporary clone, checks it for keys and passwords, and only then commits and pushes.
 Bets, logs and live web pages that change every few minutes are left out. The old repo is never touched."""
 import pathlib, re, shutil, subprocess, sys, tempfile
 
 HERE = pathlib.Path(__file__).resolve().parents[1]
-REPO = "balakrishna23/polymarket-lab"
+REPO = "balakrishna23/quiet-heron"
 OLD, ENGINE = HERE / "polymarket", HERE / "polymarket" / "polymarket"
 OURS = ["README.md", "CHANGES.md", ".gitignore", ".gitattributes", "requirements-engine.txt", "docs", "research", "telegram", "tools", ".claude/skills"]
 SKIP = re.compile(r"__pycache__|\.pytest_cache|\.pyc$|research/(live|fast)-test/[^/]*\.html$|tracker/log\.txt$|\.part$|\.tmp$")
@@ -72,7 +72,7 @@ def clear(out):
 
 
 def main():
-    out = pathlib.Path(tempfile.mkdtemp(prefix="polymarket-lab-")) / "repo"
+    out = pathlib.Path(tempfile.mkdtemp(prefix="quiet-heron-")) / "repo"
     subprocess.run(["gh", "repo", "clone", REPO, str(out), "--", "-q"], check=True)
     git(out, "config", "user.name", "balakrishna23")
     git(out, "config", "user.email", "201692132+balakrishna23@users.noreply.github.com")     # keeps the real address private

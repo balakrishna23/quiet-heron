@@ -26,7 +26,7 @@ Set up on 27 December 2026.
 | `telegram/` | Optional phone chat, not connected |
 | `tools/` | Updates the GitHub copy, after checking it for keys and passwords |
 
-**Two copies.** The private GitHub repo `balakrishna23/polymarket-lab` is the clean copy. The working folder on the PC is where the bots run; inside it, `polymarket/` still points to the old repo, with our fixes on a local branch called `safety-fixes`. Nothing was pushed to the old repo.
+**Two copies.** The public GitHub repo `balakrishna23/quiet-heron` is the clean copy. The working folder on the PC is where the bots run; inside it, `polymarket/` still points to the old repo, with our fixes on a local branch called `safety-fixes`. Nothing was pushed to the old repo.
 
 To update GitHub after changes: `python tools/publish.py "what changed"`.
 
