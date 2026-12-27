@@ -1,0 +1,10 @@
+blocks 1382, purchases 1,365,952
+all months           frozen rule, no learning    +2.0% +/- 4.5 per dollar, spent $  174,745, profit $  +3,466  not proven
+all months           C our rule + learning       +2.7% +/- 4.0 per dollar, spent $  154,069, profit $  +4,107  not proven
+all months           B trees                     -6.2% +/- 6.4 per dollar, spent $  156,062, profit $  -9,657  not proven
+Jan 2025-Apr 2026    frozen rule, no learning    -1.0% +/- 3.9 per dollar, spent $   98,208, profit $    -979  not proven
+Jan 2025-Apr 2026    C our rule + learning       +1.0% +/- 4.2 per dollar, spent $   88,020, profit $    +903  not proven
+Jan 2025-Apr 2026    B trees                     -7.6% +/- 7.2 per dollar, spent $  116,733, profit $  -8,863  not proven
+May-Oct 2026 (fair)  frozen rule, no learning    +5.8% +/- 5.9 per dollar, spent $   76,537, profit $  +4,445  not proven
+May-Oct 2026 (fair)  C our rule + learning       +4.9% +/- 6.2 per dollar, spent $   66,048, profit $  +3,204  not proven
+May-Oct 2026 (fair)  B trees                     -2.0% +/- 9.5 per dollar, spent $   39,330, profit $    -794  not proven

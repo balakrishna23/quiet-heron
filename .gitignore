@@ -1,0 +1,27 @@
+# Databases, logs and big data stay on the PC
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.parquet
+*.npy
+*.jsonl
+research/slow-market-test/tracker/log.txt
+
+# Live pages, rewritten every minute
+research/live-test/*.html
+research/fast-test/*.html
+
+# Keys and passwords
+.env
+.env.*
+.rh_env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/

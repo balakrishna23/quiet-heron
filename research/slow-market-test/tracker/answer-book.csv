@@ -1,0 +1,825 @@
+﻿bot,group,m,question,bought,ends,price,chance,model,spent,answer,mark,profit,first_recorded,answered_on,times_corrected
+learner,warm-up,6702897,"Will there be exactly 2 government shutdowns by December 31, 2027?",2026-11-06,2028-01-01,0.69,0.7299,warm-up 2026-11-04,37.23,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6684985,Will Vitality Win the PGL Major Singapore 2026?,2026-11-07,2026-12-15,0.74,0.7862,warm-up 2026-11-04,100.0,No,right,33.84,2026-12-27,2026-12-27,0
+learner,warm-up,6702803,255-259 votes for Hakeem Jeffries to be Speaker on first ballot?,2026-11-07,2027-01-04,0.69,0.7308,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6736295,Will Glenn Jacobs be the next to hold Blackburn's Senate seat by March 31?,2026-11-07,2027-04-01,0.6,0.6446,warm-up 2026-11-04,30.43,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763493,Will Angie Craig be the next to hold Klobuchar's Senate seat by March 31?,2026-11-08,2027-04-01,0.71,0.7485,warm-up 2026-11-04,7.9,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763494,Will Kelly Morrison be the next to hold Klobuchar's Senate seat by March 31?,2026-11-08,2027-04-01,0.52,0.5514,warm-up 2026-11-04,10.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763552,Will Raphaël Glucksmann receive between 10% and 13% of the vote in the first round of the 2027 French presidential election?,2026-11-08,2027-04-18,0.71,0.7476,warm-up 2026-11-04,10.26,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763590,Will 13 or more candidates appear on the first-round ballot of the 2027 French presidential election?,2026-11-09,2027-04-18,0.65,0.6915,warm-up 2026-11-04,24.46,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763845,Will Pete Hegseth be the next to leave the Trump Cabinet before 2029?,2026-11-09,2029-01-01,0.74,0.7898,warm-up 2026-11-04,100.0,No,right,33.84,2026-12-27,2026-12-27,0
+learner,warm-up,6764587,Will 215-219 House members vote to impeach Hegseth by December 31?,2026-11-09,2027-01-01,0.65,0.6889,warm-up 2026-11-04,52.22,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6765361,Will no second mandate to form a government be given after the 2026 Israeli election?,2026-11-09,2027-01-01,0.54,0.5816,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6702800,244 or fewer votes for Hakeem Jeffries to be Speaker on first ballot?,2026-11-10,2027-01-04,0.72,0.7594,warm-up 2026-11-04,43.23,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6733178,Will Ricardo Estigarribia win the 2028 Paraguay presidential election?,2026-11-10,2028-05-01,0.65,0.6995,warm-up 2026-11-04,9.75,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6661900,"Will Congress override 0 Trump vetoes by December 31, 2027?",2026-11-11,2028-01-01,0.53,0.5616,warm-up 2026-11-04,8.36,No,right,7.22,2026-12-27,2026-12-27,0
+learner,warm-up,6763549,Will Jean-Luc Mélenchon receive 24% or more of the vote in the first round of the 2027 French presidential election?,2026-11-11,2027-04-18,0.72,0.758,warm-up 2026-11-04,14.42,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6765341,Will Benjamin Netanyahu receive the second mandate to form a government after the 2026 Israeli election?,2026-11-11,2027-01-01,0.57,0.6135,warm-up 2026-11-04,79.48,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6919849,Will Ian Buck be the next CEO of NVIDIA?,2026-11-11,2029-01-01,0.67,0.7089,warm-up 2026-11-04,100.0,No,right,47.6,2026-12-27,2026-12-27,0
+learner,warm-up,6763848,Will Howard Lutnick be the next to leave the Trump Cabinet before 2029?,2026-11-12,2029-01-01,0.73,0.7806,warm-up 2026-11-04,100.0,No,right,35.64,2026-12-27,2026-12-27,0
+learner,warm-up,6919718,Will Nikolas Ferreira be the next President of Brazil's Chamber of Deputies?,2026-11-12,2027-03-01,0.591,0.6273,warm-up 2026-11-04,2.96,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6920592,Will the Gatorade shower at Super Bowl LXI be green/yellow?,2026-11-13,2027-02-15,0.72,0.759,warm-up 2026-11-04,6.3,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6920968,Will the cure (Olivia Rodrigo) win Best Pop Solo Performance at the 69th Annual GRAMMY Awards?,2026-11-13,2027-02-07,0.73,0.7764,warm-up 2026-11-04,10.95,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6973488,Will the Republicans win Wisconsin in the 2028 Presidential Election?,2026-11-13,2028-11-08,0.59,0.6234,warm-up 2026-11-04,56.09,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6976744,Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be below $4T at the end of 2026?,2026-11-13,2027-01-01,0.59,0.6031,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6977293,Will Kyle Davis come in third-place on The Voice season 30?,2026-11-13,2026-12-15,0.73,0.7703,warm-up 2026-11-04,7.25,Yes,wrong,-7.35,2026-12-27,2026-12-27,0
+learner,warm-up,6977299,Will Connor Closs come in third-place on The Voice season 30?,2026-11-13,2026-12-15,0.74,0.7798,warm-up 2026-11-04,7.39,No,right,2.5,2026-12-27,2026-12-27,0
+learner,warm-up,6977315,Will Ferryn & Brinkley come in third-place on The Voice season 30?,2026-11-13,2026-12-15,0.59,0.6308,warm-up 2026-11-04,0.08,No,right,0.05,2026-12-27,2026-12-27,0
+learner,warm-up,6996643,Will BERNARR. - Durand Bernarr win Best Progressive R&B Album at the 69th Annual GRAMMY Awards?,2026-11-13,2027-02-07,0.72,0.7673,warm-up 2026-11-04,10.8,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6996654,Will PHOLKS - Leon Thomas win Best Progressive R&B Album at the 69th Annual GRAMMY Awards?,2026-11-13,2027-02-07,0.72,0.7673,warm-up 2026-11-04,7.2,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6920601,Will the 2027 Big Game national anthem last between 110 and 120 seconds?,2026-11-14,2027-02-15,0.57,0.609,warm-up 2026-11-04,5.7,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6947989,Will the Democrats win the Mississippi governor race in 2027?,2026-11-14,2027-11-03,0.57,0.6006,warm-up 2026-11-04,76.28,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6977298,Will Joe Henley win The Voice: Season 30?,2026-11-14,2026-12-15,0.53,0.5662,warm-up 2026-11-04,4.37,Yes,wrong,-4.47,2026-12-27,2026-12-27,0
+learner,warm-up,6989498,Will NVIDIA's next CEO be an internal candidate?,2026-11-14,2029-01-01,0.57,0.5866,warm-up 2026-11-04,8.48,No,right,6.21,2026-12-27,2026-12-27,0
+learner,warm-up,6997024,Will Brightside - Ziggy Marley win Best Reggae Album at the 69th Annual GRAMMY Awards?,2026-11-14,2027-02-07,0.72,0.7667,warm-up 2026-11-04,3.62,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6997098,Will Porcelana - Rosalia win Best Global Music Performance at the 69th Annual GRAMMY Awards?,2026-11-14,2027-02-07,0.53,0.5732,warm-up 2026-11-04,1.6,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6997375,Will La Perla - Rosalia & Yahritza Y Su Esencia win Best Latin Song at the 69th Annual GRAMMY Awards?,2026-11-14,2027-02-07,0.57,0.6142,warm-up 2026-11-04,12.82,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6999516,Will 4 Jensen Huang affairs be reported by December 31?,2026-11-14,2027-01-01,0.74,0.7748,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6999588,Will Jensen Huang join SpaceX next?,2026-11-14,2028-01-01,0.71,0.7586,warm-up 2026-11-04,1.73,No,right,0.68,2026-12-27,2026-12-27,0
+learner,warm-up,7000401,Will UK GDP growth in Q4 2026 be between 0.2% and 0.3%?,2026-11-14,2027-02-12,0.56,0.5764,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6919851,Will Rene Haas be the next CEO of NVIDIA?,2026-11-15,2029-01-01,0.748,0.784,warm-up 2026-11-04,100.0,No,right,32.43,2026-12-27,2026-12-27,0
+learner,warm-up,6992354,"Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?",2026-11-15,2028-01-01,0.6,0.6546,warm-up 2026-11-04,18.03,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6999601,Will Jensen Huang found a new company next?,2026-11-15,2028-01-01,0.72,0.7529,warm-up 2026-11-04,100.0,No,right,37.49,2026-12-27,2026-12-27,0
+learner,warm-up,7029461,Will the next Gemini model family be named Gemini Krypton?,2026-11-15,2027-01-01,0.59,0.6062,warm-up 2026-11-04,100.0,No,right,67.44,2026-12-27,2026-12-27,0
+learner,warm-up,7032227,Will Anthropic open between $90 and $100 on its first trading day?,2026-11-15,2028-01-01,0.59,0.6334,warm-up 2026-11-04,60.9,No,right,41.07,2026-12-27,2026-12-27,0
+learner,warm-up,7027911,Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?,2026-11-16,2027-03-17,0.68,0.7041,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7028098,Will the US rank 19th or higher in the World Happiness Report 2027?,2026-11-16,2027-04-01,0.55,0.5854,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7029348,Will Strait of Hormuz traffic not return to normal in 2027?,2026-11-16,2028-01-01,0.62,0.6683,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6920591,Will the Gatorade shower at Super Bowl LXI be orange?,2026-11-17,2027-02-15,0.73,0.7682,warm-up 2026-11-04,3.65,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6996275,Will Anthropic's IPO price be between $76.00 and $78.00?,2026-11-17,2028-01-01,0.74,0.7685,warm-up 2026-11-04,43.87,No,right,14.84,2026-12-27,2026-12-27,0
+learner,warm-up,6998119,Will Urmas Reinsalu be the next Prime Minister of Estonia?,2026-11-17,2027-03-08,0.62,0.6598,warm-up 2026-11-04,58.72,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6998120,Will Mihhail Kõlvart be the next Prime Minister of Estonia?,2026-11-17,2027-03-08,0.72,0.7591,warm-up 2026-11-04,40.68,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6999515,Will 3 Jensen Huang affairs be reported by December 31?,2026-11-17,2027-01-01,0.5,0.5256,warm-up 2026-11-04,100.0,No,right,97.5,2026-12-27,2026-12-27,0
+learner,warm-up,6999602,"Will Jensen Huang not join any company by December 31, 2027?",2026-11-17,2028-01-01,0.63,0.6624,warm-up 2026-11-04,57.5,No,right,32.71,2026-12-27,2026-12-27,0
+learner,warm-up,7000403,Will UK GDP growth in Q4 2026 be between 0.4% and 0.5%?,2026-11-17,2027-02-12,0.71,0.7335,warm-up 2026-11-04,0.89,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7004259,Will Sweet Nuthins - Kehlani feat. Leon Thomas win Best R&B Collaboration or Duo/Group Performance at the 69th Annual GRAMMY Awards?,2026-11-17,2027-02-07,0.64,0.6851,warm-up 2026-11-04,6.98,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7028077,Will Iceland be 2nd in the World Happiness Report 2027?,2026-11-17,2027-04-01,0.69,0.7318,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6702802,250-254 votes for Hakeem Jeffries to be Speaker on first ballot?,2026-11-18,2027-01-04,0.56,0.5962,warm-up 2026-11-04,39.3,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763548,Will Jean-Luc Mélenchon receive between 21% and 24% of the vote in the first round of the 2027 French presidential election?,2026-11-18,2027-04-18,0.68,0.7188,warm-up 2026-11-04,38.37,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6999656,Will Anthropic stock rise between 20% and 30% on IPO day?,2026-11-18,2028-01-01,0.73,0.7573,warm-up 2026-11-04,48.05,No,right,17.12,2026-12-27,2026-12-27,0
+learner,warm-up,6999657,Will Anthropic stock rise between 30% and 50% on IPO day?,2026-11-18,2028-01-01,0.706,0.7337,warm-up 2026-11-04,100.0,No,right,40.17,2026-12-27,2026-12-27,0
+learner,warm-up,6999663,Will Anthropic close between $90 and $100 on its first trading day?,2026-11-18,2028-01-01,0.74,0.7814,warm-up 2026-11-04,100.0,Yes,wrong,-101.3,2026-12-27,2026-12-27,0
+learner,warm-up,7098986,39 or more votes for Chuck Schumer for Senate Democratic Leader?,2026-11-18,2029-01-04,0.57,0.6136,warm-up 2026-11-04,55.96,No,right,41.01,2026-12-27,2026-12-27,0
+learner,warm-up,7104580,Will Mexico GDP growth in Q4 2026 be between 1.5% and 2.0%?,2026-11-18,2027-01-29,0.68,0.7039,warm-up 2026-11-04,32.66,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7105278,Will Germany GDP growth in Q4 2026 be between 1.6% and 1.8%?,2026-11-18,2027-01-31,0.73,0.7523,warm-up 2026-11-04,17.56,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7105338,Will Eurozone GDP growth in Q4 2026 be between 0.8% and 1.1%?,2026-11-18,2027-01-31,0.74,0.7631,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7105339,Will Eurozone GDP growth in Q4 2026 be between 1.2% and 1.5%?,2026-11-18,2027-01-31,0.64,0.6617,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7107380,David Lisnard French presidential odds runner-up on December 31?,2026-11-18,2026-12-31,0.5,0.5273,warm-up 2026-11-04,93.41,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6976743,Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be above $4T at the end of 2026?,2026-11-19,2027-01-01,0.59,0.6023,warm-up 2026-11-04,91.33,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6986407,Will the South African Reserve Bank decrease the repo rate by 50+ bps at the May meeting?,2026-11-19,2027-05-27,0.69,0.7126,warm-up 2026-11-04,3.45,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6998126,Will Jonatan Vseviov be the next Prime Minister of Estonia?,2026-11-19,2027-03-08,0.66,0.7004,warm-up 2026-11-04,0.82,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7104764,JD Vance 2028 presidential odds leader on December 31?,2026-11-19,2026-12-31,0.71,0.7478,warm-up 2026-11-04,58.23,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6986409,Will the South African Reserve Bank make no change to the repo rate at the May meeting?,2026-11-20,2027-05-27,0.59,0.6079,warm-up 2026-11-04,3.36,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7002569,Will The Pitt win Best Television Series – Drama at the 84th Golden Globes?,2026-11-20,2027-01-11,0.59,0.6286,warm-up 2026-11-04,35.97,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151869,Will Jon Ossoff not announce a run for the Democratic nomination before 2028?,2026-11-20,2028-11-08,0.57,0.6081,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151882,Will Alexandria Ocasio-Cortez not announce a run for the Democratic nomination before 2028?,2026-11-20,2028-11-08,0.54,0.5758,warm-up 2026-11-04,0.25,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151883,Will Alexandria Ocasio-Cortez run but lose the 2028 Democratic nomination?,2026-11-20,2028-11-08,0.74,0.7787,warm-up 2026-11-04,86.17,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151888,Will Marco Rubio win the Republican nomination but lose the 2028 election?,2026-11-20,2028-11-08,0.69,0.7304,warm-up 2026-11-04,1.72,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151893,Will Ron DeSantis not announce a run for the Republican nomination before 2028?,2026-11-20,2028-11-08,0.6,0.6398,warm-up 2026-11-04,3.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151902,Will Kamala Harris run but lose the 2028 Democratic nomination?,2026-11-20,2028-11-08,0.56,0.5974,warm-up 2026-11-04,41.73,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151906,Will Josh Shapiro not announce a run for the Democratic nomination before 2028?,2026-11-20,2028-11-08,0.74,0.7787,warm-up 2026-11-04,48.29,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7107381,Jean-Luc Mélenchon French presidential odds runner-up on December 31?,2026-11-21,2026-12-31,0.71,0.7466,warm-up 2026-11-04,2.66,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7128907,Will the 2026-27 Arctic sea ice max be between 14.2m and 14.5m sq km?,2026-11-21,2027-04-02,0.72,0.7563,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7150916,Will Take-Two report 48 million or more GTA VI units sold before 2027?,2026-11-21,2027-01-01,0.54,0.5792,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7156573,Will Israel win the public vote for Eurovision 2027?,2026-11-21,2027-05-16,0.53,0.5795,warm-up 2026-11-04,42.98,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7179280,Will Anthropic’s market capitalization be between $1.00T and $1.25T at the end of December 2026?,2026-11-21,2027-01-01,0.72,0.7591,warm-up 2026-11-04,1.68,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7126288,"Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",2026-11-22,2027-12-31,0.53,0.5447,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151886,Will Marco Rubio not announce a run for the Republican nomination before 2028?,2026-11-22,2028-11-08,0.57,0.608,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7179890,Will no Israeli government be formed after the 2026 Knesset election?,2026-11-22,2028-01-01,0.62,0.6609,warm-up 2026-11-04,65.12,No,right,38.67,2026-12-27,2026-12-27,0
+learner,warm-up,7104582,Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?,2026-11-23,2027-01-29,0.727,0.7506,warm-up 2026-11-04,7.27,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6920590,Will the Gatorade shower at Super Bowl LXI be blue?,2026-11-24,2027-02-15,0.71,0.7488,warm-up 2026-11-04,0.89,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6948066,Will the Democrats win the Louisiana governor race in 2027?,2026-11-24,2027-11-21,0.61,0.6427,warm-up 2026-11-04,0.24,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7104786,Alexandria Ocasio-Cortez Democratic nomination odds leader on December 31?,2026-11-24,2026-12-31,0.65,0.6879,warm-up 2026-11-04,8.12,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7121163,Will J.D. Vance not announce a run for the Republican nomination before 2028?,2026-11-24,2028-11-08,0.67,0.711,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7121164,Will J.D. Vance run but lose the 2028 Republican nomination?,2026-11-24,2028-11-08,0.65,0.6909,warm-up 2026-11-04,7.65,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7134602,Will Jensen Huang be named NVIDIA's next CEO and Nvidia's market cap be below $4T at the end of 2026?,2026-11-24,2027-01-01,0.605,0.6182,warm-up 2026-11-04,14.61,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7152831,Will David Lisnard receive 16% or more of the vote in the first round of the 2027 French presidential election?,2026-11-24,2027-04-18,0.71,0.7471,warm-up 2026-11-04,0.03,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7027913,Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?,2026-11-25,2027-03-17,0.73,0.7537,warm-up 2026-11-04,2.3,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7126287,"Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31, 2027?",2026-11-25,2027-12-31,0.73,0.7544,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7153176,Will Anne Hathaway win Best Supporting Actress at the 32nd Critics Choice Awards?,2026-11-25,2027-01-04,0.6,0.6439,warm-up 2026-11-04,7.35,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7179885,Will the next Israeli government be supported by the change bloc and Haredi parties?,2026-11-25,2028-01-01,0.6,0.6412,warm-up 2026-11-04,40.53,No,right,26.21,2026-12-27,2026-12-27,0
+learner,warm-up,7300032,Will You Can See Everything win Best Picture at the 32nd Critics Choice Awards?,2026-11-25,2027-01-04,0.57,0.6122,warm-up 2026-11-04,40.7,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763843,Will Marco Rubio be the next to leave the Trump Cabinet before 2029?,2026-11-26,2029-01-01,0.72,0.7711,warm-up 2026-11-04,34.88,No,right,13.08,2026-12-27,2026-12-27,0
+learner,warm-up,7134601,Will Jensen Huang be named NVIDIA's next CEO and Nvidia's market cap be above $4T at the end of 2026?,2026-11-26,2027-01-01,0.673,0.6899,warm-up 2026-11-04,60.13,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151870,Will Jon Ossoff run but lose the 2028 Democratic nomination?,2026-11-26,2028-11-08,0.72,0.7595,warm-up 2026-11-04,71.51,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7152814,Will David Lisnard receive less than 7% of the vote in the first round of the 2027 French presidential election?,2026-11-26,2027-04-18,0.73,0.7661,warm-up 2026-11-04,10.91,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7299952,Will Sierra Leone be last in the World Happiness Report 2027?,2026-11-26,2027-04-01,0.7,0.7395,warm-up 2026-11-04,3.48,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7300009,Will The Odyssey win Best Picture at the 32nd Critics Choice Awards?,2026-11-26,2027-01-04,0.58,0.6226,warm-up 2026-11-04,26.11,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7302122,Will Elon Musk post 1400+ tweets in December 2026?,2026-11-26,2027-01-01,0.67,0.7233,warm-up 2026-11-04,51.82,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7345795,Will there be fewer than 3 ChatGPT outages in December 2026?,2026-11-26,2027-01-01,0.57,0.6035,warm-up 2026-11-04,37.83,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7027912,Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?,2026-11-27,2027-03-17,0.71,0.7337,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7128906,Will the 2026-27 Arctic sea ice max be less than 14.2m sq km?,2026-11-27,2027-04-02,0.68,0.7168,warm-up 2026-11-04,4.84,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7150910,Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?,2026-11-27,2027-01-01,0.722,0.7637,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151887,Will Marco Rubio run but lose the 2028 Republican nomination?,2026-11-27,2028-11-08,0.66,0.7009,warm-up 2026-11-04,84.91,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7294881,Will There be 20-24 Knife Kills at PGL Major Singapore 2026?,2026-11-27,2027-01-13,0.63,0.667,warm-up 2026-11-04,9.45,No,right,5.38,2026-12-27,2026-12-27,0
+learner,warm-up,7326339,Will the Central Bank of Chile decrease the monetary policy rate by 50+ bps at the April meeting?,2026-11-27,2027-04-27,0.59,0.6076,warm-up 2026-11-04,2.95,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7345800,Will Claude go down fewer than 5 times in December 2026?,2026-11-27,2027-01-01,0.62,0.6549,warm-up 2026-11-04,3.1,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7346295,Will Anthropic have the best AI model on LiveBench (Coding) at the end of January 2027?,2026-11-27,2027-02-01,0.72,0.7507,warm-up 2026-11-04,11.62,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7346301,Will Google have the best AI model on LiveBench (Coding) at the end of January 2027?,2026-11-27,2027-02-01,0.73,0.7603,warm-up 2026-11-04,8.29,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7360320,NVIDIA (NVDA) Q4 adjusted gross margin from 71.75% to under 72.25%?,2026-11-27,2027-02-25,0.65,0.688,warm-up 2026-11-04,4.88,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7287881,Will Satanic have the most kills at BLAST Slam IX Playoffs?,2026-11-28,2026-12-30,0.68,0.7359,warm-up 2026-11-04,6.8,No,right,3.09,2026-12-27,2026-12-27,0
+learner,warm-up,7287886,Will m1CKe have the most kills at BLAST Slam IX Playoffs?,2026-11-28,2026-12-30,0.73,0.7823,warm-up 2026-11-04,14.28,Yes,wrong,-14.47,2026-12-27,2026-12-27,0
+learner,warm-up,7288501,Will phzy have the most AWP kills at PGL Major Singapore 2026?,2026-11-28,2027-01-13,0.697,0.746,warm-up 2026-11-04,3.49,No,right,1.46,2026-12-27,2026-12-27,0
+learner,warm-up,7334676,Will the Bank of Japan decrease the uncollateralized overnight call rate by 50+ bps at the April meeting?,2026-11-28,2027-04-28,0.64,0.6607,warm-up 2026-11-04,12.8,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7334679,Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the April meeting?,2026-11-28,2027-04-28,0.71,0.7325,warm-up 2026-11-04,58.56,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7371820,"Will the total domestic gross for ""The Hunger Games: Sunrise on the Reaping"" be between $320M and $340M by December 31?",2026-11-28,2027-01-01,0.7,0.7378,warm-up 2026-11-04,75.61,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7001783,Will the Bank of Korea make no change to the base rate at the April meeting?,2026-11-29,2027-04-09,0.6,0.6174,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7001784,Will the Bank of Korea increase the base rate by 25 bps at the April meeting?,2026-11-29,2027-04-09,0.595,0.6121,warm-up 2026-11-04,3.69,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7294745,Will ropz be the PGL Major Singapore 2026 MVP?,2026-11-29,2027-01-13,0.737,0.7922,warm-up 2026-11-04,43.3,No,right,14.88,2026-12-27,2026-12-27,0
+learner,warm-up,7346304,Will OpenAI have the best AI model on LiveBench (Coding) at the end of January 2027?,2026-11-29,2027-02-01,0.74,0.7697,warm-up 2026-11-04,34.92,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7359757,Will Japan Q4 GDP growth (annualized) be between 0.0% and 0.8%?,2026-11-29,2027-02-16,0.71,0.7358,warm-up 2026-11-04,15.18,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7390000,Will the Bank of Russia make no change to the key rate at the April meeting?,2026-11-29,2027-04-30,0.54,0.5532,warm-up 2026-11-04,56.13,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403210,Will T1 win the LCK Cup 2027?,2026-11-29,2027-04-01,0.68,0.724,warm-up 2026-11-04,6.8,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403667,Will Karmine Corp win LEC Winter 2027?,2026-11-29,2027-04-01,0.63,0.6735,warm-up 2026-11-04,9.79,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763513,Will Marine Le Pen receive between 31% and 34% of the vote in the first round of the 2027 French presidential election?,2026-11-30,2027-04-18,0.74,0.7764,warm-up 2026-11-04,7.4,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763854,Will Doug Collins be the next to leave the Trump Cabinet before 2029?,2026-11-30,2029-01-01,0.7,0.7525,warm-up 2026-11-04,0.88,No,right,0.36,2026-12-27,2026-12-27,0
+learner,warm-up,7098988,18-20 votes for Chris Van Hollen for Senate Democratic Leader?,2026-11-30,2029-01-04,0.72,0.7635,warm-up 2026-11-04,19.58,No,right,7.34,2026-12-27,2026-12-27,0
+learner,warm-up,7179281,Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026?,2026-11-30,2027-01-01,0.72,0.7582,warm-up 2026-11-04,27.87,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7288493,Will m0NESY have the most AWP kills at PGL Major Singapore 2026?,2026-11-30,2027-01-13,0.623,0.6731,warm-up 2026-11-04,0.78,No,right,0.46,2026-12-27,2026-12-27,0
+learner,warm-up,7295119,Will There be 170-189 HE Grenade Kills at PGL Major Singapore 2026?,2026-11-30,2027-01-13,0.509,0.5394,warm-up 2026-11-04,0.15,No,right,0.14,2026-12-27,2026-12-27,0
+learner,warm-up,7323572,Will Ancient be the most played map at PGL Major Singapore 2026?,2026-11-30,2027-01-13,0.5,0.5283,warm-up 2026-11-04,2.0,No,right,1.95,2026-12-27,2026-12-27,0
+learner,warm-up,7323575,Will Dust II be the most played map at PGL Major Singapore 2026?,2026-11-30,2027-01-13,0.58,0.6156,warm-up 2026-11-04,56.34,Yes,wrong,-57.52,2026-12-27,2026-12-27,0
+learner,warm-up,7326341,Will the Central Bank of Chile make no change to the monetary policy rate at the April meeting?,2026-11-30,2027-04-27,0.73,0.7523,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7345796,Will there be exactly 3 ChatGPT outages in December 2026?,2026-11-30,2027-01-01,0.69,0.7266,warm-up 2026-11-04,10.96,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7345803,Will Claude go down 8-10 times in December 2026?,2026-11-30,2027-01-01,0.74,0.7738,warm-up 2026-11-04,4.78,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403640,Will Bilibili Gaming win LPL 2027 Split 1?,2026-11-30,2027-04-08,0.69,0.7357,warm-up 2026-11-04,70.28,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403727,Will Bilibili Gaming win the LPL 2027 season?,2026-11-30,2028-01-01,0.66,0.7094,warm-up 2026-11-04,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403788,Will Karmine Corp win the LEC 2027 season?,2026-11-30,2028-01-01,0.73,0.774,warm-up 2026-11-04,20.51,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7404049,Will Cloud9 win LCS 2027 Split 1?,2026-11-30,2027-04-01,0.68,0.7226,warm-up 2026-11-04,3.74,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7098985,36-38 votes for Chuck Schumer for Senate Democratic Leader?,2026-12-01,2029-01-04,0.66,0.7192,warm-up 2026-12-01,8.03,Yes,wrong,-8.17,2026-12-27,2026-12-27,0
+learner,warm-up,7121719,Will Michele Tafoya be the Republican nominee for the Minnesota Senate special election?,2026-12-01,2027-08-11,0.72,0.7766,warm-up 2026-12-01,56.55,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7122165,Will Lynn Fitch be the Republican nominee for Mississippi Governor?,2026-12-01,2027-08-04,0.71,0.7665,warm-up 2026-12-01,4.79,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7179887,"Will the next Israeli government be supported by the change bloc, Arab parties, and Haredi parties?",2026-12-01,2028-01-01,0.59,0.6214,warm-up 2026-12-01,46.3,Yes,wrong,-47.25,2026-12-27,2026-12-27,0
+learner,warm-up,7345802,Will Claude go down 5-7 times in December 2026?,2026-12-01,2027-01-01,0.54,0.5623,warm-up 2026-12-01,2.7,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7390001,Will the Bank of Russia increase the key rate by 25 bps at the April meeting?,2026-12-01,2027-04-30,0.63,0.6444,warm-up 2026-12-01,3.15,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403724,Will T1 win the LCK 2027 season playoffs?,2026-12-01,2028-01-01,0.67,0.7198,warm-up 2026-12-01,21.04,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7404054,Will Sentinels win LCS 2027 Split 1?,2026-12-01,2027-04-01,0.67,0.7092,warm-up 2026-12-01,5.4,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7476628,Will Hong Kong have between 20-45mm of precipitation in December?,2026-12-01,2027-03-08,0.69,0.7279,warm-up 2026-12-01,13.8,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7104581,Will Mexico GDP growth in Q4 2026 be between 2.0% and 2.5%?,2026-12-02,2027-01-29,0.74,0.7632,warm-up 2026-12-01,68.9,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7122158,Will Jim Hood be the Democratic nominee for Mississippi Governor?,2026-12-02,2027-08-04,0.71,0.7678,warm-up 2026-12-01,18.33,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7122160,Will Shad White be the Republican nominee for Mississippi Governor?,2026-12-02,2027-08-04,0.72,0.7759,warm-up 2026-12-01,1.26,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7157280,Will Pale Alison x Minimal Wind win Eesti Laul 2027?,2026-12-02,2027-01-31,0.65,0.6899,warm-up 2026-12-01,9.39,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403641,Will Anyone's Legend win LPL 2027 Split 1?,2026-12-02,2027-04-08,0.74,0.7817,warm-up 2026-12-01,3.7,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403731,Will Anyone's Legend win the LPL 2027 season?,2026-12-02,2028-01-01,0.72,0.771,warm-up 2026-12-01,2.52,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7404053,Will LYON win LCS 2027 Split 1?,2026-12-02,2027-04-01,0.69,0.7296,warm-up 2026-12-01,0.54,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7483135,Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?,2026-12-02,2027-02-01,0.62,0.6646,warm-up 2026-12-01,100.0,No,right,59.39,2026-12-27,2026-12-27,0
+learner,warm-up,7288498,Will ArtFr0st have the most AWP kills at PGL Major Singapore 2026?,2026-12-03,2027-01-13,0.709,0.7564,warm-up 2026-12-01,2.46,No,right,0.97,2026-12-27,2026-12-27,0
+learner,warm-up,7323582,Will Mirage be the most played map at PGL Major Singapore 2026?,2026-12-03,2027-01-13,0.54,0.5652,warm-up 2026-12-01,6.59,No,right,5.46,2026-12-27,2026-12-27,0
+learner,warm-up,7508352,Will Rama Duwaji be named StopAntisemitism's 2026 Antisemite of the Year?,2026-12-03,2027-04-01,0.63,0.6595,warm-up 2026-12-01,3.15,No,right,1.79,2026-12-27,2026-12-27,0
+learner,warm-up,7121768,Will Kelly Morrison be the Democratic nominee for the Minnesota Senate special election?,2026-12-04,2027-08-11,0.52,0.5749,warm-up 2026-12-01,29.63,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7151901,Will Kamala Harris not announce a run for the Democratic nomination before 2028?,2026-12-04,2028-11-08,0.51,0.5283,warm-up 2026-12-01,54.75,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7288504,Will stavn have the most AWP kills at PGL Major Singapore 2026?,2026-12-04,2027-01-13,0.5,0.5327,warm-up 2026-12-01,100.0,Yes,wrong,-102.5,2026-12-27,2026-12-27,0
+learner,warm-up,7294759,Will donk be the PGL Major Singapore 2026 MVP?,2026-12-04,2027-01-13,0.653,0.7199,warm-up 2026-12-01,14.69,No,right,7.55,2026-12-27,2026-12-27,0
+learner,warm-up,7360319,NVIDIA (NVDA) Q4 adjusted gross margin from 71.25% to under 71.75%?,2026-12-04,2027-02-25,0.63,0.6626,warm-up 2026-12-01,3.15,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7371932,Will Li Shulei be the next member of China’s Politburo Standing Committee?,2026-12-04,2028-01-01,0.702,0.7436,warm-up 2026-12-01,19.34,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7371933,Will Zhang Guoqing be the next member of China’s Politburo Standing Committee?,2026-12-04,2028-01-01,0.69,0.7316,warm-up 2026-12-01,2.26,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7389999,Will the Bank of Russia decrease the key rate by 25 bps at the April meeting?,2026-12-04,2027-04-30,0.73,0.7508,warm-up 2026-12-01,55.01,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7505089,Will Dario Amodei be the Financial Times Person of the Year for 2026?,2026-12-04,2027-02-01,0.6,0.6453,warm-up 2026-12-01,5.9,Yes,wrong,-6.02,2026-12-27,2026-12-27,0
+learner,warm-up,7516766,Will Vox have 3 ministers in the next Spanish government?,2026-12-04,2027-04-01,0.68,0.7186,warm-up 2026-12-01,1.7,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7534562,Will Alberto Nadal be the next Spanish Minister of Economy?,2026-12-04,2027-04-01,0.71,0.7663,warm-up 2026-12-01,55.51,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7535743,Will Yoshitaka Ban win the 2027 Sapporo mayoral election?,2026-12-04,2027-04-12,0.68,0.7402,warm-up 2026-12-01,6.8,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7538988,Will José Ramos-Horta win the 2027 Timor-Leste presidential election?,2026-12-04,2027-05-01,0.64,0.7098,warm-up 2026-12-01,5.9,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7545731,Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting?,2026-12-04,2027-04-28,0.62,0.6334,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7153091,Will Andrew Garfield win Best Supporting Actor at the 32nd Critics Choice Awards?,2026-12-05,2027-01-04,0.74,0.7816,warm-up 2026-12-01,3.7,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7477583,Will a team from LPL (China) win MSI 2027?,2026-12-05,2027-09-01,0.73,0.7673,warm-up 2026-12-01,21.47,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7492799,"Will no one be elected KMT Chairperson by June 30, 2028?",2026-12-05,2028-07-01,0.57,0.6046,warm-up 2026-12-01,12.27,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7512269,"Will the total domestic gross for ""Avengers: Doomsday"" be between $1B and $1.1B by January 31?",2026-12-05,2027-02-01,0.72,0.7576,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7516698,Will Lu Shiow-yen win the KMT nomination to contest the 2028 Taiwanese presidential election?,2026-12-05,2028-01-01,0.59,0.6539,warm-up 2026-12-01,38.51,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7516767,Will Vox have 4 ministers in the next Spanish government?,2026-12-05,2027-04-01,0.62,0.6556,warm-up 2026-12-01,36.11,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7535191,Will Partido Popular (PP) win the Castilla-La Mancha regional election?,2026-12-05,2027-05-24,0.69,0.75,warm-up 2026-12-01,0.63,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7556056,Will Emir Zildžović be the next Serbian Minister of Finance?,2026-12-05,2027-04-01,0.58,0.6244,warm-up 2026-12-01,21.75,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7556057,Will Dejan Šoškić be the next Serbian Minister of Finance?,2026-12-05,2027-04-01,0.61,0.6568,warm-up 2026-12-01,51.36,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7556059,Will Ognjen Pribićević be the next Serbian Minister of Foreign Affairs?,2026-12-05,2027-04-01,0.62,0.6674,warm-up 2026-12-01,10.85,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7121165,Will J.D. Vance win the Republican nomination but lose the 2028 election?,2026-12-06,2028-11-08,0.74,0.7986,warm-up 2026-12-01,38.53,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7179886,Will the next Israeli government be supported by the change bloc and Arab parties?,2026-12-06,2028-01-01,0.661,0.6975,warm-up 2026-12-01,14.61,No,right,7.25,2026-12-27,2026-12-27,0
+learner,warm-up,7586227,Will Alphabet be the 2nd largest company by market cap end of January 2027?,2026-12-06,2027-02-01,0.6,0.6152,warm-up 2026-12-01,3.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7505438,Will Alysa Liu be TIME's Athlete of the Year for 2026?,2026-12-07,2027-02-01,0.69,0.7331,warm-up 2026-12-01,100.0,No,right,43.38,2026-12-27,2026-12-27,0
+learner,warm-up,7534539,Will Carlos Hernández Quero be the next Spanish Minister of Labour?,2026-12-07,2027-04-01,0.74,0.7934,warm-up 2026-12-01,8.11,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7535769,Will the Indian National Congress (INC) win the most seats in the next Manipur Legislative Assembly election?,2026-12-07,2027-04-01,0.66,0.7246,warm-up 2026-12-01,60.92,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7538666,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Bretagne?,2026-12-07,2027-04-19,0.7,0.7642,warm-up 2026-12-01,23.4,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7545730,Will the Bank of Brazil decrease the target for the Selic rate by 25 bps at the April meeting?,2026-12-07,2027-04-28,0.62,0.6333,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7549138,Will Hinge be the top dating app on the US App Store on February 15?,2026-12-07,2027-02-16,0.52,0.5428,warm-up 2026-12-01,28.22,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7578675,Will the US add at least 125k jobs in December?,2026-12-07,2027-01-09,0.69,0.7272,warm-up 2026-12-01,15.41,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7586683,"Will the next Russia-Georgia senior diplomatic meeting take place in Georgia by June 30, 2027?",2026-12-07,2027-07-01,0.61,0.647,warm-up 2026-12-01,16.04,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7105279,Will Germany GDP growth in Q4 2026 be at least 1.9%?,2026-12-08,2027-01-31,0.68,0.699,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7294742,Will ZywOo be the PGL Major Singapore 2026 MVP?,2026-12-08,2027-01-13,0.74,0.8015,warm-up 2026-12-01,44.88,No,right,15.19,2026-12-27,2026-12-27,0
+learner,warm-up,7299827,Will Krillion be the #1 searched game on Google this year?,2026-12-08,2027-03-31,0.733,0.7776,warm-up 2026-12-01,100.0,No,right,35.09,2026-12-27,2026-12-27,0
+learner,warm-up,7400841,Will Lyndsey Brunette win the 2027 Wisconsin Supreme Court election?,2026-12-08,2027-04-07,0.63,0.69,warm-up 2026-12-01,5.63,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403809,Will LYON win the LCS 2027 season?,2026-12-08,2028-01-01,0.51,0.5458,warm-up 2026-12-01,6.38,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7476630,Will Hong Kong have 65mm or more of precipitation in December?,2026-12-08,2027-03-08,0.59,0.6217,warm-up 2026-12-01,18.16,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7505437,Will Jalen Brunson be TIME's Athlete of the Year for 2026?,2026-12-08,2027-02-01,0.72,0.7627,warm-up 2026-12-01,97.31,Yes,wrong,-98.67,2026-12-27,2026-12-27,0
+learner,warm-up,7535773,Will the Kuki People's Alliance (KPA) win the most seats in the next Manipur Legislative Assembly election?,2026-12-08,2027-04-01,0.739,0.799,warm-up 2026-12-01,2.43,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7538664,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Bretagne?,2026-12-08,2027-04-19,0.54,0.6,warm-up 2026-12-01,79.27,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7538710,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Nouvelle-Aquitaine?,2026-12-08,2027-04-19,0.52,0.5776,warm-up 2026-12-01,11.18,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7538734,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Provence-Alpes-Côte d'Azur?,2026-12-08,2027-04-19,0.7,0.7622,warm-up 2026-12-01,32.14,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7556060,Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?,2026-12-08,2027-04-01,0.5,0.5343,warm-up 2026-12-01,26.5,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7586232,Will Alphabet be the 3rd largest company by market cap end of January 2027?,2026-12-08,2027-02-01,0.64,0.6591,warm-up 2026-12-01,18.68,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7586236,Will Microsoft be the 3rd largest company by market cap end of January 2027?,2026-12-08,2027-02-01,0.65,0.6699,warm-up 2026-12-01,69.24,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7476629,Will Hong Kong have between 45-65mm of precipitation in December?,2026-12-09,2027-03-08,0.74,0.7773,warm-up 2026-12-01,61.19,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7534525,Will Alma Ezcurra be the next Spanish Minister of Labour?,2026-12-09,2027-04-01,0.74,0.7934,warm-up 2026-12-01,69.85,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7535180,Will Coalición Canaria (CCa) win the Canary Islands regional election?,2026-12-09,2027-05-24,0.51,0.5638,warm-up 2026-12-01,10.26,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7535232,Will Partit dels Socialistes de Catalunya (PSC) win the Barcelona city council election?,2026-12-09,2027-05-24,0.53,0.589,warm-up 2026-12-01,13.24,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7540694,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the January meeting?,2026-12-09,2027-01-29,0.68,0.6978,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7670053,"Will no one replace Pete Hegseth as Secretary of Defense by December 31, 2027?",2026-12-09,2028-01-01,0.54,0.567,warm-up 2026-12-01,23.09,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7288499,Will w0nderful have the most AWP kills at PGL Major Singapore 2026?,2026-12-10,2027-01-13,0.74,0.786,warm-up 2026-12-01,100.0,No,right,33.84,2026-12-27,2026-12-27,0
+learner,warm-up,7324059,Will Navajo Stirling fight Magomed Ankalaev next?,2026-12-10,2027-11-24,0.7,0.7333,warm-up 2026-12-01,72.37,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7505417,Will Greg Abel be TIME's CEO of the Year for 2026?,2026-12-10,2027-02-01,0.59,0.6075,warm-up 2026-12-01,2.95,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7535744,Will Takuya Irisawa win the 2027 Sapporo mayoral election?,2026-12-10,2027-04-12,0.66,0.7203,warm-up 2026-12-01,6.6,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7535745,Will Yutaka Arai win the 2027 Sapporo mayoral election?,2026-12-10,2027-04-12,0.5,0.5483,warm-up 2026-12-01,5.48,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7535766,Will the Indian National Congress (INC) win the most seats in the next Uttarakhand Legislative Assembly election?,2026-12-10,2027-04-01,0.7,0.7572,warm-up 2026-12-01,6.5,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7535870,820-839 votes for Ilse Aigner for President of Germany?,2026-12-10,2027-01-31,0.74,0.795,warm-up 2026-12-01,3.52,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7679884,Will Anthropic have the best Math AI model at the end of February 2027?,2026-12-10,2027-03-01,0.73,0.7597,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7679914,Will Alibaba have the best Chinese AI model at the end of February 2027?,2026-12-10,2027-03-01,0.72,0.7453,warm-up 2026-12-01,96.74,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680008,Will Anthropic be the #3 AI Lab at the end of February 2027 (Style Control On)?,2026-12-10,2027-03-01,0.63,0.6553,warm-up 2026-12-01,33.72,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680050,Will Google be the second-best Code Arena | WebDev AI lab at the end of February 2027?,2026-12-10,2027-03-01,0.69,0.717,warm-up 2026-12-01,17.03,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680261,Will Chris Deluzio be the 2028 Democratic nominee for Senate in Pennsylvania?,2026-12-10,2028-04-26,0.64,0.6973,warm-up 2026-12-01,12.81,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763509,Will Marine Le Pen receive less than 28% of the vote in the first round of the 2027 French presidential election?,2026-12-11,2027-04-18,0.73,0.7832,warm-up 2026-12-01,0.91,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763511,Will Marine Le Pen receive between 28% and 31% of the vote in the first round of the 2027 French presidential election?,2026-12-11,2027-04-18,0.65,0.7052,warm-up 2026-12-01,8.94,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7505099,Will Mark Carney be the Financial Times Person of the Year for 2026?,2026-12-11,2027-02-01,0.746,0.7921,warm-up 2026-12-01,100.0,No,right,32.78,2026-12-27,2026-12-27,0
+learner,warm-up,7512270,"Will the total domestic gross for ""Avengers: Doomsday"" be between $1.1B and $1.2B by January 31?",2026-12-11,2027-02-01,0.742,0.779,warm-up 2026-12-01,8.29,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7513112,"Will the total domestic gross for ""Dune: Part Three"" be between $325M and $350M by January 31?",2026-12-11,2027-02-01,0.69,0.729,warm-up 2026-12-01,3.02,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7532507,Will Cuca Gamarra be the next Spanish Minister of the Interior?,2026-12-11,2027-04-01,0.61,0.6677,warm-up 2026-12-01,11.25,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7540695,Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the January meeting?,2026-12-11,2027-01-29,0.73,0.7502,warm-up 2026-12-01,16.09,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7540706,Will the Central Bank of Colombia make no change to the monetary policy interest rate at the March meeting?,2026-12-11,2027-03-31,0.63,0.6441,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7540707,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the March meeting?,2026-12-11,2027-03-31,0.68,0.6983,warm-up 2026-12-01,3.4,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7540715,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the April meeting?,2026-12-11,2027-04-30,0.74,0.761,warm-up 2026-12-01,3.7,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7579753,Will KC Crosbie win the RNC Chair election?,2026-12-11,2027-04-01,0.74,0.7946,warm-up 2026-12-01,11.21,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7586229,Will Microsoft be the 2nd largest company by market cap end of January 2027?,2026-12-11,2027-02-01,0.69,0.7125,warm-up 2026-12-01,7.5,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403643,Will JD Gaming win LPL 2027 Split 1?,2026-12-12,2027-04-08,0.71,0.7524,warm-up 2026-12-01,9.24,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7476643,Will Seattle have less than 3.5 inches of precipitation in December?,2026-12-12,2027-03-08,0.69,0.7276,warm-up 2026-12-01,6.9,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7492789,Will Lu Shiow-yen be the next KMT Chairperson?,2026-12-12,2028-07-01,0.732,0.7732,warm-up 2026-12-01,7.5,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7586676,"Will the next Russia-Georgia senior diplomatic meeting take place in Russia by June 30, 2027?",2026-12-12,2027-07-01,0.53,0.5588,warm-up 2026-12-01,8.29,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7670709,Will Andrew Ginther win the 2027 Columbus mayoral election?,2026-12-12,2027-11-03,0.51,0.5626,warm-up 2026-12-01,5.42,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680073,Will Z.ai be the third-best Chinese AI company at the end of February 2027?,2026-12-12,2027-03-01,0.69,0.7142,warm-up 2026-12-01,10.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680088,Will Anthropic be the best AI lab at the end of February 2027?,2026-12-12,2027-03-01,0.7,0.7292,warm-up 2026-12-01,13.99,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7726301,Will December 2026 Core CPI YoY be 2.8%?,2026-12-12,2027-01-13,0.65,0.6884,warm-up 2026-12-01,28.9,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7729378,Will December 2026 CPI MoM be 0.0%?,2026-12-12,2027-01-13,0.66,0.6981,warm-up 2026-12-01,48.49,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7737796,Will 1 Fed rate hike happen in 2027?,2026-12-12,2028-01-01,0.72,0.7449,warm-up 2026-12-01,9.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7294748,Will KSCERATO be the PGL Major Singapore 2026 MVP?,2026-12-13,2027-01-13,0.647,0.7137,warm-up 2026-12-01,4.1,No,right,2.16,2026-12-27,2026-12-27,0
+learner,warm-up,7294750,Will molodoy be the PGL Major Singapore 2026 MVP?,2026-12-13,2027-01-13,0.555,0.6176,warm-up 2026-12-01,100.0,Yes,wrong,-102.22,2026-12-27,2026-12-27,0
+learner,warm-up,7330463,Will the Fear & Greed Index be between 45 and 55 on February 26?,2026-12-13,2027-02-27,0.54,0.5655,warm-up 2026-12-01,1.48,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7512271,"Will the total domestic gross for ""Avengers: Doomsday"" be between $1.2B and $1.3B by January 31?",2026-12-13,2027-02-01,0.63,0.6646,warm-up 2026-12-01,6.3,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7534561,Will Francisco Conde be the next Spanish Minister of Economy?,2026-12-13,2027-04-01,0.69,0.7469,warm-up 2026-12-01,20.7,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7670697,Will Chris Hollins win the 2027 Houston mayoral election?,2026-12-13,2027-11-03,0.7,0.7598,warm-up 2026-12-01,0.2,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7679945,Will Meta be the third-best AI lab at the end of February 2027?,2026-12-13,2027-03-01,0.57,0.5889,warm-up 2026-12-01,11.36,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745718,"Will ""Resident Evil Requiem"" win Game of the Year at the 2026 Steam Awards?",2026-12-13,2027-02-01,0.72,0.7598,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745742,"Will ""Hot Dogs, Horseshoes & Hand Grenades"" win VR Game of the Year at the 2026 Steam Awards?",2026-12-13,2027-02-01,0.58,0.6115,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745764,"Will ""Slay the Spire 2"" win Best Handheld Game at the 2026 Steam Awards?",2026-12-13,2027-02-01,0.57,0.6013,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745825,"Will ""MECCHA CHAMELEON"" win Better With Friends at the 2026 Steam Awards?",2026-12-13,2027-02-01,0.683,0.7246,warm-up 2026-12-01,36.56,No,right,16.39,2026-12-27,2026-12-27,0
+learner,warm-up,7359758,Will Japan Q4 GDP growth (annualized) be between 0.8% and 1.6%?,2026-12-14,2027-02-16,0.58,0.5935,warm-up 2026-12-01,12.13,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7540693,Will the Central Bank of Colombia make no change to the monetary policy interest rate at the January meeting?,2026-12-14,2027-01-29,0.62,0.6324,warm-up 2026-12-01,46.61,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7670628,Will Will Pritchard win the 2027 Indianapolis mayoral election?,2026-12-14,2027-11-03,0.53,0.5895,warm-up 2026-12-01,2.65,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7679921,Will Xiaomi have the best Chinese AI model at the end of February 2027?,2026-12-14,2027-03-01,0.65,0.6716,warm-up 2026-12-01,11.14,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7726287,Will December 2026 CPI YoY be 3.4%?,2026-12-14,2027-01-13,0.66,0.7001,warm-up 2026-12-01,50.04,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7737797,Will 2 Fed rate hikes happen in 2027?,2026-12-14,2028-01-01,0.66,0.6819,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745783,"Will ""How to Fish"" win Defies Description at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.61,0.6468,warm-up 2026-12-01,27.14,No,right,16.82,2026-12-27,2026-12-27,0
+learner,warm-up,7745787,"Will ""Football Manager 27"" win Just Five More Minutes at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.56,0.5925,warm-up 2026-12-01,0.98,No,right,0.75,2026-12-27,2026-12-27,0
+learner,warm-up,7745795,"Will ""Dressmaker"" win This Is My Job Now at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.73,0.7695,warm-up 2026-12-01,10.56,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745819,"Will ""MOUSE: P.I. For Hire"" win Outstanding Visual Style at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.677,0.7172,warm-up 2026-12-01,1.18,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745829,"Will ""PRAGMATA"" win Outstanding Visual Style at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.62,0.6575,warm-up 2026-12-01,1.08,No,right,0.64,2026-12-27,2026-12-27,0
+learner,warm-up,7745855,"Will ""Resident Evil Requiem"" win Outstanding Story-Rich Game at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.57,0.6021,warm-up 2026-12-01,29.58,No,right,21.68,2026-12-27,2026-12-27,0
+learner,warm-up,7104945,Marco Rubio Republican nomination odds leader on March 31?,2026-12-15,2027-03-31,0.705,0.7418,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7575422,"Will ""Sonic the Hedgehog 4"" Opening Weekend Box Office be between 60m and 70m?",2026-12-15,2027-03-21,0.74,0.7816,warm-up 2026-12-01,3.7,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7670696,Will John Whitmire win the 2027 Houston mayoral election?,2026-12-15,2027-11-03,0.6,0.6594,warm-up 2026-12-01,18.94,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680037,Will OpenAI be the second-best Code Arena | WebDev AI lab at the end of February 2027?,2026-12-15,2027-03-01,0.64,0.6638,warm-up 2026-12-01,3.54,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680122,"Will OpenAI be the best AI lab on February 15, 2027?",2026-12-15,2027-02-16,0.556,0.5729,warm-up 2026-12-01,2.78,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745775,"Will ""Heroes of Might and Magic: Olden Era"" win Just Five More Minutes at the 2026 Steam Awards?",2026-12-15,2027-02-01,0.745,0.785,warm-up 2026-12-01,3.17,No,right,1.04,2026-12-27,2026-12-27,0
+learner,warm-up,7807288,Will Mike Lawler be the next nominee for US Ambassador to the UN?,2026-12-15,2029-01-20,0.5,0.5481,warm-up 2026-12-01,14.16,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7108380,Margaret Qualley announced as next Bond girl?,2026-12-16,2028-01-01,0.7,0.749,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7346341,"Will Google be the best AI lab on January 15, 2027?",2026-12-16,2027-01-16,0.55,0.5655,warm-up 2026-12-01,79.32,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7512268,"Will the total domestic gross for ""Avengers: Doomsday"" be less than $1B by January 31?",2026-12-16,2027-02-01,0.722,0.7593,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7670668,Will Matt Wiltshire win the 2027 Nashville mayoral election?,2026-12-16,2027-08-06,0.59,0.6534,warm-up 2026-12-01,5.31,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680096,Will Google be the best AI lab at the end of February 2027?,2026-12-16,2027-03-01,0.58,0.6,warm-up 2026-12-01,68.69,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7681957,Will the Republicans win the Vermont governor race in 2028?,2026-12-16,2028-11-08,0.66,0.7192,warm-up 2026-12-01,34.17,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7714634,Will Bernie Sanders first endorse Gavin Newsom for the 2028 Democratic presidential nomination?,2026-12-16,2028-09-01,0.57,0.6066,warm-up 2026-12-01,3.56,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745719,"Will ""Phantom Blade Zero"" win Game of the Year at the 2026 Steam Awards?",2026-12-16,2027-02-01,0.5,0.5225,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745778,"Will ""Mewgenics"" win Defies Description at the 2026 Steam Awards?",2026-12-16,2027-02-01,0.71,0.7504,warm-up 2026-12-01,19.67,No,right,7.75,2026-12-27,2026-12-27,0
+learner,warm-up,7745801,"Will ""Probably Stolen - Cyberpunk Shopkeeper Sim"" win This Is My Job Now at the 2026 Steam Awards?",2026-12-16,2027-02-01,0.726,0.7655,warm-up 2026-12-01,0.84,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745861,"Will ""Phantom Blade Zero"" win Outstanding Story-Rich Game at the 2026 Steam Awards?",2026-12-16,2027-02-01,0.65,0.6885,warm-up 2026-12-01,8.17,No,right,4.26,2026-12-27,2026-12-27,0
+learner,warm-up,7745876,"Will ""Dressmaker"" win Sit Back and Relax at the 2026 Steam Awards?",2026-12-16,2027-02-01,0.71,0.7498,warm-up 2026-12-01,3.55,No,right,1.4,2026-12-27,2026-12-27,0
+learner,warm-up,7807289,Will Jason Chaffetz be the next nominee for US Ambassador to the UN?,2026-12-16,2029-01-20,0.67,0.7301,warm-up 2026-12-01,3.35,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7827280,Will Ami Eshed be the next Israel Police Commissioner?,2026-12-16,2028-01-01,0.63,0.6715,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7836043,Will Spencer Pratt be the 2028 Republican nominee for Senate in South Dakota?,2026-12-16,2028-06-07,0.66,0.7139,warm-up 2026-12-01,3.3,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7330465,Will the Fear & Greed Index be 24 or below on March 31?,2026-12-17,2027-04-01,0.738,0.7754,warm-up 2026-12-01,1.66,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7513110,"Will the total domestic gross for ""Dune: Part Three"" be between $275M and $300M by January 31?",2026-12-17,2027-02-01,0.676,0.7146,warm-up 2026-12-01,59.2,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7679887,Will Google have the best Math AI model at the end of February 2027?,2026-12-17,2027-03-01,0.64,0.6659,warm-up 2026-12-01,13.94,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7720146,Will the Swiss National Bank increase the SNB policy rate by 25 bps at the September meeting?,2026-12-17,2027-09-23,0.64,0.6557,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745741,"Will ""Into the Radius 2"" win VR Game of the Year at the 2026 Steam Awards?",2026-12-17,2027-02-01,0.52,0.5436,warm-up 2026-12-01,4.71,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7835711,"Will the 2027 French presidential election be scheduled for April 18 and May 2, 2027?",2026-12-17,2027-03-01,0.6,0.6458,warm-up 2026-12-01,2.25,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7835790,Will Raphaël Glucksmann win the fifth-most votes in the first round of the 2027 French presidential election?,2026-12-17,2027-04-19,0.73,0.7984,warm-up 2026-12-01,3.65,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7836041,Will Kristi Noem be the 2028 Republican nominee for Senate in South Dakota?,2026-12-17,2028-06-07,0.71,0.763,warm-up 2026-12-01,3.57,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7289651,Will ON's Worlds 2026 skin be Neeko?,2026-12-18,2027-07-01,0.7,0.7404,warm-up 2026-12-01,12.6,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7346358,Will Google be the best AI lab at the end of January 2027?,2026-12-18,2027-02-01,0.62,0.6438,warm-up 2026-12-01,9.3,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7476634,Will London have between 50-60mm of precipitation in December?,2026-12-18,2027-03-08,0.74,0.7772,warm-up 2026-12-01,7.8,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7476644,Will Seattle have between 3.5 and 4.75 inches of precipitation in December?,2026-12-18,2027-03-08,0.63,0.6649,warm-up 2026-12-01,10.52,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7476648,Will Seattle have between 6.75 and 7.75 inches of precipitation in December?,2026-12-18,2027-03-08,0.65,0.6861,warm-up 2026-12-01,4.06,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7505412,Will Shayne Coplan be TIME's CEO of the Year for 2026?,2026-12-18,2027-02-01,0.6,0.6184,warm-up 2026-12-01,12.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7557170,Will the Bank of England increase the Bank Rate by 25 bps at the April meeting?,2026-12-18,2027-04-29,0.7,0.7195,warm-up 2026-12-01,70.92,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7575423,"Will ""Sonic the Hedgehog 4"" Opening Weekend Box Office be between 70m and 80m?",2026-12-18,2027-03-21,0.73,0.7719,warm-up 2026-12-01,7.3,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7679931,Will Anthropic be the second-best AI lab at the end of February 2027?,2026-12-18,2027-03-01,0.67,0.6978,warm-up 2026-12-01,8.07,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745735,"Will ""ELDEN RING"" win Hall of Fame at the 2026 Steam Awards?",2026-12-18,2027-02-01,0.579,0.6119,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745748,"Will ""No Man's Sky"" win Labor of Love at the 2026 Steam Awards?",2026-12-18,2027-02-01,0.57,0.6065,warm-up 2026-12-01,30.18,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745750,"Will ""Dota 2"" win Labor of Love at the 2026 Steam Awards?",2026-12-18,2027-02-01,0.65,0.6925,warm-up 2026-12-01,52.77,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745758,"Will ""Palworld"" win Best Handheld Game at the 2026 Steam Awards?",2026-12-18,2027-02-01,0.582,0.6161,warm-up 2026-12-01,2.91,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7827242,Will Jensen Huang's resignation or removal not be announced again and Nvidia's market cap be below $4T at the end of 2027?,2026-12-18,2028-01-01,0.64,0.6544,warm-up 2026-12-01,18.05,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7835791,Will Éric Zemmour win the fifth-most votes in the first round of the 2027 French presidential election?,2026-12-18,2027-04-19,0.71,0.7805,warm-up 2026-12-01,3.55,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7865561,Will Marine Le Pen finish first in the first round of the 2027 French presidential election by less than 5%?,2026-12-18,2027-04-19,0.74,0.7942,warm-up 2026-12-01,54.85,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6763554,Will Raphaël Glucksmann receive 16% or more of the vote in the first round of the 2027 French presidential election?,2026-12-19,2027-04-18,0.73,0.7821,warm-up 2026-12-01,0.5,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6986410,Will the South African Reserve Bank increase the repo rate by 25 bps at the May meeting?,2026-12-19,2027-05-27,0.68,0.6983,warm-up 2026-12-01,20.42,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7330475,Will the Fear & Greed Index be between 35 and 44 on April 30?,2026-12-19,2027-05-01,0.74,0.7774,warm-up 2026-12-01,2.78,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7346351,Will Anthropic be the best AI lab at the end of January 2027?,2026-12-19,2027-02-01,0.72,0.7491,warm-up 2026-12-01,40.2,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7346368,Will OpenAI be the best AI lab at the end of January 2027?,2026-12-19,2027-02-01,0.651,0.6773,warm-up 2026-12-01,6.96,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7403806,Will Team Liquid win the LCS 2027 season?,2026-12-19,2028-01-01,0.72,0.7681,warm-up 2026-12-01,18.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7555970,Will Connor Storrie be named People's Sexiest Man Alive in 2027?,2026-12-19,2028-01-01,0.66,0.6994,warm-up 2026-12-01,43.62,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7575427,"Will ""Godzilla x Kong: Supernova"" Opening Weekend Box Office be between 50m and 60m?",2026-12-19,2027-03-28,0.68,0.7224,warm-up 2026-12-01,33.67,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7681799,Will the Democrats win the Indiana governor race in 2028?,2026-12-19,2028-11-08,0.71,0.7677,warm-up 2026-12-01,50.1,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7681833,Will the Democrats win the Montana governor race in 2028?,2026-12-19,2028-11-08,0.74,0.7955,warm-up 2026-12-01,8.66,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745140,Will Hong Kong have between 120-150mm of precipitation in December?,2026-12-19,2027-03-08,0.7,0.7377,warm-up 2026-12-01,35.89,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745746,"Will ""Little Nightmares VR: Altered Echoes"" win VR Game of the Year at the 2026 Steam Awards?",2026-12-19,2027-02-01,0.595,0.6287,warm-up 2026-12-01,64.79,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745857,"Will ""007 First Light"" win Outstanding Story-Rich Game at the 2026 Steam Awards?",2026-12-19,2027-02-01,0.55,0.5811,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7794322,Will Raphael Warnock run but lose the 2028 Democratic nomination?,2026-12-19,2028-11-08,0.56,0.5855,warm-up 2026-12-01,74.41,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7829833,"Will Staehr have no new team by February 1, 2027?",2026-12-19,2027-02-02,0.61,0.6371,warm-up 2026-12-01,9.72,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7835793,Will Édouard Philippe win the fifth-most votes in the first round of the 2027 French presidential election?,2026-12-19,2027-04-19,0.74,0.8071,warm-up 2026-12-01,3.7,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7836040,Will John Thune be the 2028 Republican nominee for Senate in South Dakota?,2026-12-19,2028-06-07,0.53,0.5762,warm-up 2026-12-01,3.44,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7853188,Will the Democrats win the Louisiana Senate race in 2028?,2026-12-19,2028-11-08,0.74,0.7956,warm-up 2026-12-01,11.06,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7888177,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Hautes-Alpes?,2026-12-19,2027-04-19,0.61,0.6728,warm-up 2026-12-01,6.12,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7888468,Will Édouard Philippe win the most votes in the first round of the 2027 French presidential election from Eure?,2026-12-19,2027-04-19,0.59,0.6518,warm-up 2026-12-01,1.48,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7889455,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from La Réunion?,2026-12-19,2027-04-19,0.67,0.7355,warm-up 2026-12-01,29.48,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7889505,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Nouvelle-Calédonie?,2026-12-19,2027-04-19,0.5,0.555,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7476636,Will London have between 70-85mm of precipitation in December?,2026-12-20,2027-03-08,0.68,0.7173,warm-up 2026-12-01,6.35,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7513109,"Will the total domestic gross for ""Dune: Part Three"" be between $250M and $275M by January 31?",2026-12-20,2027-02-01,0.7,0.7389,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7555972,Will Michael B. Jordan be named People's Sexiest Man Alive in 2027?,2026-12-20,2028-01-01,0.67,0.7097,warm-up 2026-12-01,5.54,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7583171,Will Apple be the largest company by market cap end of 2027?,2026-12-20,2028-01-01,0.58,0.5969,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7679933,Will Google be the second-best AI lab at the end of February 2027?,2026-12-20,2027-03-01,0.59,0.6111,warm-up 2026-12-01,2.95,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680165,Will OpenAI have the best AI model on LiveBench (Coding) at the end of February 2027?,2026-12-20,2027-03-01,0.74,0.7695,warm-up 2026-12-01,1.16,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680215,Will the Republicans win the Georgia Senate race in 2028?,2026-12-20,2028-11-08,0.67,0.729,warm-up 2026-12-01,18.58,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680229,Will the Democrats win the Iowa Senate race in 2028?,2026-12-20,2028-11-08,0.61,0.6679,warm-up 2026-12-01,0.44,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745728,"Will ""Grand Theft Auto V"" win Hall of Fame at the 2026 Steam Awards?",2026-12-20,2027-02-01,0.742,0.781,warm-up 2026-12-01,45.76,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745804,"Will ""TCG Card Shop Simulator"" win This Is My Job Now at the 2026 Steam Awards?",2026-12-20,2027-02-01,0.565,0.5971,warm-up 2026-12-01,13.89,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7807294,Will Ellie Cohanim be the next nominee for US Ambassador to the UN?,2026-12-20,2029-01-20,0.74,0.7963,warm-up 2026-12-01,10.6,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7888849,Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Lot?,2026-12-20,2027-04-19,0.68,0.7431,warm-up 2026-12-01,3.4,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7888908,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Maine-et-Loire?,2026-12-20,2027-04-19,0.7,0.7642,warm-up 2026-12-01,33.45,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7892223,Will J.D. Vance win the Michigan Republican primary?,2026-12-20,2028-11-08,0.62,0.6949,warm-up 2026-12-01,1.42,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7586228,Will NVIDIA be the 2nd largest company by market cap end of January 2027?,2026-12-21,2027-02-01,0.73,0.7537,warm-up 2026-12-01,10.25,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680235,Will the Democrats win the Kansas Senate race in 2028?,2026-12-21,2028-11-08,0.73,0.7863,warm-up 2026-12-01,5.12,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745789,"Will ""PRAGMATA"" win Defies Description at the 2026 Steam Awards?",2026-12-21,2027-02-01,0.649,0.6893,warm-up 2026-12-01,3.1,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745864,"Will ""The Blood of Dawnwalker"" win Outstanding Story-Rich Game at the 2026 Steam Awards?",2026-12-21,2027-02-01,0.749,0.7887,warm-up 2026-12-01,26.61,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7780040,Will no Constitutional Court ruling on Jo Hee-de’s removal occur by June 30?,2026-12-21,2027-07-01,0.68,0.7188,warm-up 2026-12-01,32.11,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7793071,Will Salmo win the Sanremo 2027 Cover Night?,2026-12-21,2027-02-19,0.69,0.7449,warm-up 2026-12-01,27.94,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7891456,"Will open-weight models take between 60% and 65% of OpenRouter tokens the week of December 20, 2027?",2026-12-21,2027-12-27,0.7,0.7395,warm-up 2026-12-01,89.02,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7892192,Will J.D. Vance win the Nevada Republican caucus?,2026-12-21,2028-11-08,0.57,0.621,warm-up 2026-12-01,1.45,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7892230,Will Ron DeSantis win the Michigan Republican primary?,2026-12-21,2028-11-08,0.73,0.7989,warm-up 2026-12-01,4.56,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7909983,Will OpenAI’s valuation be between $1.35T and $1.50T at the end of January 2027?,2026-12-21,2027-01-30,0.74,0.7778,warm-up 2026-12-01,6.48,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7911577,Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -0.2% and 0.0%?,2026-12-21,2027-03-02,0.6,0.6133,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7929936,Will the next Gemini model family be named Gemini Krypton?,2026-12-21,2027-04-01,0.59,0.6035,warm-up 2026-12-01,5.21,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7929942,Will the next Gemini model family be named Gemini Gluon?,2026-12-21,2027-04-01,0.74,0.7638,warm-up 2026-12-01,3.98,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,6920440,"Will ""Encore"" be played last at the 2027 Big Game halftime show?",2026-12-22,2027-02-15,0.608,0.6511,warm-up 2026-12-01,15.99,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7122182,Will Chuck Espy be the Democratic nominee for Mississippi Governor?,2026-12-22,2027-08-04,0.67,0.7291,warm-up 2026-12-01,6.15,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7670701,Will Natasha von Imhof win the 2027 Anchorage mayoral election?,2026-12-22,2027-04-07,0.73,0.7854,warm-up 2026-12-01,3.91,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7680217,Will the Democrats win the Ohio Senate race in 2028?,2026-12-22,2028-11-08,0.5,0.5467,warm-up 2026-12-01,0.03,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7707955,Will the Fed increase interest rates by 25 bps after the June 2027 meeting?,2026-12-22,2027-06-09,0.69,0.7091,warm-up 2026-12-01,100.0,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7745730,"Will ""The Witcher 3: Wild Hunt"" win Hall of Fame at the 2026 Steam Awards?",2026-12-22,2027-02-01,0.708,0.7476,warm-up 2026-12-01,3.54,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7794321,Will Raphael Warnock not announce a run for the Democratic nomination before 2028?,2026-12-22,2028-11-08,0.64,0.6731,warm-up 2026-12-01,4.25,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7835996,Will Patrick Morrisey be the 2028 Republican nominee for Governor of West Virginia?,2026-12-22,2028-05-10,0.63,0.6858,warm-up 2026-12-01,10.95,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7888602,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Haute-Garonne?,2026-12-22,2027-04-19,0.62,0.6831,warm-up 2026-12-01,33.88,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7888642,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Ille-et-Vilaine?,2026-12-22,2027-04-19,0.63,0.6957,warm-up 2026-12-01,5.96,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7889497,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Polynésie française?,2026-12-22,2027-04-19,0.58,0.6436,warm-up 2026-12-01,31.3,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7890168,"Will ""Gamble With Your Friends"" win Better With Friends at the 2026 Steam Awards?",2026-12-22,2027-02-01,0.74,0.7823,warm-up 2026-12-01,1.48,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7891441,"Will open-weight models take between 65% and 70% of OpenRouter tokens the week of March 22, 2027?",2026-12-22,2027-03-29,0.699,0.7377,warm-up 2026-12-01,26.97,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7892193,Will Marco Rubio win the Nevada Republican caucus?,2026-12-22,2028-11-08,0.68,0.7354,warm-up 2026-12-01,4.23,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7892259,Will Sergio Gor be the next nominee for US Secretary of State before 2028?,2026-12-22,2028-01-01,0.69,0.7484,warm-up 2026-12-01,24.98,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7892267,"Will no one be nominated for US Secretary of State by December 31, 2027?",2026-12-22,2028-01-01,0.68,0.7201,warm-up 2026-12-01,36.2,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7289607,Will Viper's Worlds 2026 skin be Kai'Sa?,2026-12-23,2027-07-01,0.697,0.7386,warm-up 2026-12-01,8.41,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7330462,Will the Fear & Greed Index be between 35 and 44 on February 26?,2026-12-23,2027-02-27,0.73,0.7673,warm-up 2026-12-01,27.38,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7535172,Will Partido Popular (PP) win the Asturias regional election?,2026-12-23,2027-05-24,0.64,0.7002,warm-up 2026-12-01,0.08,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7670519,Will Ryana Parks-Shaw win the 2027 Kansas City mayoral election?,2026-12-23,2027-06-23,0.71,0.7716,warm-up 2026-12-01,0.69,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7681868,Will the Democrats win the New Hampshire governor race in 2028?,2026-12-23,2028-11-08,0.63,0.6887,warm-up 2026-12-01,0.03,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7735925,Will the Democrats win the South Carolina Senate race in 2028?,2026-12-23,2028-11-08,0.74,0.7955,warm-up 2026-12-01,0.29,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7829844,"Will karrigan have no new team by February 1, 2027?",2026-12-23,2027-02-02,0.53,0.5472,warm-up 2026-12-01,2.65,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7836094,Will the Democrats win the Indiana Senate race in 2028?,2026-12-23,2028-11-08,0.72,0.7771,warm-up 2026-12-01,3.6,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7836166,"Will Republicans win the Mississippi, Louisiana, and Kentucky governorships?",2026-12-23,2027-11-30,0.68,0.7282,warm-up 2026-12-01,0.49,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7836222,Will Jeff Jackson be the 2028 Democratic nominee for Senate in North Carolina?,2026-12-23,2028-03-08,0.65,0.711,warm-up 2026-12-01,4.88,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7889252,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Yvelines?,2026-12-23,2027-04-19,0.71,0.7734,warm-up 2026-12-01,4.96,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7889255,Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Yvelines?,2026-12-23,2027-04-19,0.72,0.7826,warm-up 2026-12-01,2.52,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7889482,Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Saint-Martin and Saint-Barthélemy?,2026-12-23,2027-04-19,0.64,0.7058,warm-up 2026-12-01,37.12,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7891443,"Will open-weight models take between 75% and 80% of OpenRouter tokens the week of March 22, 2027?",2026-12-23,2027-03-29,0.66,0.6978,warm-up 2026-12-01,3.3,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7911578,Will Brazil's Q4 2026 GDP growth rate (QoQ) be between 0.1% and 0.3%?,2026-12-23,2027-03-02,0.72,0.7422,warm-up 2026-12-01,89.51,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7929941,Will the next Gemini model family be named Gemini Cobalt?,2026-12-23,2027-04-01,0.61,0.6282,warm-up 2026-12-01,54.66,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7967282,Will Alon Asor be the next Israel Police Commissioner?,2026-12-23,2028-01-01,0.56,0.597,warm-up 2026-12-01,7.51,waiting,waiting,0.0,2026-12-27,,0
+learner,warm-up,7971240,Will Tim Burchett be the 2028 Republican nominee for Senate in Tennessee?,2026-12-23,2028-08-04,0.53,0.582,warm-up 2026-12-01,0.94,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6702897,"Will there be exactly 2 government shutdowns by December 31, 2027?",2026-11-06,2028-01-01,0.69,,,37.23,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6684985,Will Vitality Win the PGL Major Singapore 2026?,2026-11-07,2026-12-15,0.74,,,100.0,No,right,33.84,2026-12-27,2026-12-27,0
+rule,warm-up,6702803,255-259 votes for Hakeem Jeffries to be Speaker on first ballot?,2026-11-07,2027-01-04,0.69,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6736295,Will Glenn Jacobs be the next to hold Blackburn's Senate seat by March 31?,2026-11-07,2027-04-01,0.6,,,30.43,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763493,Will Angie Craig be the next to hold Klobuchar's Senate seat by March 31?,2026-11-08,2027-04-01,0.71,,,7.9,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763494,Will Kelly Morrison be the next to hold Klobuchar's Senate seat by March 31?,2026-11-08,2027-04-01,0.52,,,10.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763552,Will Raphaël Glucksmann receive between 10% and 13% of the vote in the first round of the 2027 French presidential election?,2026-11-08,2027-04-18,0.71,,,10.26,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763590,Will 13 or more candidates appear on the first-round ballot of the 2027 French presidential election?,2026-11-09,2027-04-18,0.65,,,24.46,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763845,Will Pete Hegseth be the next to leave the Trump Cabinet before 2029?,2026-11-09,2029-01-01,0.74,,,100.0,No,right,33.84,2026-12-27,2026-12-27,0
+rule,warm-up,6764587,Will 215-219 House members vote to impeach Hegseth by December 31?,2026-11-09,2027-01-01,0.65,,,52.22,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6765361,Will no second mandate to form a government be given after the 2026 Israeli election?,2026-11-09,2027-01-01,0.54,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6702800,244 or fewer votes for Hakeem Jeffries to be Speaker on first ballot?,2026-11-10,2027-01-04,0.72,,,43.23,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6733178,Will Ricardo Estigarribia win the 2028 Paraguay presidential election?,2026-11-10,2028-05-01,0.65,,,9.75,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6661900,"Will Congress override 0 Trump vetoes by December 31, 2027?",2026-11-11,2028-01-01,0.53,,,8.36,No,right,7.22,2026-12-27,2026-12-27,0
+rule,warm-up,6763549,Will Jean-Luc Mélenchon receive 24% or more of the vote in the first round of the 2027 French presidential election?,2026-11-11,2027-04-18,0.72,,,14.42,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6765341,Will Benjamin Netanyahu receive the second mandate to form a government after the 2026 Israeli election?,2026-11-11,2027-01-01,0.57,,,79.48,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6919849,Will Ian Buck be the next CEO of NVIDIA?,2026-11-11,2029-01-01,0.67,,,100.0,No,right,47.6,2026-12-27,2026-12-27,0
+rule,warm-up,6763848,Will Howard Lutnick be the next to leave the Trump Cabinet before 2029?,2026-11-12,2029-01-01,0.73,,,100.0,No,right,35.64,2026-12-27,2026-12-27,0
+rule,warm-up,6919718,Will Nikolas Ferreira be the next President of Brazil's Chamber of Deputies?,2026-11-12,2027-03-01,0.591,,,2.96,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6920592,Will the Gatorade shower at Super Bowl LXI be green/yellow?,2026-11-13,2027-02-15,0.72,,,6.3,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6920968,Will the cure (Olivia Rodrigo) win Best Pop Solo Performance at the 69th Annual GRAMMY Awards?,2026-11-13,2027-02-07,0.73,,,10.95,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6973488,Will the Republicans win Wisconsin in the 2028 Presidential Election?,2026-11-13,2028-11-08,0.59,,,56.09,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6976744,Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be below $4T at the end of 2026?,2026-11-13,2027-01-01,0.59,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6977293,Will Kyle Davis come in third-place on The Voice season 30?,2026-11-13,2026-12-15,0.73,,,7.25,Yes,wrong,-7.35,2026-12-27,2026-12-27,0
+rule,warm-up,6977299,Will Connor Closs come in third-place on The Voice season 30?,2026-11-13,2026-12-15,0.74,,,7.39,No,right,2.5,2026-12-27,2026-12-27,0
+rule,warm-up,6977315,Will Ferryn & Brinkley come in third-place on The Voice season 30?,2026-11-13,2026-12-15,0.59,,,0.08,No,right,0.05,2026-12-27,2026-12-27,0
+rule,warm-up,6996643,Will BERNARR. - Durand Bernarr win Best Progressive R&B Album at the 69th Annual GRAMMY Awards?,2026-11-13,2027-02-07,0.72,,,10.8,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6996654,Will PHOLKS - Leon Thomas win Best Progressive R&B Album at the 69th Annual GRAMMY Awards?,2026-11-13,2027-02-07,0.72,,,7.2,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6920601,Will the 2027 Big Game national anthem last between 110 and 120 seconds?,2026-11-14,2027-02-15,0.57,,,5.7,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6947989,Will the Democrats win the Mississippi governor race in 2027?,2026-11-14,2027-11-03,0.57,,,76.28,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6976743,Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be above $4T at the end of 2026?,2026-11-14,2027-01-01,0.5,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6977298,Will Joe Henley win The Voice: Season 30?,2026-11-14,2026-12-15,0.53,,,4.37,Yes,wrong,-4.47,2026-12-27,2026-12-27,0
+rule,warm-up,6989498,Will NVIDIA's next CEO be an internal candidate?,2026-11-14,2029-01-01,0.57,,,8.48,No,right,6.21,2026-12-27,2026-12-27,0
+rule,warm-up,6989499,Will NVIDIA's next CEO be an external candidate?,2026-11-14,2029-01-01,0.5,,,100.0,No,right,97.5,2026-12-27,2026-12-27,0
+rule,warm-up,6997024,Will Brightside - Ziggy Marley win Best Reggae Album at the 69th Annual GRAMMY Awards?,2026-11-14,2027-02-07,0.72,,,3.62,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6997098,Will Porcelana - Rosalia win Best Global Music Performance at the 69th Annual GRAMMY Awards?,2026-11-14,2027-02-07,0.53,,,1.6,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6997375,Will La Perla - Rosalia & Yahritza Y Su Esencia win Best Latin Song at the 69th Annual GRAMMY Awards?,2026-11-14,2027-02-07,0.57,,,12.82,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6999516,Will 4 Jensen Huang affairs be reported by December 31?,2026-11-14,2027-01-01,0.74,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6999588,Will Jensen Huang join SpaceX next?,2026-11-14,2028-01-01,0.71,,,1.73,No,right,0.68,2026-12-27,2026-12-27,0
+rule,warm-up,7000401,Will UK GDP growth in Q4 2026 be between 0.2% and 0.3%?,2026-11-14,2027-02-12,0.56,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6919851,Will Rene Haas be the next CEO of NVIDIA?,2026-11-15,2029-01-01,0.748,,,100.0,No,right,32.43,2026-12-27,2026-12-27,0
+rule,warm-up,6992354,"Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?",2026-11-15,2028-01-01,0.6,,,18.03,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6999601,Will Jensen Huang found a new company next?,2026-11-15,2028-01-01,0.72,,,100.0,No,right,37.49,2026-12-27,2026-12-27,0
+rule,warm-up,7029461,Will the next Gemini model family be named Gemini Krypton?,2026-11-15,2027-01-01,0.59,,,100.0,No,right,67.44,2026-12-27,2026-12-27,0
+rule,warm-up,7032227,Will Anthropic open between $90 and $100 on its first trading day?,2026-11-15,2028-01-01,0.59,,,60.9,No,right,41.07,2026-12-27,2026-12-27,0
+rule,warm-up,7027911,Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?,2026-11-16,2027-03-17,0.68,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7028098,Will the US rank 19th or higher in the World Happiness Report 2027?,2026-11-16,2027-04-01,0.55,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7029348,Will Strait of Hormuz traffic not return to normal in 2027?,2026-11-16,2028-01-01,0.62,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6920591,Will the Gatorade shower at Super Bowl LXI be orange?,2026-11-17,2027-02-15,0.73,,,3.65,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6996275,Will Anthropic's IPO price be between $76.00 and $78.00?,2026-11-17,2028-01-01,0.74,,,43.87,No,right,14.84,2026-12-27,2026-12-27,0
+rule,warm-up,6998119,Will Urmas Reinsalu be the next Prime Minister of Estonia?,2026-11-17,2027-03-08,0.62,,,58.72,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6998120,Will Mihhail Kõlvart be the next Prime Minister of Estonia?,2026-11-17,2027-03-08,0.72,,,40.68,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6999515,Will 3 Jensen Huang affairs be reported by December 31?,2026-11-17,2027-01-01,0.5,,,100.0,No,right,97.5,2026-12-27,2026-12-27,0
+rule,warm-up,6999602,"Will Jensen Huang not join any company by December 31, 2027?",2026-11-17,2028-01-01,0.63,,,57.5,No,right,32.71,2026-12-27,2026-12-27,0
+rule,warm-up,7000403,Will UK GDP growth in Q4 2026 be between 0.4% and 0.5%?,2026-11-17,2027-02-12,0.71,,,0.89,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7004259,Will Sweet Nuthins - Kehlani feat. Leon Thomas win Best R&B Collaboration or Duo/Group Performance at the 69th Annual GRAMMY Awards?,2026-11-17,2027-02-07,0.64,,,6.98,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7028077,Will Iceland be 2nd in the World Happiness Report 2027?,2026-11-17,2027-04-01,0.69,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6702802,250-254 votes for Hakeem Jeffries to be Speaker on first ballot?,2026-11-18,2027-01-04,0.56,,,39.3,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763548,Will Jean-Luc Mélenchon receive between 21% and 24% of the vote in the first round of the 2027 French presidential election?,2026-11-18,2027-04-18,0.68,,,38.37,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6999656,Will Anthropic stock rise between 20% and 30% on IPO day?,2026-11-18,2028-01-01,0.73,,,48.05,No,right,17.12,2026-12-27,2026-12-27,0
+rule,warm-up,6999657,Will Anthropic stock rise between 30% and 50% on IPO day?,2026-11-18,2028-01-01,0.706,,,100.0,No,right,40.17,2026-12-27,2026-12-27,0
+rule,warm-up,6999663,Will Anthropic close between $90 and $100 on its first trading day?,2026-11-18,2028-01-01,0.74,,,100.0,Yes,wrong,-101.3,2026-12-27,2026-12-27,0
+rule,warm-up,7098986,39 or more votes for Chuck Schumer for Senate Democratic Leader?,2026-11-18,2029-01-04,0.57,,,55.96,No,right,41.01,2026-12-27,2026-12-27,0
+rule,warm-up,7104580,Will Mexico GDP growth in Q4 2026 be between 1.5% and 2.0%?,2026-11-18,2027-01-29,0.68,,,32.66,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7105278,Will Germany GDP growth in Q4 2026 be between 1.6% and 1.8%?,2026-11-18,2027-01-31,0.73,,,17.56,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7105279,Will Germany GDP growth in Q4 2026 be at least 1.9%?,2026-11-18,2027-01-31,0.51,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7105338,Will Eurozone GDP growth in Q4 2026 be between 0.8% and 1.1%?,2026-11-18,2027-01-31,0.74,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7105339,Will Eurozone GDP growth in Q4 2026 be between 1.2% and 1.5%?,2026-11-18,2027-01-31,0.64,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7107380,David Lisnard French presidential odds runner-up on December 31?,2026-11-18,2026-12-31,0.5,,,93.41,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6986407,Will the South African Reserve Bank decrease the repo rate by 50+ bps at the May meeting?,2026-11-19,2027-05-27,0.69,,,3.45,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6998126,Will Jonatan Vseviov be the next Prime Minister of Estonia?,2026-11-19,2027-03-08,0.66,,,0.82,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7104764,JD Vance 2028 presidential odds leader on December 31?,2026-11-19,2026-12-31,0.71,,,58.23,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6986409,Will the South African Reserve Bank make no change to the repo rate at the May meeting?,2026-11-20,2027-05-27,0.59,,,3.36,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7002569,Will The Pitt win Best Television Series – Drama at the 84th Golden Globes?,2026-11-20,2027-01-11,0.59,,,35.97,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151869,Will Jon Ossoff not announce a run for the Democratic nomination before 2028?,2026-11-20,2028-11-08,0.57,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151882,Will Alexandria Ocasio-Cortez not announce a run for the Democratic nomination before 2028?,2026-11-20,2028-11-08,0.54,,,0.25,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151883,Will Alexandria Ocasio-Cortez run but lose the 2028 Democratic nomination?,2026-11-20,2028-11-08,0.74,,,86.17,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151888,Will Marco Rubio win the Republican nomination but lose the 2028 election?,2026-11-20,2028-11-08,0.69,,,1.72,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151893,Will Ron DeSantis not announce a run for the Republican nomination before 2028?,2026-11-20,2028-11-08,0.6,,,3.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151902,Will Kamala Harris run but lose the 2028 Democratic nomination?,2026-11-20,2028-11-08,0.56,,,41.73,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151906,Will Josh Shapiro not announce a run for the Democratic nomination before 2028?,2026-11-20,2028-11-08,0.74,,,48.29,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7107381,Jean-Luc Mélenchon French presidential odds runner-up on December 31?,2026-11-21,2026-12-31,0.71,,,2.66,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7128907,Will the 2026-27 Arctic sea ice max be between 14.2m and 14.5m sq km?,2026-11-21,2027-04-02,0.72,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7150916,Will Take-Two report 48 million or more GTA VI units sold before 2027?,2026-11-21,2027-01-01,0.54,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7156573,Will Israel win the public vote for Eurovision 2027?,2026-11-21,2027-05-16,0.53,,,42.98,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7179280,Will Anthropic’s market capitalization be between $1.00T and $1.25T at the end of December 2026?,2026-11-21,2027-01-01,0.72,,,1.68,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7126288,"Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",2026-11-22,2027-12-31,0.53,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151886,Will Marco Rubio not announce a run for the Republican nomination before 2028?,2026-11-22,2028-11-08,0.57,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7179890,Will no Israeli government be formed after the 2026 Knesset election?,2026-11-22,2028-01-01,0.62,,,65.12,No,right,38.67,2026-12-27,2026-12-27,0
+rule,warm-up,7104582,Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?,2026-11-23,2027-01-29,0.727,,,7.27,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6920590,Will the Gatorade shower at Super Bowl LXI be blue?,2026-11-24,2027-02-15,0.71,,,0.89,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6948066,Will the Democrats win the Louisiana governor race in 2027?,2026-11-24,2027-11-21,0.61,,,0.24,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7104786,Alexandria Ocasio-Cortez Democratic nomination odds leader on December 31?,2026-11-24,2026-12-31,0.65,,,8.12,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7121163,Will J.D. Vance not announce a run for the Republican nomination before 2028?,2026-11-24,2028-11-08,0.67,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7121164,Will J.D. Vance run but lose the 2028 Republican nomination?,2026-11-24,2028-11-08,0.65,,,7.65,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7134602,Will Jensen Huang be named NVIDIA's next CEO and Nvidia's market cap be below $4T at the end of 2026?,2026-11-24,2027-01-01,0.605,,,14.61,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7152831,Will David Lisnard receive 16% or more of the vote in the first round of the 2027 French presidential election?,2026-11-24,2027-04-18,0.71,,,0.03,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7027913,Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?,2026-11-25,2027-03-17,0.73,,,2.3,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7126287,"Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31, 2027?",2026-11-25,2027-12-31,0.73,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7153176,Will Anne Hathaway win Best Supporting Actress at the 32nd Critics Choice Awards?,2026-11-25,2027-01-04,0.6,,,7.35,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7179885,Will the next Israeli government be supported by the change bloc and Haredi parties?,2026-11-25,2028-01-01,0.6,,,40.53,No,right,26.21,2026-12-27,2026-12-27,0
+rule,warm-up,7300032,Will You Can See Everything win Best Picture at the 32nd Critics Choice Awards?,2026-11-25,2027-01-04,0.57,,,40.7,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763843,Will Marco Rubio be the next to leave the Trump Cabinet before 2029?,2026-11-26,2029-01-01,0.72,,,34.88,No,right,13.08,2026-12-27,2026-12-27,0
+rule,warm-up,7134601,Will Jensen Huang be named NVIDIA's next CEO and Nvidia's market cap be above $4T at the end of 2026?,2026-11-26,2027-01-01,0.673,,,60.13,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151870,Will Jon Ossoff run but lose the 2028 Democratic nomination?,2026-11-26,2028-11-08,0.72,,,71.51,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7152814,Will David Lisnard receive less than 7% of the vote in the first round of the 2027 French presidential election?,2026-11-26,2027-04-18,0.73,,,10.91,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7299952,Will Sierra Leone be last in the World Happiness Report 2027?,2026-11-26,2027-04-01,0.7,,,3.48,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7300009,Will The Odyssey win Best Picture at the 32nd Critics Choice Awards?,2026-11-26,2027-01-04,0.58,,,26.11,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7302122,Will Elon Musk post 1400+ tweets in December 2026?,2026-11-26,2027-01-01,0.67,,,51.82,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7345795,Will there be fewer than 3 ChatGPT outages in December 2026?,2026-11-26,2027-01-01,0.57,,,37.83,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7027912,Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?,2026-11-27,2027-03-17,0.71,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7128906,Will the 2026-27 Arctic sea ice max be less than 14.2m sq km?,2026-11-27,2027-04-02,0.68,,,4.84,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7150910,Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?,2026-11-27,2027-01-01,0.722,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151887,Will Marco Rubio run but lose the 2028 Republican nomination?,2026-11-27,2028-11-08,0.66,,,84.91,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7294881,Will There be 20-24 Knife Kills at PGL Major Singapore 2026?,2026-11-27,2027-01-13,0.63,,,9.45,No,right,5.38,2026-12-27,2026-12-27,0
+rule,warm-up,7326339,Will the Central Bank of Chile decrease the monetary policy rate by 50+ bps at the April meeting?,2026-11-27,2027-04-27,0.59,,,2.95,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7345800,Will Claude go down fewer than 5 times in December 2026?,2026-11-27,2027-01-01,0.62,,,3.1,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7346295,Will Anthropic have the best AI model on LiveBench (Coding) at the end of January 2027?,2026-11-27,2027-02-01,0.72,,,11.62,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7346301,Will Google have the best AI model on LiveBench (Coding) at the end of January 2027?,2026-11-27,2027-02-01,0.73,,,8.29,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7360320,NVIDIA (NVDA) Q4 adjusted gross margin from 71.75% to under 72.25%?,2026-11-27,2027-02-25,0.65,,,4.88,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7287881,Will Satanic have the most kills at BLAST Slam IX Playoffs?,2026-11-28,2026-12-30,0.68,,,6.8,No,right,3.09,2026-12-27,2026-12-27,0
+rule,warm-up,7287886,Will m1CKe have the most kills at BLAST Slam IX Playoffs?,2026-11-28,2026-12-30,0.73,,,14.28,Yes,wrong,-14.47,2026-12-27,2026-12-27,0
+rule,warm-up,7288501,Will phzy have the most AWP kills at PGL Major Singapore 2026?,2026-11-28,2027-01-13,0.697,,,3.49,No,right,1.46,2026-12-27,2026-12-27,0
+rule,warm-up,7334676,Will the Bank of Japan decrease the uncollateralized overnight call rate by 50+ bps at the April meeting?,2026-11-28,2027-04-28,0.64,,,12.8,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7334679,Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the April meeting?,2026-11-28,2027-04-28,0.71,,,58.56,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7371820,"Will the total domestic gross for ""The Hunger Games: Sunrise on the Reaping"" be between $320M and $340M by December 31?",2026-11-28,2027-01-01,0.7,,,75.61,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7001783,Will the Bank of Korea make no change to the base rate at the April meeting?,2026-11-29,2027-04-09,0.6,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7001784,Will the Bank of Korea increase the base rate by 25 bps at the April meeting?,2026-11-29,2027-04-09,0.595,,,3.69,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7294745,Will ropz be the PGL Major Singapore 2026 MVP?,2026-11-29,2027-01-13,0.737,,,43.3,No,right,14.88,2026-12-27,2026-12-27,0
+rule,warm-up,7346304,Will OpenAI have the best AI model on LiveBench (Coding) at the end of January 2027?,2026-11-29,2027-02-01,0.74,,,34.92,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7359757,Will Japan Q4 GDP growth (annualized) be between 0.0% and 0.8%?,2026-11-29,2027-02-16,0.71,,,15.18,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7390000,Will the Bank of Russia make no change to the key rate at the April meeting?,2026-11-29,2027-04-30,0.54,,,56.13,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403210,Will T1 win the LCK Cup 2027?,2026-11-29,2027-04-01,0.68,,,6.8,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403667,Will Karmine Corp win LEC Winter 2027?,2026-11-29,2027-04-01,0.63,,,9.79,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763513,Will Marine Le Pen receive between 31% and 34% of the vote in the first round of the 2027 French presidential election?,2026-11-30,2027-04-18,0.74,,,7.4,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763854,Will Doug Collins be the next to leave the Trump Cabinet before 2029?,2026-11-30,2029-01-01,0.7,,,0.88,No,right,0.36,2026-12-27,2026-12-27,0
+rule,warm-up,7098988,18-20 votes for Chris Van Hollen for Senate Democratic Leader?,2026-11-30,2029-01-04,0.72,,,19.58,No,right,7.34,2026-12-27,2026-12-27,0
+rule,warm-up,7179281,Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026?,2026-11-30,2027-01-01,0.72,,,27.87,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7288493,Will m0NESY have the most AWP kills at PGL Major Singapore 2026?,2026-11-30,2027-01-13,0.623,,,0.78,No,right,0.46,2026-12-27,2026-12-27,0
+rule,warm-up,7295119,Will There be 170-189 HE Grenade Kills at PGL Major Singapore 2026?,2026-11-30,2027-01-13,0.509,,,0.15,No,right,0.14,2026-12-27,2026-12-27,0
+rule,warm-up,7323572,Will Ancient be the most played map at PGL Major Singapore 2026?,2026-11-30,2027-01-13,0.5,,,2.0,No,right,1.95,2026-12-27,2026-12-27,0
+rule,warm-up,7323575,Will Dust II be the most played map at PGL Major Singapore 2026?,2026-11-30,2027-01-13,0.58,,,56.34,Yes,wrong,-57.52,2026-12-27,2026-12-27,0
+rule,warm-up,7326341,Will the Central Bank of Chile make no change to the monetary policy rate at the April meeting?,2026-11-30,2027-04-27,0.73,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7345796,Will there be exactly 3 ChatGPT outages in December 2026?,2026-11-30,2027-01-01,0.69,,,10.96,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7345803,Will Claude go down 8-10 times in December 2026?,2026-11-30,2027-01-01,0.74,,,4.78,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403640,Will Bilibili Gaming win LPL 2027 Split 1?,2026-11-30,2027-04-08,0.69,,,70.28,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403727,Will Bilibili Gaming win the LPL 2027 season?,2026-11-30,2028-01-01,0.66,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403788,Will Karmine Corp win the LEC 2027 season?,2026-11-30,2028-01-01,0.73,,,20.51,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7404049,Will Cloud9 win LCS 2027 Split 1?,2026-11-30,2027-04-01,0.68,,,3.74,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7098985,36-38 votes for Chuck Schumer for Senate Democratic Leader?,2026-12-01,2029-01-04,0.66,,,8.03,Yes,wrong,-8.17,2026-12-27,2026-12-27,0
+rule,warm-up,7121719,Will Michele Tafoya be the Republican nominee for the Minnesota Senate special election?,2026-12-01,2027-08-11,0.72,,,56.55,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7122165,Will Lynn Fitch be the Republican nominee for Mississippi Governor?,2026-12-01,2027-08-04,0.71,,,4.79,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7179887,"Will the next Israeli government be supported by the change bloc, Arab parties, and Haredi parties?",2026-12-01,2028-01-01,0.59,,,46.3,Yes,wrong,-47.25,2026-12-27,2026-12-27,0
+rule,warm-up,7345802,Will Claude go down 5-7 times in December 2026?,2026-12-01,2027-01-01,0.54,,,2.7,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7390001,Will the Bank of Russia increase the key rate by 25 bps at the April meeting?,2026-12-01,2027-04-30,0.63,,,3.15,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403724,Will T1 win the LCK 2027 season playoffs?,2026-12-01,2028-01-01,0.67,,,21.04,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7404054,Will Sentinels win LCS 2027 Split 1?,2026-12-01,2027-04-01,0.67,,,5.4,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7476628,Will Hong Kong have between 20-45mm of precipitation in December?,2026-12-01,2027-03-08,0.69,,,13.8,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7104581,Will Mexico GDP growth in Q4 2026 be between 2.0% and 2.5%?,2026-12-02,2027-01-29,0.74,,,68.9,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7122158,Will Jim Hood be the Democratic nominee for Mississippi Governor?,2026-12-02,2027-08-04,0.71,,,18.33,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7122160,Will Shad White be the Republican nominee for Mississippi Governor?,2026-12-02,2027-08-04,0.72,,,1.26,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7157280,Will Pale Alison x Minimal Wind win Eesti Laul 2027?,2026-12-02,2027-01-31,0.65,,,9.39,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403641,Will Anyone's Legend win LPL 2027 Split 1?,2026-12-02,2027-04-08,0.74,,,3.7,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403731,Will Anyone's Legend win the LPL 2027 season?,2026-12-02,2028-01-01,0.72,,,2.52,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7404053,Will LYON win LCS 2027 Split 1?,2026-12-02,2027-04-01,0.69,,,0.54,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7483135,Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?,2026-12-02,2027-02-01,0.62,,,100.0,No,right,59.39,2026-12-27,2026-12-27,0
+rule,warm-up,7288498,Will ArtFr0st have the most AWP kills at PGL Major Singapore 2026?,2026-12-03,2027-01-13,0.709,,,2.46,No,right,0.97,2026-12-27,2026-12-27,0
+rule,warm-up,7323582,Will Mirage be the most played map at PGL Major Singapore 2026?,2026-12-03,2027-01-13,0.54,,,6.59,No,right,5.46,2026-12-27,2026-12-27,0
+rule,warm-up,7508352,Will Rama Duwaji be named StopAntisemitism's 2026 Antisemite of the Year?,2026-12-03,2027-04-01,0.63,,,3.15,No,right,1.79,2026-12-27,2026-12-27,0
+rule,warm-up,7121768,Will Kelly Morrison be the Democratic nominee for the Minnesota Senate special election?,2026-12-04,2027-08-11,0.52,,,29.63,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7151901,Will Kamala Harris not announce a run for the Democratic nomination before 2028?,2026-12-04,2028-11-08,0.51,,,54.75,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7288504,Will stavn have the most AWP kills at PGL Major Singapore 2026?,2026-12-04,2027-01-13,0.5,,,100.0,Yes,wrong,-102.5,2026-12-27,2026-12-27,0
+rule,warm-up,7294759,Will donk be the PGL Major Singapore 2026 MVP?,2026-12-04,2027-01-13,0.653,,,14.69,No,right,7.55,2026-12-27,2026-12-27,0
+rule,warm-up,7360319,NVIDIA (NVDA) Q4 adjusted gross margin from 71.25% to under 71.75%?,2026-12-04,2027-02-25,0.63,,,3.15,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7371932,Will Li Shulei be the next member of China’s Politburo Standing Committee?,2026-12-04,2028-01-01,0.702,,,19.34,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7371933,Will Zhang Guoqing be the next member of China’s Politburo Standing Committee?,2026-12-04,2028-01-01,0.69,,,2.26,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7389999,Will the Bank of Russia decrease the key rate by 25 bps at the April meeting?,2026-12-04,2027-04-30,0.73,,,55.01,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7505089,Will Dario Amodei be the Financial Times Person of the Year for 2026?,2026-12-04,2027-02-01,0.6,,,5.9,Yes,wrong,-6.02,2026-12-27,2026-12-27,0
+rule,warm-up,7516766,Will Vox have 3 ministers in the next Spanish government?,2026-12-04,2027-04-01,0.68,,,1.7,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7534562,Will Alberto Nadal be the next Spanish Minister of Economy?,2026-12-04,2027-04-01,0.71,,,55.51,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7535743,Will Yoshitaka Ban win the 2027 Sapporo mayoral election?,2026-12-04,2027-04-12,0.68,,,6.8,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7538988,Will José Ramos-Horta win the 2027 Timor-Leste presidential election?,2026-12-04,2027-05-01,0.64,,,5.9,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7545730,Will the Bank of Brazil decrease the target for the Selic rate by 25 bps at the April meeting?,2026-12-04,2027-04-28,0.6,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7545731,Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting?,2026-12-04,2027-04-28,0.62,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7153091,Will Andrew Garfield win Best Supporting Actor at the 32nd Critics Choice Awards?,2026-12-05,2027-01-04,0.74,,,3.7,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7477583,Will a team from LPL (China) win MSI 2027?,2026-12-05,2027-09-01,0.73,,,21.47,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7492799,"Will no one be elected KMT Chairperson by June 30, 2028?",2026-12-05,2028-07-01,0.57,,,12.27,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7512269,"Will the total domestic gross for ""Avengers: Doomsday"" be between $1B and $1.1B by January 31?",2026-12-05,2027-02-01,0.72,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7516698,Will Lu Shiow-yen win the KMT nomination to contest the 2028 Taiwanese presidential election?,2026-12-05,2028-01-01,0.59,,,38.51,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7516767,Will Vox have 4 ministers in the next Spanish government?,2026-12-05,2027-04-01,0.62,,,36.11,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7535191,Will Partido Popular (PP) win the Castilla-La Mancha regional election?,2026-12-05,2027-05-24,0.69,,,0.63,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7556056,Will Emir Zildžović be the next Serbian Minister of Finance?,2026-12-05,2027-04-01,0.58,,,21.75,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7556057,Will Dejan Šoškić be the next Serbian Minister of Finance?,2026-12-05,2027-04-01,0.61,,,51.36,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7556059,Will Ognjen Pribićević be the next Serbian Minister of Foreign Affairs?,2026-12-05,2027-04-01,0.62,,,10.85,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7121165,Will J.D. Vance win the Republican nomination but lose the 2028 election?,2026-12-06,2028-11-08,0.74,,,38.53,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7179886,Will the next Israeli government be supported by the change bloc and Arab parties?,2026-12-06,2028-01-01,0.661,,,14.61,No,right,7.25,2026-12-27,2026-12-27,0
+rule,warm-up,7558065,Will the ECB make no change to the deposit facility rate at the April meeting?,2026-12-06,2027-04-29,0.5,,,80.25,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7583171,Will Apple be the largest company by market cap end of 2027?,2026-12-06,2028-01-01,0.53,,,28.79,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7586227,Will Alphabet be the 2nd largest company by market cap end of January 2027?,2026-12-06,2027-02-01,0.6,,,3.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7505438,Will Alysa Liu be TIME's Athlete of the Year for 2026?,2026-12-07,2027-02-01,0.69,,,100.0,No,right,43.38,2026-12-27,2026-12-27,0
+rule,warm-up,7534539,Will Carlos Hernández Quero be the next Spanish Minister of Labour?,2026-12-07,2027-04-01,0.74,,,8.11,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7535769,Will the Indian National Congress (INC) win the most seats in the next Manipur Legislative Assembly election?,2026-12-07,2027-04-01,0.66,,,60.92,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7538666,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Bretagne?,2026-12-07,2027-04-19,0.7,,,23.4,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7549138,Will Hinge be the top dating app on the US App Store on February 15?,2026-12-07,2027-02-16,0.52,,,28.22,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7578675,Will the US add at least 125k jobs in December?,2026-12-07,2027-01-09,0.69,,,15.41,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7586683,"Will the next Russia-Georgia senior diplomatic meeting take place in Georgia by June 30, 2027?",2026-12-07,2027-07-01,0.61,,,16.04,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7294742,Will ZywOo be the PGL Major Singapore 2026 MVP?,2026-12-08,2027-01-13,0.74,,,44.88,No,right,15.19,2026-12-27,2026-12-27,0
+rule,warm-up,7299827,Will Krillion be the #1 searched game on Google this year?,2026-12-08,2027-03-31,0.733,,,100.0,No,right,35.09,2026-12-27,2026-12-27,0
+rule,warm-up,7400841,Will Lyndsey Brunette win the 2027 Wisconsin Supreme Court election?,2026-12-08,2027-04-07,0.63,,,5.63,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403809,Will LYON win the LCS 2027 season?,2026-12-08,2028-01-01,0.51,,,6.38,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7476630,Will Hong Kong have 65mm or more of precipitation in December?,2026-12-08,2027-03-08,0.59,,,18.16,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7505437,Will Jalen Brunson be TIME's Athlete of the Year for 2026?,2026-12-08,2027-02-01,0.72,,,97.31,Yes,wrong,-98.67,2026-12-27,2026-12-27,0
+rule,warm-up,7535773,Will the Kuki People's Alliance (KPA) win the most seats in the next Manipur Legislative Assembly election?,2026-12-08,2027-04-01,0.739,,,2.43,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7538664,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Bretagne?,2026-12-08,2027-04-19,0.54,,,79.27,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7538710,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Nouvelle-Aquitaine?,2026-12-08,2027-04-19,0.52,,,11.18,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7538734,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Provence-Alpes-Côte d'Azur?,2026-12-08,2027-04-19,0.7,,,32.14,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7540693,Will the Central Bank of Colombia make no change to the monetary policy interest rate at the January meeting?,2026-12-08,2027-01-29,0.6,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7556060,Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?,2026-12-08,2027-04-01,0.5,,,26.5,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7557169,Will the Bank of England make no change to the Bank Rate at the April meeting?,2026-12-08,2027-04-29,0.6,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7586232,Will Alphabet be the 3rd largest company by market cap end of January 2027?,2026-12-08,2027-02-01,0.64,,,18.68,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7586236,Will Microsoft be the 3rd largest company by market cap end of January 2027?,2026-12-08,2027-02-01,0.65,,,69.24,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7476629,Will Hong Kong have between 45-65mm of precipitation in December?,2026-12-09,2027-03-08,0.74,,,61.19,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7534525,Will Alma Ezcurra be the next Spanish Minister of Labour?,2026-12-09,2027-04-01,0.74,,,69.85,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7535180,Will Coalición Canaria (CCa) win the Canary Islands regional election?,2026-12-09,2027-05-24,0.51,,,10.26,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7535232,Will Partit dels Socialistes de Catalunya (PSC) win the Barcelona city council election?,2026-12-09,2027-05-24,0.53,,,13.24,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7540694,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the January meeting?,2026-12-09,2027-01-29,0.68,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7670053,"Will no one replace Pete Hegseth as Secretary of Defense by December 31, 2027?",2026-12-09,2028-01-01,0.54,,,23.09,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7288499,Will w0nderful have the most AWP kills at PGL Major Singapore 2026?,2026-12-10,2027-01-13,0.74,,,100.0,No,right,33.84,2026-12-27,2026-12-27,0
+rule,warm-up,7324059,Will Navajo Stirling fight Magomed Ankalaev next?,2026-12-10,2027-11-24,0.7,,,72.37,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7505417,Will Greg Abel be TIME's CEO of the Year for 2026?,2026-12-10,2027-02-01,0.59,,,2.95,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7535744,Will Takuya Irisawa win the 2027 Sapporo mayoral election?,2026-12-10,2027-04-12,0.66,,,6.6,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7535745,Will Yutaka Arai win the 2027 Sapporo mayoral election?,2026-12-10,2027-04-12,0.5,,,5.48,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7535766,Will the Indian National Congress (INC) win the most seats in the next Uttarakhand Legislative Assembly election?,2026-12-10,2027-04-01,0.7,,,6.5,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7535870,820-839 votes for Ilse Aigner for President of Germany?,2026-12-10,2027-01-31,0.74,,,3.52,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7540706,Will the Central Bank of Colombia make no change to the monetary policy interest rate at the March meeting?,2026-12-10,2027-03-31,0.56,,,79.46,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7557170,Will the Bank of England increase the Bank Rate by 25 bps at the April meeting?,2026-12-10,2027-04-29,0.57,,,1.42,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7679884,Will Anthropic have the best Math AI model at the end of February 2027?,2026-12-10,2027-03-01,0.73,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7679914,Will Alibaba have the best Chinese AI model at the end of February 2027?,2026-12-10,2027-03-01,0.72,,,96.74,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680008,Will Anthropic be the #3 AI Lab at the end of February 2027 (Style Control On)?,2026-12-10,2027-03-01,0.63,,,33.72,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680050,Will Google be the second-best Code Arena | WebDev AI lab at the end of February 2027?,2026-12-10,2027-03-01,0.69,,,17.03,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680261,Will Chris Deluzio be the 2028 Democratic nominee for Senate in Pennsylvania?,2026-12-10,2028-04-26,0.64,,,12.81,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763509,Will Marine Le Pen receive less than 28% of the vote in the first round of the 2027 French presidential election?,2026-12-11,2027-04-18,0.73,,,0.91,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763511,Will Marine Le Pen receive between 28% and 31% of the vote in the first round of the 2027 French presidential election?,2026-12-11,2027-04-18,0.65,,,8.94,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7505099,Will Mark Carney be the Financial Times Person of the Year for 2026?,2026-12-11,2027-02-01,0.746,,,100.0,No,right,32.78,2026-12-27,2026-12-27,0
+rule,warm-up,7505416,Will Lip-Bu Tan be TIME's CEO of the Year for 2026?,2026-12-11,2027-02-01,0.534,,,5.33,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7512270,"Will the total domestic gross for ""Avengers: Doomsday"" be between $1.1B and $1.2B by January 31?",2026-12-11,2027-02-01,0.742,,,8.29,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7513112,"Will the total domestic gross for ""Dune: Part Three"" be between $325M and $350M by January 31?",2026-12-11,2027-02-01,0.69,,,3.02,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7532507,Will Cuca Gamarra be the next Spanish Minister of the Interior?,2026-12-11,2027-04-01,0.61,,,11.25,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7540695,Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the January meeting?,2026-12-11,2027-01-29,0.73,,,16.09,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7540707,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the March meeting?,2026-12-11,2027-03-31,0.68,,,3.4,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7540715,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the April meeting?,2026-12-11,2027-04-30,0.74,,,3.7,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7579753,Will KC Crosbie win the RNC Chair election?,2026-12-11,2027-04-01,0.74,,,11.21,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7586229,Will Microsoft be the 2nd largest company by market cap end of January 2027?,2026-12-11,2027-02-01,0.69,,,7.5,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403643,Will JD Gaming win LPL 2027 Split 1?,2026-12-12,2027-04-08,0.71,,,9.24,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7476643,Will Seattle have less than 3.5 inches of precipitation in December?,2026-12-12,2027-03-08,0.69,,,6.9,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7492789,Will Lu Shiow-yen be the next KMT Chairperson?,2026-12-12,2028-07-01,0.732,,,7.5,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7586676,"Will the next Russia-Georgia senior diplomatic meeting take place in Russia by June 30, 2027?",2026-12-12,2027-07-01,0.53,,,8.29,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7670709,Will Andrew Ginther win the 2027 Columbus mayoral election?,2026-12-12,2027-11-03,0.51,,,5.42,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680073,Will Z.ai be the third-best Chinese AI company at the end of February 2027?,2026-12-12,2027-03-01,0.69,,,10.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680088,Will Anthropic be the best AI lab at the end of February 2027?,2026-12-12,2027-03-01,0.7,,,13.99,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7726301,Will December 2026 Core CPI YoY be 2.8%?,2026-12-12,2027-01-13,0.65,,,28.9,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7729378,Will December 2026 CPI MoM be 0.0%?,2026-12-12,2027-01-13,0.66,,,48.49,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7737796,Will 1 Fed rate hike happen in 2027?,2026-12-12,2028-01-01,0.72,,,9.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7294748,Will KSCERATO be the PGL Major Singapore 2026 MVP?,2026-12-13,2027-01-13,0.647,,,4.1,No,right,2.16,2026-12-27,2026-12-27,0
+rule,warm-up,7294750,Will molodoy be the PGL Major Singapore 2026 MVP?,2026-12-13,2027-01-13,0.555,,,100.0,Yes,wrong,-102.22,2026-12-27,2026-12-27,0
+rule,warm-up,7330463,Will the Fear & Greed Index be between 45 and 55 on February 26?,2026-12-13,2027-02-27,0.54,,,1.48,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7512271,"Will the total domestic gross for ""Avengers: Doomsday"" be between $1.2B and $1.3B by January 31?",2026-12-13,2027-02-01,0.63,,,6.3,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7534561,Will Francisco Conde be the next Spanish Minister of Economy?,2026-12-13,2027-04-01,0.69,,,20.7,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7670697,Will Chris Hollins win the 2027 Houston mayoral election?,2026-12-13,2027-11-03,0.7,,,0.2,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7679945,Will Meta be the third-best AI lab at the end of February 2027?,2026-12-13,2027-03-01,0.57,,,11.36,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7695235,Will the Reserve Bank of New Zealand make no change to the official cash rate at the May meeting?,2026-12-13,2027-05-05,0.58,,,99.85,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745718,"Will ""Resident Evil Requiem"" win Game of the Year at the 2026 Steam Awards?",2026-12-13,2027-02-01,0.72,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745742,"Will ""Hot Dogs, Horseshoes & Hand Grenades"" win VR Game of the Year at the 2026 Steam Awards?",2026-12-13,2027-02-01,0.58,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745764,"Will ""Slay the Spire 2"" win Best Handheld Game at the 2026 Steam Awards?",2026-12-13,2027-02-01,0.57,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745825,"Will ""MECCHA CHAMELEON"" win Better With Friends at the 2026 Steam Awards?",2026-12-13,2027-02-01,0.683,,,36.56,No,right,16.39,2026-12-27,2026-12-27,0
+rule,warm-up,7359758,Will Japan Q4 GDP growth (annualized) be between 0.8% and 1.6%?,2026-12-14,2027-02-16,0.58,,,12.13,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7670628,Will Will Pritchard win the 2027 Indianapolis mayoral election?,2026-12-14,2027-11-03,0.53,,,2.65,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7679921,Will Xiaomi have the best Chinese AI model at the end of February 2027?,2026-12-14,2027-03-01,0.65,,,11.14,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7726287,Will December 2026 CPI YoY be 3.4%?,2026-12-14,2027-01-13,0.66,,,50.04,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7737797,Will 2 Fed rate hikes happen in 2027?,2026-12-14,2028-01-01,0.66,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745783,"Will ""How to Fish"" win Defies Description at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.61,,,27.14,No,right,16.82,2026-12-27,2026-12-27,0
+rule,warm-up,7745787,"Will ""Football Manager 27"" win Just Five More Minutes at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.56,,,0.98,No,right,0.75,2026-12-27,2026-12-27,0
+rule,warm-up,7745795,"Will ""Dressmaker"" win This Is My Job Now at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.73,,,10.56,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745819,"Will ""MOUSE: P.I. For Hire"" win Outstanding Visual Style at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.677,,,1.18,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745829,"Will ""PRAGMATA"" win Outstanding Visual Style at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.62,,,1.08,No,right,0.64,2026-12-27,2026-12-27,0
+rule,warm-up,7745855,"Will ""Resident Evil Requiem"" win Outstanding Story-Rich Game at the 2026 Steam Awards?",2026-12-14,2027-02-01,0.57,,,29.58,No,right,21.68,2026-12-27,2026-12-27,0
+rule,warm-up,7104945,Marco Rubio Republican nomination odds leader on March 31?,2026-12-15,2027-03-31,0.705,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7575422,"Will ""Sonic the Hedgehog 4"" Opening Weekend Box Office be between 60m and 70m?",2026-12-15,2027-03-21,0.74,,,3.7,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7670696,Will John Whitmire win the 2027 Houston mayoral election?,2026-12-15,2027-11-03,0.6,,,18.94,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680037,Will OpenAI be the second-best Code Arena | WebDev AI lab at the end of February 2027?,2026-12-15,2027-03-01,0.64,,,3.54,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680122,"Will OpenAI be the best AI lab on February 15, 2027?",2026-12-15,2027-02-16,0.556,,,2.78,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745775,"Will ""Heroes of Might and Magic: Olden Era"" win Just Five More Minutes at the 2026 Steam Awards?",2026-12-15,2027-02-01,0.745,,,3.17,No,right,1.04,2026-12-27,2026-12-27,0
+rule,warm-up,7807288,Will Mike Lawler be the next nominee for US Ambassador to the UN?,2026-12-15,2029-01-20,0.5,,,14.16,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7108380,Margaret Qualley announced as next Bond girl?,2026-12-16,2028-01-01,0.7,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7346341,"Will Google be the best AI lab on January 15, 2027?",2026-12-16,2027-01-16,0.55,,,79.32,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7346348,"Will OpenAI be the best AI lab on January 15, 2027?",2026-12-16,2027-01-16,0.5,,,48.19,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7512268,"Will the total domestic gross for ""Avengers: Doomsday"" be less than $1B by January 31?",2026-12-16,2027-02-01,0.722,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7670668,Will Matt Wiltshire win the 2027 Nashville mayoral election?,2026-12-16,2027-08-06,0.59,,,5.31,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680096,Will Google be the best AI lab at the end of February 2027?,2026-12-16,2027-03-01,0.58,,,68.69,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7681957,Will the Republicans win the Vermont governor race in 2028?,2026-12-16,2028-11-08,0.66,,,34.17,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7714634,Will Bernie Sanders first endorse Gavin Newsom for the 2028 Democratic presidential nomination?,2026-12-16,2028-09-01,0.57,,,3.56,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745719,"Will ""Phantom Blade Zero"" win Game of the Year at the 2026 Steam Awards?",2026-12-16,2027-02-01,0.5,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745778,"Will ""Mewgenics"" win Defies Description at the 2026 Steam Awards?",2026-12-16,2027-02-01,0.71,,,19.67,No,right,7.75,2026-12-27,2026-12-27,0
+rule,warm-up,7745801,"Will ""Probably Stolen - Cyberpunk Shopkeeper Sim"" win This Is My Job Now at the 2026 Steam Awards?",2026-12-16,2027-02-01,0.726,,,0.84,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745861,"Will ""Phantom Blade Zero"" win Outstanding Story-Rich Game at the 2026 Steam Awards?",2026-12-16,2027-02-01,0.65,,,8.17,No,right,4.26,2026-12-27,2026-12-27,0
+rule,warm-up,7745876,"Will ""Dressmaker"" win Sit Back and Relax at the 2026 Steam Awards?",2026-12-16,2027-02-01,0.71,,,3.55,No,right,1.4,2026-12-27,2026-12-27,0
+rule,warm-up,7807289,Will Jason Chaffetz be the next nominee for US Ambassador to the UN?,2026-12-16,2029-01-20,0.67,,,3.35,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7827280,Will Ami Eshed be the next Israel Police Commissioner?,2026-12-16,2028-01-01,0.63,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7836043,Will Spencer Pratt be the 2028 Republican nominee for Senate in South Dakota?,2026-12-16,2028-06-07,0.66,,,3.3,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7330465,Will the Fear & Greed Index be 24 or below on March 31?,2026-12-17,2027-04-01,0.738,,,1.66,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7513110,"Will the total domestic gross for ""Dune: Part Three"" be between $275M and $300M by January 31?",2026-12-17,2027-02-01,0.676,,,59.2,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7679887,Will Google have the best Math AI model at the end of February 2027?,2026-12-17,2027-03-01,0.64,,,13.94,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7720146,Will the Swiss National Bank increase the SNB policy rate by 25 bps at the September meeting?,2026-12-17,2027-09-23,0.64,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745741,"Will ""Into the Radius 2"" win VR Game of the Year at the 2026 Steam Awards?",2026-12-17,2027-02-01,0.52,,,4.71,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7835711,"Will the 2027 French presidential election be scheduled for April 18 and May 2, 2027?",2026-12-17,2027-03-01,0.6,,,2.25,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7835790,Will Raphaël Glucksmann win the fifth-most votes in the first round of the 2027 French presidential election?,2026-12-17,2027-04-19,0.73,,,3.65,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7836041,Will Kristi Noem be the 2028 Republican nominee for Senate in South Dakota?,2026-12-17,2028-06-07,0.71,,,3.57,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7289651,Will ON's Worlds 2026 skin be Neeko?,2026-12-18,2027-07-01,0.7,,,12.6,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7346358,Will Google be the best AI lab at the end of January 2027?,2026-12-18,2027-02-01,0.62,,,9.3,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7476634,Will London have between 50-60mm of precipitation in December?,2026-12-18,2027-03-08,0.74,,,7.8,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7476644,Will Seattle have between 3.5 and 4.75 inches of precipitation in December?,2026-12-18,2027-03-08,0.63,,,10.52,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7476648,Will Seattle have between 6.75 and 7.75 inches of precipitation in December?,2026-12-18,2027-03-08,0.65,,,4.06,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7505412,Will Shayne Coplan be TIME's CEO of the Year for 2026?,2026-12-18,2027-02-01,0.6,,,12.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7575423,"Will ""Sonic the Hedgehog 4"" Opening Weekend Box Office be between 70m and 80m?",2026-12-18,2027-03-21,0.73,,,7.3,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7679931,Will Anthropic be the second-best AI lab at the end of February 2027?,2026-12-18,2027-03-01,0.67,,,8.07,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745735,"Will ""ELDEN RING"" win Hall of Fame at the 2026 Steam Awards?",2026-12-18,2027-02-01,0.579,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745748,"Will ""No Man's Sky"" win Labor of Love at the 2026 Steam Awards?",2026-12-18,2027-02-01,0.57,,,30.18,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745750,"Will ""Dota 2"" win Labor of Love at the 2026 Steam Awards?",2026-12-18,2027-02-01,0.65,,,52.77,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745758,"Will ""Palworld"" win Best Handheld Game at the 2026 Steam Awards?",2026-12-18,2027-02-01,0.582,,,2.91,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7827242,Will Jensen Huang's resignation or removal not be announced again and Nvidia's market cap be below $4T at the end of 2027?,2026-12-18,2028-01-01,0.64,,,18.05,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7835791,Will Éric Zemmour win the fifth-most votes in the first round of the 2027 French presidential election?,2026-12-18,2027-04-19,0.71,,,3.55,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7865561,Will Marine Le Pen finish first in the first round of the 2027 French presidential election by less than 5%?,2026-12-18,2027-04-19,0.74,,,54.85,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6763554,Will Raphaël Glucksmann receive 16% or more of the vote in the first round of the 2027 French presidential election?,2026-12-19,2027-04-18,0.73,,,0.5,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6986410,Will the South African Reserve Bank increase the repo rate by 25 bps at the May meeting?,2026-12-19,2027-05-27,0.68,,,20.42,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7330475,Will the Fear & Greed Index be between 35 and 44 on April 30?,2026-12-19,2027-05-01,0.74,,,2.78,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7346351,Will Anthropic be the best AI lab at the end of January 2027?,2026-12-19,2027-02-01,0.72,,,40.2,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7346368,Will OpenAI be the best AI lab at the end of January 2027?,2026-12-19,2027-02-01,0.651,,,6.96,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7403806,Will Team Liquid win the LCS 2027 season?,2026-12-19,2028-01-01,0.72,,,18.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7555970,Will Connor Storrie be named People's Sexiest Man Alive in 2027?,2026-12-19,2028-01-01,0.66,,,43.62,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7575427,"Will ""Godzilla x Kong: Supernova"" Opening Weekend Box Office be between 50m and 60m?",2026-12-19,2027-03-28,0.68,,,33.67,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7681799,Will the Democrats win the Indiana governor race in 2028?,2026-12-19,2028-11-08,0.71,,,50.1,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7681833,Will the Democrats win the Montana governor race in 2028?,2026-12-19,2028-11-08,0.74,,,8.66,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7720145,Will the Swiss National Bank make no change to the SNB policy rate at the September meeting?,2026-12-19,2027-09-23,0.5,,,78.48,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745140,Will Hong Kong have between 120-150mm of precipitation in December?,2026-12-19,2027-03-08,0.7,,,35.89,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745746,"Will ""Little Nightmares VR: Altered Echoes"" win VR Game of the Year at the 2026 Steam Awards?",2026-12-19,2027-02-01,0.595,,,64.79,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745857,"Will ""007 First Light"" win Outstanding Story-Rich Game at the 2026 Steam Awards?",2026-12-19,2027-02-01,0.55,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7794322,Will Raphael Warnock run but lose the 2028 Democratic nomination?,2026-12-19,2028-11-08,0.56,,,74.41,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7829833,"Will Staehr have no new team by February 1, 2027?",2026-12-19,2027-02-02,0.61,,,9.72,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7835793,Will Édouard Philippe win the fifth-most votes in the first round of the 2027 French presidential election?,2026-12-19,2027-04-19,0.74,,,3.7,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7836040,Will John Thune be the 2028 Republican nominee for Senate in South Dakota?,2026-12-19,2028-06-07,0.53,,,3.44,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7853188,Will the Democrats win the Louisiana Senate race in 2028?,2026-12-19,2028-11-08,0.74,,,11.06,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7888177,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Hautes-Alpes?,2026-12-19,2027-04-19,0.61,,,6.12,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7888468,Will Édouard Philippe win the most votes in the first round of the 2027 French presidential election from Eure?,2026-12-19,2027-04-19,0.59,,,1.48,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7889455,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from La Réunion?,2026-12-19,2027-04-19,0.67,,,29.48,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7889505,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Nouvelle-Calédonie?,2026-12-19,2027-04-19,0.5,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7476636,Will London have between 70-85mm of precipitation in December?,2026-12-20,2027-03-08,0.68,,,6.35,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7513109,"Will the total domestic gross for ""Dune: Part Three"" be between $250M and $275M by January 31?",2026-12-20,2027-02-01,0.7,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7555972,Will Michael B. Jordan be named People's Sexiest Man Alive in 2027?,2026-12-20,2028-01-01,0.67,,,5.54,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7679933,Will Google be the second-best AI lab at the end of February 2027?,2026-12-20,2027-03-01,0.59,,,2.95,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680165,Will OpenAI have the best AI model on LiveBench (Coding) at the end of February 2027?,2026-12-20,2027-03-01,0.74,,,1.16,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680215,Will the Republicans win the Georgia Senate race in 2028?,2026-12-20,2028-11-08,0.67,,,18.58,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680229,Will the Democrats win the Iowa Senate race in 2028?,2026-12-20,2028-11-08,0.61,,,0.44,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745728,"Will ""Grand Theft Auto V"" win Hall of Fame at the 2026 Steam Awards?",2026-12-20,2027-02-01,0.742,,,45.76,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745804,"Will ""TCG Card Shop Simulator"" win This Is My Job Now at the 2026 Steam Awards?",2026-12-20,2027-02-01,0.565,,,13.89,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7807294,Will Ellie Cohanim be the next nominee for US Ambassador to the UN?,2026-12-20,2029-01-20,0.74,,,10.6,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7852705,"Will no company reach 80% on the Vals Index by June 30, 2027?",2026-12-20,2027-07-01,0.5,,,0.66,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7888849,Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Lot?,2026-12-20,2027-04-19,0.68,,,3.4,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7888908,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Maine-et-Loire?,2026-12-20,2027-04-19,0.7,,,33.45,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7892223,Will J.D. Vance win the Michigan Republican primary?,2026-12-20,2028-11-08,0.62,,,1.42,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7586228,Will NVIDIA be the 2nd largest company by market cap end of January 2027?,2026-12-21,2027-02-01,0.73,,,10.25,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680235,Will the Democrats win the Kansas Senate race in 2028?,2026-12-21,2028-11-08,0.73,,,5.12,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745789,"Will ""PRAGMATA"" win Defies Description at the 2026 Steam Awards?",2026-12-21,2027-02-01,0.649,,,3.1,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745864,"Will ""The Blood of Dawnwalker"" win Outstanding Story-Rich Game at the 2026 Steam Awards?",2026-12-21,2027-02-01,0.749,,,26.61,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7780040,Will no Constitutional Court ruling on Jo Hee-de’s removal occur by June 30?,2026-12-21,2027-07-01,0.68,,,32.11,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7793071,Will Salmo win the Sanremo 2027 Cover Night?,2026-12-21,2027-02-19,0.69,,,27.94,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7891456,"Will open-weight models take between 60% and 65% of OpenRouter tokens the week of December 20, 2027?",2026-12-21,2027-12-27,0.7,,,89.02,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7892192,Will J.D. Vance win the Nevada Republican caucus?,2026-12-21,2028-11-08,0.57,,,1.45,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7892230,Will Ron DeSantis win the Michigan Republican primary?,2026-12-21,2028-11-08,0.73,,,4.56,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7909983,Will OpenAI’s valuation be between $1.35T and $1.50T at the end of January 2027?,2026-12-21,2027-01-30,0.74,,,6.48,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7911577,Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -0.2% and 0.0%?,2026-12-21,2027-03-02,0.6,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7929936,Will the next Gemini model family be named Gemini Krypton?,2026-12-21,2027-04-01,0.59,,,5.21,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7929942,Will the next Gemini model family be named Gemini Gluon?,2026-12-21,2027-04-01,0.74,,,3.98,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,6920440,"Will ""Encore"" be played last at the 2027 Big Game halftime show?",2026-12-22,2027-02-15,0.608,,,15.99,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7122182,Will Chuck Espy be the Democratic nominee for Mississippi Governor?,2026-12-22,2027-08-04,0.67,,,6.15,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7670701,Will Natasha von Imhof win the 2027 Anchorage mayoral election?,2026-12-22,2027-04-07,0.73,,,3.91,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7680217,Will the Democrats win the Ohio Senate race in 2028?,2026-12-22,2028-11-08,0.5,,,0.03,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7707955,Will the Fed increase interest rates by 25 bps after the June 2027 meeting?,2026-12-22,2027-06-09,0.69,,,100.0,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7745730,"Will ""The Witcher 3: Wild Hunt"" win Hall of Fame at the 2026 Steam Awards?",2026-12-22,2027-02-01,0.708,,,3.54,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7794321,Will Raphael Warnock not announce a run for the Democratic nomination before 2028?,2026-12-22,2028-11-08,0.64,,,4.25,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7835996,Will Patrick Morrisey be the 2028 Republican nominee for Governor of West Virginia?,2026-12-22,2028-05-10,0.63,,,10.95,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7888602,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Haute-Garonne?,2026-12-22,2027-04-19,0.62,,,33.88,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7888642,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Ille-et-Vilaine?,2026-12-22,2027-04-19,0.63,,,5.96,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7889497,Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Polynésie française?,2026-12-22,2027-04-19,0.58,,,31.3,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7890168,"Will ""Gamble With Your Friends"" win Better With Friends at the 2026 Steam Awards?",2026-12-22,2027-02-01,0.74,,,1.48,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7891441,"Will open-weight models take between 65% and 70% of OpenRouter tokens the week of March 22, 2027?",2026-12-22,2027-03-29,0.699,,,26.97,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7892193,Will Marco Rubio win the Nevada Republican caucus?,2026-12-22,2028-11-08,0.68,,,4.23,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7892259,Will Sergio Gor be the next nominee for US Secretary of State before 2028?,2026-12-22,2028-01-01,0.69,,,24.98,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7892267,"Will no one be nominated for US Secretary of State by December 31, 2027?",2026-12-22,2028-01-01,0.68,,,36.2,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7289607,Will Viper's Worlds 2026 skin be Kai'Sa?,2026-12-23,2027-07-01,0.697,,,8.41,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7330462,Will the Fear & Greed Index be between 35 and 44 on February 26?,2026-12-23,2027-02-27,0.73,,,27.38,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7535172,Will Partido Popular (PP) win the Asturias regional election?,2026-12-23,2027-05-24,0.64,,,0.08,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7670519,Will Ryana Parks-Shaw win the 2027 Kansas City mayoral election?,2026-12-23,2027-06-23,0.71,,,0.69,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7681868,Will the Democrats win the New Hampshire governor race in 2028?,2026-12-23,2028-11-08,0.63,,,0.03,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7735925,Will the Democrats win the South Carolina Senate race in 2028?,2026-12-23,2028-11-08,0.74,,,0.29,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7829844,"Will karrigan have no new team by February 1, 2027?",2026-12-23,2027-02-02,0.53,,,2.65,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7836094,Will the Democrats win the Indiana Senate race in 2028?,2026-12-23,2028-11-08,0.72,,,3.6,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7836166,"Will Republicans win the Mississippi, Louisiana, and Kentucky governorships?",2026-12-23,2027-11-30,0.68,,,0.49,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7836222,Will Jeff Jackson be the 2028 Democratic nominee for Senate in North Carolina?,2026-12-23,2028-03-08,0.65,,,4.88,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7889252,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Yvelines?,2026-12-23,2027-04-19,0.71,,,4.96,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7889255,Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Yvelines?,2026-12-23,2027-04-19,0.72,,,2.52,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7889482,Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Saint-Martin and Saint-Barthélemy?,2026-12-23,2027-04-19,0.64,,,37.12,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7891443,"Will open-weight models take between 75% and 80% of OpenRouter tokens the week of March 22, 2027?",2026-12-23,2027-03-29,0.66,,,3.3,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7911578,Will Brazil's Q4 2026 GDP growth rate (QoQ) be between 0.1% and 0.3%?,2026-12-23,2027-03-02,0.72,,,89.51,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7929941,Will the next Gemini model family be named Gemini Cobalt?,2026-12-23,2027-04-01,0.61,,,54.66,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7967282,Will Alon Asor be the next Israel Police Commissioner?,2026-12-23,2028-01-01,0.56,,,7.51,waiting,waiting,0.0,2026-12-27,,0
+rule,warm-up,7971240,Will Tim Burchett be the 2028 Republican nominee for Senate in Tennessee?,2026-12-23,2028-08-04,0.53,,,0.94,waiting,waiting,0.0,2026-12-27,,0

@@ -1,0 +1,36 @@
+bets 14,212,900 wallets 145,350 markets 275,250; 2026-10-24 to 2026-12-23; unresolved dropped 0.2%
+NOT above | A taking XRP Down 20-40c under 1h                    | +2.33% +/- 5.04 (7,490 markets) | Nov +2.3 Dec +2.3
+above | B waiting 5-20c, real people's fills                 | +6.76% +/- 3.14 (108,656 markets) | Nov +6.2 Dec +7.4
+NOT above | C waiting totals second outcome under 1h, real fills | +3.02% +/- 3.76 (24,093 markets) | Nov +4.8 Dec +0.7
+
+B, simulated bot, strict fills, Nov-Dec
+NOT above | all six prices together                              | -27.05% +/- 3.15 (495,225 fills) | Nov -27.9 Dec -26.0
+NOT above |   offer at 5c                                        | -29.36% +/- 6.49 (66,025 fills) | Nov -31.1 Dec -27.3
+NOT above |   offer at 8c                                        | -28.41% +/- 4.46 (74,487 fills) | Nov -30.1 Dec -26.4
+NOT above |   offer at 10c                                       | -28.72% +/- 3.45 (78,969 fills) | Nov -29.6 Dec -27.7
+NOT above |   offer at 12c                                       | -27.30% +/- 3.01 (84,074 fills) | Nov -27.7 Dec -26.8
+NOT above |   offer at 15c                                       | -26.44% +/- 2.58 (90,904 fills) | Nov -26.6 Dec -26.3
+NOT above |   offer at 20c                                       | -23.55% +/- 2.01 (100,766 fills) | Nov -24.2 Dec -22.8
+NOT above |   coin up/down only                                  | -29.40% +/- 3.50 (369,932 fills) | Nov -29.8 Dec -29.0
+NOT above |   everything else                                    | -20.11% +/- 5.64 (125,293 fills) | Nov -23.0 Dec -16.0
+
+B, simulated bot, hopeful fills, Nov-Dec
+NOT above | all six prices together                              | -19.46% +/- 3.25 (517,256 fills) | Nov -20.4 Dec -18.4
+NOT above |   offer at 5c                                        | -15.54% +/- 6.71 (70,900 fills) | Nov -17.4 Dec -13.4
+NOT above |   offer at 8c                                        | -19.98% +/- 4.57 (77,837 fills) | Nov -22.1 Dec -17.5
+NOT above |   offer at 10c                                       | -20.28% +/- 3.43 (82,714 fills) | Nov -21.2 Dec -19.1
+NOT above |   offer at 12c                                       | -20.80% +/- 3.22 (87,264 fills) | Nov -20.7 Dec -20.9
+NOT above |   offer at 15c                                       | -20.69% +/- 2.59 (94,427 fills) | Nov -21.3 Dec -20.0
+NOT above |   offer at 20c                                       | -18.84% +/- 1.95 (104,114 fills) | Nov -19.4 Dec -18.2
+NOT above |   coin up/down only                                  | -21.92% +/- 3.58 (386,349 fills) | Nov -22.3 Dec -21.5
+NOT above |   everything else                                    | -12.18% +/- 5.74 (130,907 fills) | Nov -15.3 Dec -7.7
+
+Sep-Oct, for information
+NOT above | all prices, strict                                   | -17.02% +/- 3.89 (293,346 fills) | Nov -17.0 Dec +nan
+NOT above | all prices, hopeful                                  | -8.50% +/- 4.18 (308,143 fills) | Nov -8.5 Dec +nan
+
+C, simulated refreshing bot, Nov-Dec
+NOT above | refresh 5s, strict                                   | -2.99% +/- 18.08 (476 fills) | Nov -7.8 Dec +4.4
+NOT above | refresh 5s, hopeful                                  | -1.95% +/- 12.60 (1,582 fills) | Nov -1.1 Dec -3.2
+NOT above | refresh 20s, strict                                  | -1.65% +/- 17.11 (465 fills) | Nov -6.0 Dec +5.2
+NOT above | refresh 20s, hopeful                                 | -1.59% +/- 13.26 (1,522 fills) | Nov -0.5 Dec -3.1

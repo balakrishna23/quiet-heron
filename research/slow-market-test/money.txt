@@ -1,0 +1,49 @@
+blocks 1433 purchases 4,160,331
+
+R1 exam: 2,965 signals
+   $ 20 orders: some fill 100%, average filled $ 11.74, total spent $   34,821, profit $   2,894 = +8.3% +/- 10.3 per dollar
+   $100 orders: some fill 100%, average filled $ 32.71, total spent $   96,974, profit $   3,023 = +3.1% +/- 7.5 per dollar  <-- FAIL
+   $500 orders: some fill 100%, average filled $ 75.36, total spent $  223,454, profit $  -2,323 = -1.0% +/- 7.6 per dollar
+   everyone's money at those prices: $3,770,767; median per market $49
+
+R2 exam: 2,611 signals
+   $ 20 orders: some fill 100%, average filled $ 11.53, total spent $   30,112, profit $   2,708 = +9.0% +/- 5.4 per dollar
+   $100 orders: some fill 100%, average filled $ 27.17, total spent $   70,932, profit $   5,221 = +7.4% +/- 6.0 per dollar  <-- PASS
+   $500 orders: some fill 100%, average filled $ 43.65, total spent $  113,969, profit $   6,134 = +5.4% +/- 8.9 per dollar
+   everyone's money at those prices: $655,337; median per market $44
+
+R3 exam: 2,848 signals
+   $ 20 orders: some fill 100%, average filled $  7.52, total spent $   21,420, profit $   1,479 = +6.9% +/- 19.4 per dollar
+   $100 orders: some fill 100%, average filled $ 16.25, total spent $   46,289, profit $   2,158 = +4.7% +/- 30.4 per dollar  <-- FAIL
+   $500 orders: some fill 100%, average filled $ 33.81, total spent $   96,282, profit $  -1,836 = -1.9% +/- 49.2 per dollar
+   everyone's money at those prices: $984,685; median per market $16
+
+R4 exam: 2,583 signals
+   $ 20 orders: some fill 100%, average filled $ 10.87, total spent $   28,076, profit $     754 = +2.7% +/- 14.1 per dollar
+   $100 orders: some fill 100%, average filled $ 32.57, total spent $   84,137, profit $  -4,315 = -5.1% +/- 16.8 per dollar  <-- FAIL
+   $500 orders: some fill 100%, average filled $ 88.10, total spent $  227,555, profit $ -39,813 = -17.5% +/- 19.8 per dollar
+   everyone's money at those prices: $3,317,813; median per market $39
+
+R1 practice: 9,801 signals
+   $ 20 orders: some fill 100%, average filled $ 13.38, total spent $  131,151, profit $  11,060 = +8.4% +/- 6.2 per dollar
+   $100 orders: some fill 100%, average filled $ 44.07, total spent $  431,948, profit $  31,423 = +7.3% +/- 8.0 per dollar
+   $500 orders: some fill 100%, average filled $114.78, total spent $1,124,911, profit $  72,066 = +6.4% +/- 10.1 per dollar
+   everyone's money at those prices: $20,439,253; median per market $101
+
+R2 practice: 3,148 signals
+   $ 20 orders: some fill 100%, average filled $ 12.82, total spent $   40,345, profit $   1,232 = +3.1% +/- 3.1 per dollar
+   $100 orders: some fill 100%, average filled $ 40.98, total spent $  129,011, profit $   1,227 = +1.0% +/- 3.9 per dollar
+   $500 orders: some fill 100%, average filled $107.60, total spent $  338,734, profit $  -6,553 = -1.9% +/- 4.9 per dollar
+   everyone's money at those prices: $11,047,345; median per market $75
+
+R3 practice: 4,859 signals
+   $ 20 orders: some fill 100%, average filled $ 11.18, total spent $   54,330, profit $   3,772 = +6.9% +/- 13.1 per dollar
+   $100 orders: some fill 100%, average filled $ 31.36, total spent $  152,383, profit $    -337 = -0.2% +/- 15.1 per dollar
+   $500 orders: some fill 100%, average filled $ 71.10, total spent $  345,483, profit $ -26,324 = -7.6% +/- 20.2 per dollar
+   everyone's money at those prices: $6,214,127; median per market $45
+
+R4 practice: 3,734 signals
+   $ 20 orders: some fill 100%, average filled $ 12.73, total spent $   47,551, profit $  -4,602 = -9.7% +/- 10.9 per dollar
+   $100 orders: some fill 100%, average filled $ 41.43, total spent $  154,695, profit $ -29,066 = -18.8% +/- 12.0 per dollar
+   $500 orders: some fill 100%, average filled $114.39, total spent $  427,136, profit $-106,060 = -24.8% +/- 14.4 per dollar
+   everyone's money at those prices: $9,109,502; median per market $83

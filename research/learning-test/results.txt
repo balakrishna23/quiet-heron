@@ -1,0 +1,23 @@
+  month  lessons  right  price
+2025-01     4104  0.694  0.684
+2025-04     7034  0.684  0.679
+2025-07    10641  0.685  0.679
+2025-10    14265  0.685  0.676
+2026-01    23489  0.670  0.664
+2026-04    42852  0.671  0.665
+2026-07    67534  0.672  0.666
+2026-10    95728  0.672  0.665
+
+                                                all months             Jan 2025-Apr 2026           May-Oct 2026 (fair)
+frozen rule, no learning              +9.0% +/-3.0 (6,076)          +6.0% +/-3.1 (2,740)         +11.4% +/-3.2 (3,336)
+always "No", 10-90c                  +0.2% +/-0.7 (79,091)         -0.4% +/-1.0 (36,109)         +0.7% +/-1.0 (42,982)
+A simple learner                       +0.9% +/-12.1 (230)           -2.5% +/-15.7 (135)            +5.7% +/-19.0 (95)  makes money: FAIL
+B trees                               +4.7% +/-4.6 (3,622)          +1.5% +/-5.6 (2,096)          +9.2% +/-4.6 (1,526)  makes money: PASS
+C our rule + learning                 +9.6% +/-2.9 (5,500)          +6.8% +/-3.2 (2,469)         +11.9% +/-3.3 (3,031)  makes money: PASS
+
+Learning against the frozen rule, May-October 2026
+  A simple learner           -5.8% +/-18.8  learning helps: FAIL
+  B trees                    -2.2% +/-3.8  learning helps: FAIL
+  C our rule + learning      +0.4% +/-1.2  learning helps: FAIL
+
+No answer yet: {'F': '13.5%', 'N': '2.7%', 'A': '38.3%', 'B': '12.6%', 'C': '13.5%'}

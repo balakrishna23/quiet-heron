@@ -1,0 +1,25 @@
+bets 16,116,619 wallets 216,322 markets 325,105; 2026-09-01 to 2026-12-23; unresolved dropped 0.2%
+
+TAKING practice: 1,001 kinds; reliably above zero 90, reliably below 307; luck alone would give about 25 above
+PASS | any market, 60-80c                               | practice +3.0% +/- 0.6 (63,682 markets) | exam +3.1% +/- 0.9 (57,666) | Nov +3.1 Dec +3.1
+FAIL | highest, 80-95c                                  | practice +1.7% +/- 0.9 (3,948 markets) | exam -0.0% +/- 1.6 (3,032) | Nov -0.4 Dec +0.5
+FAIL | lowest, 40-60c                                   | practice +8.7% +/- 8.1 (313 markets) | exam +9.5% +/- 19.8 (196) | Nov +6.7 Dec +12.7
+FAIL | other, 40-60c, 1-6h                              | practice +7.2% +/- 7.8 (350 markets) | exam +1.0% +/- 15.1 (232) | Nov +3.4 Dec -4.3
+FAIL | spread, 80-95c, second outcome                   | practice +2.1% +/- 2.5 (658 markets) | exam -0.6% +/- 5.7 (391) | Nov -0.5 Dec -0.8
+FAIL | total, 20-40c, second outcome                    | practice +6.3% +/- 10.7 (1,278 markets) | exam -1.7% +/- 19.8 (773) | Nov -9.7 Dec +11.0
+FAIL | other, 80-95c, second outcome, under 1h          | practice +1.5% +/- 2.6 (477 markets) | exam -0.3% +/- 6.0 (429) | Nov +1.1 Dec -1.9
+FAIL | cfb, first outcome, 1-6h                         | practice +4.9% +/- 9.4 (379 markets) | exam +6.3% +/- 23.5 (228) | Nov +0.8 Dec +26.6
+FAIL | winner, 5-20c, 6-24h                             | practice +11.8% +/- 26.9 (565 markets) | exam +4.1% +/- 42.2 (399) | Nov +12.2 Dec -5.1
+FAIL | spread, first outcome, 6-24h                     | practice +4.2% +/- 9.8 (1,603 markets) | exam -3.0% +/- 12.5 (1,447) | Nov -4.4 Dec -0.6
+
+WAITING practice: 1,267 kinds; reliably above zero 297, reliably below 135; luck alone would give about 32 above
+PASS | highest, second outcome                          | practice +4.7% +/- 1.1 (7,507 markets) | exam +4.6% +/- 2.2 (6,877) | Nov +4.8 Dec +4.3
+PASS | any market, 5-20c, second outcome                | practice +29.5% +/- 7.5 (29,055 markets) | exam +22.4% +/- 9.2 (25,052) | Nov +22.9 Dec +21.7
+FAIL | btc, 5-20c, first outcome                        | practice +26.9% +/- 8.0 (3,485 markets) | exam +9.4% +/- 14.5 (3,593) | Nov +12.0 Dec +5.7
+FAIL | lowest, second outcome                           | practice +32.1% +/- 9.8 (2,077 markets) | exam +11.8% +/- 14.5 (1,870) | Nov +18.0 Dec +1.6
+FAIL | any market, 5-20c, first outcome, 1-6h           | practice +15.8% +/- 5.7 (9,983 markets) | exam +11.0% +/- 11.5 (8,566) | Nov +13.9 Dec +6.1
+FAIL | other, 20-40c, second outcome                    | practice +21.7% +/- 8.8 (1,520 markets) | exam +9.0% +/- 18.9 (1,128) | Nov +12.2 Dec +3.2
+FAIL | xrp, 5-20c, first outcome, under 1h              | practice +25.4% +/- 10.8 (2,793 markets) | exam -0.9% +/- 16.7 (2,377) | Nov +4.5 Dec -9.5
+FAIL | cs2, 60-80c, 1-6h                                | practice +6.1% +/- 2.8 (2,324 markets) | exam +4.0% +/- 5.3 (1,578) | Nov +5.0 Dec +2.6
+FAIL | total, 20-40c, second outcome                    | practice +10.6% +/- 4.9 (6,272 markets) | exam +8.4% +/- 8.6 (5,611) | Nov +12.4 Dec +2.3
+FAIL | sol, 5-20c, first outcome                        | practice +22.5% +/- 11.4 (2,864 markets) | exam -7.6% +/- 16.3 (2,691) | Nov -11.0 Dec -2.6

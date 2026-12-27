@@ -1,0 +1,12 @@
+all months           frozen rule, no learning     +8.7% +/- 3.5  bets 5,452 events 2,667 no answer 0.3%
+all months           A simple learner             -0.1% +/-14.7  bets   173 events   127 no answer 0.0%  against frozen -8.8% +/-14.6
+all months           B trees                      +4.3% +/- 5.1  bets 3,284 events 2,487 no answer 0.1%  against frozen -4.3% +/-4.0
+all months           C our rule + learning        +9.4% +/- 3.4  bets 4,892 events 2,473 no answer 0.3%  against frozen +0.7% +/-0.9
+Jan 2025-Apr 2026    frozen rule, no learning     +6.0% +/- 3.2  bets 2,584 events 1,295 no answer 0.0%
+Jan 2025-Apr 2026    A simple learner             -2.5% +/-16.1  bets   132 events    95 no answer 0.0%  against frozen -8.6% +/-15.9
+Jan 2025-Apr 2026    B trees                      +1.5% +/- 5.8  bets 2,039 events 1,650 no answer 0.0%  against frozen -4.5% +/-5.3
+Jan 2025-Apr 2026    C our rule + learning        +6.8% +/- 3.3  bets 2,318 events 1,218 no answer 0.0%  against frozen +0.8% +/-1.3
+May-Oct 2026 (fair)  frozen rule, no learning    +11.1% +/- 3.9  bets 2,868 events 1,449 no answer 0.6%
+May-Oct 2026 (fair)  A simple learner             +7.8% +/-35.0  bets    41 events    35 no answer 0.0%  against frozen -3.2% +/-34.9
+May-Oct 2026 (fair)  B trees                      +8.9% +/- 5.4  bets 1,245 events   850 no answer 0.2%  against frozen -2.2% +/-4.3
+May-Oct 2026 (fair)  C our rule + learning       +11.7% +/- 3.9  bets 2,574 events 1,328 no answer 0.5%  against frozen +0.6% +/-1.3

@@ -1,0 +1,34 @@
+blocks 1433, market-days 10,064,519, markets 1,472,141, first 2022-11-21, share buyable 0.34
+end date minus last trading day, single yes/no:
+       count  mean   std    min  10%  25%  50%   75%   90%     max
+res                                                               
+0.0  36992.0  15.1  60.8 -184.6 -1.2 -0.5  0.2   1.0  30.8  1153.6
+1.0  22847.0  24.6  70.2 -985.8 -0.5  0.1  1.2  15.1  64.8  1109.3
+
+'by DATE' markets 8353 Yes share 0.354
+No  listed end 2+ days BEFORE the date in the question: 0.021 | within 2 days 0.856 | later 0.123 | traded until 3+ days before end 0.146
+Yes listed end 2+ days BEFORE the date in the question: 0.044 | within 2 days 0.855 | later 0.101 | traded until 3+ days before end 0.833
+
+Yes share by planned length, all single yes/no:
+                 size   mean
+len                         
+(0.0, 3.5]       3229  0.407
+(3.5, 7.0]      17943  0.372
+(7.0, 14.0]      8083  0.470
+(14.0, 30.0]     7835  0.390
+(30.0, 60.0]    10831  0.337
+(60.0, 120.0]    4905  0.333
+(120.0, 400.0]   6332  0.376
+
+examples Yes, listed end before question date
+  Will Hunter Biden be indicted by July 1, 2023? | listed 2023-05-01
+  Will GPT-5 be released by December 31? | listed 2025-06-30
+  Will the Palisades fire be fully contained by January 31? | listed 2025-01-12
+  Will the Palisades fire be 50% contained by January 19? | listed 2025-01-12
+  Will the Palisades fire be 50% contained by January 31? | listed 2025-01-12
+  Will Russia capture Pokrovsk by December 31? | listed 2025-06-30
+  Will Trump lower tariffs on China by July 31? | listed 2025-05-31
+  Will Russia capture Kupiansk by December 31? | listed 2025-08-31
+
+still open markets in data 16030 with end date already past 201
+no-result kinds: {0: 16030, 1: 136} {"['0.51', '0.49']": 4, "['0.255', '0.745']": 3, "['0.495', '0.505']": 3, "['0.17', '0.83']": 3, "['0.515', '0.485']": 3}

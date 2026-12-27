@@ -1,0 +1,26 @@
+Exam period, bought May-Oct 2026
+  $1,000 account, $20 orders, 1/event: 364 bets, 1809 skipped (no cash), ended $1,106 (+11%), about $+17 a month of buying, worst fall 15%
+  $1,000 account, $50 orders, 1/event: 269 bets, 2006 skipped (no cash), ended $1,159 (+16%), about $+26 a month of buying, worst fall 19%
+  $5,000 account, $50 orders, 1/event: 774 bets, 1057 skipped (no cash), ended $6,138 (+23%), about $+188 a month of buying, worst fall 10%
+  $20,000 account, $100 orders, 3/event: 1540 bets, 873 skipped (no cash), ended $23,446 (+17%), about $+569 a month of buying, worst fall 4%
+Older data, bought Jan 2025-Apr 2026
+  $1,000 account, $20 orders, 1/event: 538 bets, 1436 skipped (no cash), ended $1,230 (+23%), about $+14 a month of buying, worst fall 12%
+  $1,000 account, $50 orders, 1/event: 394 bets, 1701 skipped (no cash), ended $1,035 (+3%), about $+2 a month of buying, worst fall 15%
+  $5,000 account, $50 orders, 1/event: 1032 bets, 423 skipped (no cash), ended $5,879 (+18%), about $+55 a month of buying, worst fall 8%
+  $20,000 account, $100 orders, 3/event: 2078 bets, 267 skipped (no cash), ended $18,478 (-8%), about $-95 a month of buying, worst fall 14%
+
+by quarter, $100 orders
+          bets    spent  profit  per_dollar_%  equal_%
+y                                                     
+2024Q1    50.0   3729.3   311.6           8.4     11.7
+2024Q2    93.0   6043.0   706.8          11.7      7.0
+2024Q3   107.0   7154.4    51.4           0.7     -2.0
+2024Q4   208.0  12392.1  1194.8           9.6     10.2
+2025Q1   230.0  11883.4    55.2           0.5      0.5
+2025Q2   228.0  13968.6    97.9           0.7      7.8
+2025Q3   275.0  10690.9  -796.3          -7.4      7.2
+2025Q4   742.0  23491.6   146.8           0.6      2.0
+2026Q1   878.0  31513.6  -108.7          -0.3      8.8
+2026Q2   580.0  16615.8  -571.4          -3.4      6.8
+2026Q3  2077.0  55997.9  4930.3           8.8     12.6
+2026Q4   291.0   6463.1   429.1           6.6     11.2

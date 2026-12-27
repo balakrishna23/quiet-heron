@@ -1,0 +1,76 @@
+blocks 1433, market-days 10,064,519, markets 1,472,141, first 2022-11-21, share buyable 0.34
+
+R1 single, any price, 30d+ left
+   practice                                      +13.4% +/-   5.1  n  9801  won 0.686 price 0.639
+   exam                                          +19.5% +/-  10.0  n  2965  won 0.692 price 0.619
+   exam, no 50/50 results                        +19.6% +/-   9.9  n  2956  won 0.691 price 0.619
+   exam, no price jump needed: px2<=px           +23.0% +/-  10.6  n  2315  won 0.683 price 0.605
+   exam, without 10 best events                  +10.7% +/-   9.0  n  2759  won 0.692 price 0.629
+   exam, one market per event                    +17.8% +/-  12.5  n  1098  won 0.687 price 0.620
+   exam, 3-10c                                   +75.3% +/-  89.7  n   147  won 0.109 price 0.068
+   exam, 10-25c                                  +74.9% +/-  34.3  n   263  won 0.319 price 0.174
+   exam, 25-50c                                  +20.2% +/-  19.5  n   559  won 0.454 price 0.376
+   exam, 50-75c                                  +14.0% +/-   9.2  n   748  won 0.726 price 0.625
+   exam, 75-90c                                   +5.8% +/-   3.2  n   612  won 0.884 price 0.828
+   exam, 90-97c                                   +2.7% +/-   1.8  n   636  won 0.964 price 0.935
+   exam, bought in month 5                       +13.6% +/-  18.9  n   396  won 0.725 price 0.678
+   exam, bought in month 6                       +22.7% +/-  22.8  n   573  won 0.634 price 0.585
+   exam, bought in month 7                       +15.8% +/-  22.4  n   571  won 0.734 price 0.641
+   exam, bought in month 8                       +17.4% +/-  17.3  n   513  won 0.661 price 0.602
+   exam, bought in month 9                       +27.5% +/-  25.3  n   393  won 0.707 price 0.614
+   exam, bought in month 10                      +20.5% +/-  19.4  n   519  won 0.703 price 0.608
+   mirror image: buy Yes instead                 -12.8% +/-  11.3  n  2951  won 0.353 price 0.383
+   common openings: {'will the': 166, 'will trump': 113, 'will russia': 110, 'fight to': 69, 'will wti': 63, 'will s': 39, 'will gold': 34, 'will openai': 32}
+
+R2 one of several, 50-75c, 30d+ left
+   practice                                       +6.2% +/-   2.4  n  3148  won 0.699 price 0.652
+   exam                                          +11.6% +/-   3.2  n  2611  won 0.737 price 0.652
+   exam, no 50/50 results                        +11.6% +/-   3.2  n  2611  won 0.737 price 0.652
+   exam, no price jump needed: px2<=px           +11.9% +/-   3.4  n  2228  won 0.737 price 0.651
+   exam, without 10 best events                  +10.8% +/-   3.6  n  2570  won 0.733 price 0.653
+   exam, one market per event                    +13.5% +/-   5.6  n  1275  won 0.749 price 0.651
+   exam, 50-75c                                  +11.6% +/-   3.2  n  2611  won 0.737 price 0.652
+   exam, bought in month 5                        +6.9% +/-  19.4  n    50  won 0.680 price 0.629
+   exam, bought in month 6                        +2.5% +/-  11.6  n   193  won 0.648 price 0.625
+   exam, bought in month 7                       +11.9% +/-   8.0  n   270  won 0.730 price 0.638
+   exam, bought in month 8                       +14.4% +/-   4.4  n   610  won 0.749 price 0.647
+   exam, bought in month 9                       +11.8% +/-   3.4  n  1197  won 0.749 price 0.662
+   exam, bought in month 10                      +11.2% +/-   6.5  n   291  won 0.739 price 0.658
+   mirror image: buy Yes instead                 -12.9% +/-   8.5  n  1940  won 0.304 price 0.335
+   common openings: {'will the': 1032, 'will total': 118, 'will democrats': 40, 'will there': 38, 'will openai': 36, 'will google': 35, 'will anthropic': 30, 'will alibaba': 23}
+
+R3 single, 10-25c
+   practice                                      +24.6% +/-  10.4  n  4859  won 0.225 price 0.178
+   exam                                          +20.0% +/-  10.5  n  2848  won 0.216 price 0.173
+   exam, no 50/50 results                        +20.0% +/-  10.5  n  2848  won 0.216 price 0.173
+   exam, no price jump needed: px2<=px           +19.7% +/-  11.0  n  2419  won 0.217 price 0.174
+   exam, without 10 best events                  +12.5% +/-   9.7  n  2753  won 0.206 price 0.174
+   exam, one market per event                    +24.0% +/-  12.7  n  1592  won 0.224 price 0.175
+   exam, 10-25c                                  +20.0% +/-  10.5  n  2848  won 0.216 price 0.173
+   exam, bought in month 5                       +22.7% +/-  35.9  n   267  won 0.217 price 0.170
+   exam, bought in month 6                       +13.3% +/-  23.8  n   441  won 0.209 price 0.174
+   exam, bought in month 7                       +26.4% +/-  23.1  n   537  won 0.220 price 0.171
+   exam, bought in month 8                       +18.4% +/-  26.7  n   459  won 0.211 price 0.170
+   exam, bought in month 9                       +31.2% +/-  24.3  n   554  won 0.235 price 0.177
+   exam, bought in month 10                       +8.8% +/-  33.0  n   590  won 0.203 price 0.175
+   mirror image: buy Yes instead                  -3.8% +/-   2.2  n  2646  won 0.794 price 0.818
+   common openings: {'will trump': 212, 'will the': 114, 'will donald': 106, 'will south': 74, 'will tesla': 67, 'will russia': 64, 'will nvidia': 62, 'will meta': 57}
+
+R4 any, 10-25c, 7-30d left
+   practice                                       +9.9% +/-  10.2  n  3734  won 0.200 price 0.179
+   exam                                          +15.6% +/-   9.6  n  2583  won 0.216 price 0.178
+   exam, no 50/50 results                        +14.3% +/-   9.7  n  2560  won 0.209 price 0.178
+   exam, no price jump needed: px2<=px           +13.8% +/-  10.2  n  2208  won 0.215 price 0.179
+   exam, without 10 best events                   +9.9% +/-   9.3  n  2538  won 0.209 price 0.179
+   exam, one market per event                    +13.2% +/-  10.1  n  2125  won 0.214 price 0.179
+   exam, 10-25c                                  +15.6% +/-   9.6  n  2583  won 0.216 price 0.178
+   exam, bought in month 5                       +26.8% +/-  36.8  n   235  won 0.234 price 0.182
+   exam, bought in month 6                        -0.7% +/-  22.6  n   386  won 0.197 price 0.180
+   exam, bought in month 7                       +26.3% +/-  26.7  n   405  won 0.225 price 0.174
+   exam, bought in month 8                       +26.1% +/-  24.4  n   414  won 0.242 price 0.176
+   exam, bought in month 9                       +16.0% +/-  21.1  n   510  won 0.214 price 0.180
+   exam, bought in month 10                       +7.3% +/-  18.5  n   633  won 0.202 price 0.179
+   mirror image: buy Yes instead                  -3.8% +/-   2.0  n  2845  won 0.798 price 0.815
+   common openings: {'will the': 121, 'will trump': 90, 'will donald': 81, 'us open': 40, 'roland garros': 38, 'will anthropic': 37, 'will there': 33, 'will bitcoin': 28}
+
+candidate markets 26920 {('R1', 'exam'): 2976, ('R1', 'practice'): 9801, ('R2', 'exam'): 2624, ('R2', 'practice'): 3148, ('R3', 'exam'): 2856, ('R3', 'practice'): 4859, ('R4', 'exam'): 2587, ('R4', 'practice'): 3734}

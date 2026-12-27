@@ -1,0 +1,23 @@
+573 blocks, 61,831,206 trades, 177,312 markets after two equal results
+
+THE RETEST
+5 min, other coins                  -0.24% +/- 1.09    80,775 bets, won 52.19%, paid 52.02c
+  2026-04                           -1.17% +/- 2.24    15,477 bets, won 52.37%, paid 52.22c
+  2026-05                           +1.32% +/- 2.45    15,635 bets, won 52.87%, paid 52.47c
+  2026-06                           -0.02% +/- 2.61    14,575 bets, won 53.06%, paid 52.59c
+  2026-07                           +0.89% +/- 2.52    16,754 bets, won 51.93%, paid 51.50c
+  2026-08                           -1.99% +/- 2.38    18,334 bets, won 51.01%, paid 51.50c
+  ETH                               -1.26% +/- 1.49    21,097 bets, won 52.08%, paid 52.03c
+  SOL                               +0.26% +/- 1.59    20,845 bets, won 51.82%, paid 51.28c
+  XRP                               +0.61% +/- 1.83    18,469 bets, won 51.91%, paid 51.42c
+  DOGE                              -0.26% +/- 2.62     9,839 bets, won 52.95%, paid 53.23c
+  BNB                               -0.64% +/- 2.44    10,525 bets, won 52.95%, paid 53.42c
+  without XRP                       -0.49% +/- 1.16    62,306 bets, won 52.28%, paid 52.20c
+FAIL | above margin False, months above zero 2 of 5, without best coin False
+
+For information
+15 min, other coins                 +0.94% +/- 1.90    18,930 bets, won 53.18%, paid 52.28c
+5 min, Bitcoin                      -7.16% +/- 1.43    21,564 bets, won 50.69%, paid 52.59c
+15 min, Bitcoin                     -3.23% +/- 2.28     7,019 bets, won 52.98%, paid 53.41c
+5 min, other coins, 10 s later      -0.82% +/- 1.10    80,911 bets, won 52.37%, paid 52.38c
+(51 s)
