@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paisal — Wallet Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0d1117; color: #e6edf3; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 13px; }
+
+  .header { padding: 20px 24px 12px; border-bottom: 1px solid #21262d; display: flex; align-items: center; gap: 12px; }
+  .header h1 { font-size: 18px; font-weight: 600; color: #f0f6fc; }
+  .header .sub { font-size: 12px; color: #8b949e; margin-top: 2px; }
+  .badge { background: #1f6feb; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 11px; font-weight: 600; }
+  .badge.ok { background: #238636; }
+  .badge.warn { background: #9e6a03; }
+
+  .stats-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; padding: 16px 24px; }
+  .stat-card { background: #161b22; border: 1px solid #21262d; border-radius: 8px; padding: 12px 16px; }
+  .stat-card .label { font-size: 11px; color: #8b949e; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+  .stat-card .value { font-size: 22px; font-weight: 700; color: #58a6ff; }
+  .stat-card .value.green { color: #3fb950; }
+  .stat-card .value.yellow { color: #d29922; }
+  .stat-card .sub-val { font-size: 11px; color: #8b949e; margin-top: 2px; }
+
+  .tabs-container { padding: 0 24px; }
+  .tabs { display: flex; gap: 0; border-bottom: 1px solid #21262d; margin-bottom: 0; }
+  .tab { padding: 8px 18px; font-size: 12px; font-weight: 500; color: #8b949e; cursor: pointer; border-bottom: 2px solid transparent; transition: all 0.15s; }
+  .tab:hover { color: #e6edf3; }
+  .tab.active { color: #58a6ff; border-bottom-color: #58a6ff; }
+
+  .panel { display: none; padding: 16px 24px; }
+  .panel.active { display: block; }
+
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  thead tr { background: #161b22; }
+  th { padding: 8px 12px; text-align: left; font-size: 11px; font-weight: 600; color: #8b949e; text-transform: uppercase; letter-spacing: 0.4px; border-bottom: 1px solid #21262d; white-space: nowrap; }
+  td { padding: 7px 12px; border-bottom: 1px solid #161b22; vertical-align: middle; }
+  tr:hover td { background: #161b22; }
+
+  .rank { color: #8b949e; font-size: 11px; font-weight: 600; width: 30px; }
+  .rank.top3 { color: #f0c843; }
+
+  .username { font-weight: 600; color: #e6edf3; max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .addr { font-size: 10px; color: #8b949e; font-family: monospace; }
+
+  .wr-cell { display: flex; align-items: center; gap: 8px; min-width: 120px; }
+  .wr-bar-bg { flex: 1; height: 6px; background: #21262d; border-radius: 3px; }
+  .wr-bar { height: 6px; border-radius: 3px; transition: width 0.3s; }
+  .wr-pct { font-weight: 700; font-size: 12px; min-width: 32px; text-align: right; }
+
+  .num { font-variant-numeric: tabular-nums; }
+  .green { color: #3fb950; }
+  .yellow { color: #d29922; }
+  .red { color: #f85149; }
+  .blue { color: #58a6ff; }
+  .muted { color: #8b949e; }
+
+  .pill { display: inline-block; padding: 1px 7px; border-radius: 10px; font-size: 10px; font-weight: 600; }
+  .pill.tracked { background: #1f6feb22; color: #58a6ff; border: 1px solid #1f6feb55; }
+  .pill.pinned { background: #d2992222; color: #d29922; border: 1px solid #d2992255; }
+  .pill.ranked { background: #23863622; color: #3fb950; border: 1px solid #23863655; }
+
+  .window-badge { display: inline-block; padding: 1px 6px; border-radius: 3px; font-size: 10px; font-weight: 700; margin-right: 3px; }
+  .w3h  { background: #1f6feb33; color: #79c0ff; }
+  .w8h  { background: #23863633; color: #56d364; }
+  .w13h { background: #9e6a0333; color: #e3b341; }
+  .w3d  { background: #6e40c933; color: #bc8cff; }
+
+  .chart-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .chart-card { background: #161b22; border: 1px solid #21262d; border-radius: 8px; padding: 16px; }
+  .chart-card h3 { font-size: 12px; color: #8b949e; font-weight: 600; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .chart-card canvas { max-height: 220px; }
+
+  .alert-box { background: #3d1f0033; border: 1px solid #9e6a0355; border-radius: 6px; padding: 10px 14px; margin-bottom: 12px; font-size: 12px; color: #e3b341; }
+  .alert-box.red { background: #3d000033; border-color: #f8514955; color: #f85149; }
+  .alert-box.green { background: #00200d33; border-color: #23863655; color: #3fb950; }
+
+  .section-title { font-size: 12px; font-weight: 600; color: #8b949e; text-transform: uppercase; letter-spacing: 0.5px; margin: 16px 0 8px; }
+
+  .tooltip-wrap { position: relative; }
+
+  @media (max-width: 900px) {
+    .stats-row { grid-template-columns: repeat(3, 1fr); }
+    .chart-row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <h1>🤖 Paisal — Wallet Intelligence Dashboard</h1>
+    <div class="sub">Data as of 2026-04-07 18:08 EDT &nbsp;·&nbsp; wilson_leader.json generated at 14:22 EDT &nbsp;·&nbsp; 1,818 discovered · ~60 evaluated · Cumulative P&amp;L: $64.54 (88 harvests, 0 losses)</div>
+  </div>
+  <span class="badge ok">BOT RUNNING</span>
+  <span class="badge warn">HISTORY RESET</span>
+</div>
+
+<div class="stats-row">
+  <div class="stat-card">
+    <div class="label">Cumulative P&amp;L</div>
+    <div class="value green">$64.54</div>
+    <div class="sub-val">88 harvests · 0 losses all-time</div>
+  </div>
+  <div class="stat-card">
+    <div class="label">Session Copies / Fills</div>
+    <div class="value">121 / 26</div>
+    <div class="sub-val">30 exits · 971+ conflict blocks</div>
+  </div>
+  <div class="stat-card">
+    <div class="label">Top Wilson Leader</div>
+    <div class="value green">0.9671</div>
+    <div class="sub-val">jibadadadi · 113W / 0L</div>
+  </div>
+  <div class="stat-card">
+    <div class="label">Open Positions</div>
+    <div class="value">9</div>
+    <div class="sub-val">$9.00 deployed · last harvest 14:29 EDT</div>
+  </div>
+  <div class="stat-card">
+    <div class="label">Budget Deployed</div>
+    <div class="value yellow">53%</div>
+    <div class="sub-val">$9.00 / ~$16.88 cap · PID 2655 ✅</div>
+  </div>
+</div>
+
+<!-- Charts -->
+<div style="padding: 0 24px 8px;">
+  <div class="chart-row">
+    <div class="chart-card">
+      <h3>All-Time Win Rate — Top Wallets (3h window)</h3>
+      <canvas id="wrChart"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>Total Trades Entered — Top Wallets</h3>
+      <canvas id="volumeChart"></canvas>
+    </div>
+  </div>
+</div>
+
+<!-- Tabs -->
+<div class="tabs-container">
+  <div class="tabs">
+    <div class="tab active" onclick="switchTab('3h', this)">3h Window</div>
+    <div class="tab" onclick="switchTab('8h', this)">8h Window</div>
+    <div class="tab" onclick="switchTab('13h', this)">13h Window</div>
+    <div class="tab" onclick="switchTab('3d', this)">3d Window</div>
+    <div class="tab" onclick="switchTab('overview', this)">Overview</div>
+  </div>
+</div>
+
+<!-- 3h Panel -->
+<div class="panel active" id="panel-3h">
+  <div class="alert-box green">3h window: wallets active in the last 3 hours. "WR (window)" = win rate on trades resolved within this period. All top 15 are 100% within-window.</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr>
+        <th>#</th>
+        <th>Wallet</th>
+        <th>All-Time WR</th>
+        <th>Window WR</th>
+        <th>Wins (total)</th>
+        <th>Entered (total)</th>
+        <th>Window Trades</th>
+        <th>R Score</th>
+        <th>Status</th>
+      </tr></thead>
+      <tbody id="table-3h"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- 8h Panel -->
+<div class="panel" id="panel-8h">
+  <div class="alert-box green">8h window: 8 hours of activity. Adds wxshaoyy (68% WR, 1,352 trades — high volume, lower accuracy) and nj23adsknml3 (97% WR).</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr>
+        <th>#</th>
+        <th>Wallet</th>
+        <th>All-Time WR</th>
+        <th>Window WR</th>
+        <th>Wins (total)</th>
+        <th>Entered (total)</th>
+        <th>Window Trades</th>
+        <th>R Score</th>
+        <th>Status</th>
+      </tr></thead>
+      <tbody id="table-8h"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- 13h Panel -->
+<div class="panel" id="panel-13h">
+  <div class="alert-box" style="background:#1f6feb11; border-color:#1f6feb44; color:#79c0ff;">13h window: half-day view. soulfly (90% WR), orthodoxtaco (83% WR), wxshaoyy (68% WR) emerge with window WR dropping to 91–94%.</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr>
+        <th>#</th>
+        <th>Wallet</th>
+        <th>All-Time WR</th>
+        <th>Window WR</th>
+        <th>Wins (total)</th>
+        <th>Entered (total)</th>
+        <th>Window Trades</th>
+        <th>R Score</th>
+        <th>Status</th>
+      </tr></thead>
+      <tbody id="table-13h"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- 3d Panel -->
+<div class="panel" id="panel-3d">
+  <div class="alert-box" style="background:#6e40c911; border-color:#6e40c944; color:#bc8cff;">3d window: full 3-day view. wangqings (93% WR, 3,466 trades — largest sample in the dataset) and Eisregen (98% WR) enter the top 15.</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr>
+        <th>#</th>
+        <th>Wallet</th>
+        <th>All-Time WR</th>
+        <th>Window WR</th>
+        <th>Wins (total)</th>
+        <th>Entered (total)</th>
+        <th>Window Trades</th>
+        <th>R Score</th>
+        <th>Status</th>
+      </tr></thead>
+      <tbody id="table-3d"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Overview Panel -->
+<div class="panel" id="panel-overview">
+  <div class="section-title">Notable Wallets — Cross-Window Summary</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr>
+        <th>Wallet</th>
+        <th>All-Time WR</th>
+        <th>Total W/E</th>
+        <th>3h</th>
+        <th>8h</th>
+        <th>13h</th>
+        <th>3d</th>
+        <th>Active Windows</th>
+        <th>Note</th>
+      </tr></thead>
+      <tbody id="table-overview"></tbody>
+    </table>
+  </div>
+  <div class="section-title" style="margin-top:20px;">Bot History (current session — reset at ~04:32)</div>
+  <div class="alert-box red">⚠️ Wallet history was wiped at Cycle #124. All R-scores below show 0.000 — history is rebuilding from scratch. Previous session had 249 wallets with accumulated wins data.</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr>
+        <th>Wallet</th>
+        <th>First Seen</th>
+        <th>Scans</th>
+        <th>Wins / Resolved</th>
+        <th>Live Tx</th>
+        <th>R Score</th>
+        <th>PnL (last pos)</th>
+        <th>Health</th>
+      </tr></thead>
+      <tbody id="table-history"></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+const TRACKED = new Set([
+  '0xe28feea8eb5e5f909d574a92f860fa751712a9b0', // BabaJohn
+  '0x668c0a0197c36a808b5012132d3d0ccc4f704930', // tvirgl
+  '0x7347d3291b321d2ee8d43d24aff244e7fb8c3d35', // 0x7347d3
+  '0x5d3cc45e538130b02c8f3c821638ec9cd350c298', // Eisregen
+  '0x2d8b401d2f5b5a51cc3c793caacccee19c42781b', // vidarx (pinned)
+  '0x674887d1ac838099a48b629dff53f25b7b87ee08', // nj23adsknml3
+]);
+const PINNED = new Set(['0x2d8b401d2f5b5a51cc3c793caacccee19c42781b']);
+
+const rankings = {
+  '3h': [
+    {addr:'0xe28feea8eb5e5f909d574a92f860fa751712a9b0',username:'BabaJohn',r_alltime:1.0,wr_alltime:99,total_wins:986,total_entered:1001,wins_window:278,resolved_window:278,wr_window:100,trades_window:7},
+    {addr:'0x0843b63f312fb74a0df3f2b8c3ff54e1b15c293d',username:'anon',r_alltime:1.0,wr_alltime:94,total_wins:236,total_entered:251,wins_window:167,resolved_window:167,wr_window:100,trades_window:9},
+    {addr:'0x888871f42f01d525c705f4ac4a3b69a00f02b6d9',username:'anon',r_alltime:1.0,wr_alltime:95,total_wins:232,total_entered:245,wins_window:164,resolved_window:164,wr_window:100,trades_window:8},
+    {addr:'0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6',username:'anon',r_alltime:1.0,wr_alltime:84,total_wins:632,total_entered:749,wins_window:162,resolved_window:162,wr_window:100,trades_window:8},
+    {addr:'0x424e6787f9f842576169776c0c77c4b2e7ea5a9f',username:'anon',r_alltime:1.0,wr_alltime:95,total_wins:235,total_entered:248,wins_window:161,resolved_window:161,wr_window:100,trades_window:6},
+    {addr:'0x6caa2c1a7502554c00b7e68ffdf6533926856b80',username:'Peek1',r_alltime:1.0,wr_alltime:94,total_wins:548,total_entered:586,wins_window:158,resolved_window:158,wr_window:100,trades_window:3},
+    {addr:'0x30cbe5bb3dffdbe8824e38e3396ffa421ee463bc',username:'anon',r_alltime:1.0,wr_alltime:97,total_wins:395,total_entered:408,wins_window:147,resolved_window:147,wr_window:100,trades_window:4},
+    {addr:'0x668c0a0197c36a808b5012132d3d0ccc4f704930',username:'tvirgl',r_alltime:1.0,wr_alltime:98,total_wins:207,total_entered:211,wins_window:144,resolved_window:144,wr_window:100,trades_window:22},
+    {addr:'0x20d2309cd92b797ae7ca175ed828ed8a27fbe29d',username:'anon',r_alltime:1.0,wr_alltime:99,total_wins:306,total_entered:309,wins_window:144,resolved_window:144,wr_window:100,trades_window:9},
+    {addr:'0xb9a42e27108f4853b1a72b6fde432f61d9e65a71',username:'Peek3',r_alltime:1.0,wr_alltime:93,total_wins:615,total_entered:659,wins_window:144,resolved_window:144,wr_window:100,trades_window:3},
+    {addr:'0xfb1c3c1ab4fb2d0cbcbb9538c8d4d357dd95963e',username:'anon',r_alltime:1.0,wr_alltime:90,total_wins:313,total_entered:347,wins_window:141,resolved_window:141,wr_window:100,trades_window:2},
+    {addr:'0x44116b11989f94c5f097bc4a985e34de210c715d',username:'1789190923',r_alltime:1.0,wr_alltime:88,total_wins:145,total_entered:164,wins_window:131,resolved_window:131,wr_window:100,trades_window:27},
+    {addr:'0x7347d3291b321d2ee8d43d24aff244e7fb8c3d35',username:'0x7347d3',r_alltime:1.0,wr_alltime:89,total_wins:260,total_entered:292,wins_window:121,resolved_window:121,wr_window:100,trades_window:8},
+    {addr:'0x99b55024506399a1b642f147cac99bec0b120b19',username:'Peek2',r_alltime:1.0,wr_alltime:77,total_wins:481,total_entered:621,wins_window:117,resolved_window:117,wr_window:100,trades_window:3},
+    {addr:'0x4d04e0bd9aece89fe28a95448fe15ab641378d70',username:'anon',r_alltime:1.0,wr_alltime:95,total_wins:190,total_entered:201,wins_window:114,resolved_window:114,wr_window:100,trades_window:9},
+  ],
+  '8h': [
+    {addr:'0xe28feea8eb5e5f909d574a92f860fa751712a9b0',username:'BabaJohn',r_alltime:1.0,wr_alltime:99,total_wins:986,total_entered:1001,wins_window:767,resolved_window:767,wr_window:100,trades_window:7},
+    {addr:'0x888871f42f01d525c705f4ac4a3b69a00f02b6d9',username:'anon',r_alltime:1.0,wr_alltime:95,total_wins:232,total_entered:245,wins_window:464,resolved_window:464,wr_window:100,trades_window:8},
+    {addr:'0x424e6787f9f842576169776c0c77c4b2e7ea5a9f',username:'anon',r_alltime:1.0,wr_alltime:95,total_wins:235,total_entered:248,wins_window:462,resolved_window:462,wr_window:100,trades_window:6},
+    {addr:'0x0843b63f312fb74a0df3f2b8c3ff54e1b15c293d',username:'anon',r_alltime:1.0,wr_alltime:94,total_wins:236,total_entered:251,wins_window:449,resolved_window:449,wr_window:100,trades_window:9},
+    {addr:'0xfb1c3c1ab4fb2d0cbcbb9538c8d4d357dd95963e',username:'anon',r_alltime:1.0,wr_alltime:90,total_wins:313,total_entered:347,wins_window:417,resolved_window:417,wr_window:100,trades_window:2},
+    {addr:'0x20d2309cd92b797ae7ca175ed828ed8a27fbe29d',username:'anon',r_alltime:1.0,wr_alltime:99,total_wins:306,total_entered:309,wins_window:384,resolved_window:384,wr_window:100,trades_window:9},
+    {addr:'0x668c0a0197c36a808b5012132d3d0ccc4f704930',username:'tvirgl',r_alltime:1.0,wr_alltime:98,total_wins:207,total_entered:211,wins_window:362,resolved_window:362,wr_window:100,trades_window:22},
+    {addr:'0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6',username:'anon',r_alltime:1.0,wr_alltime:84,total_wins:632,total_entered:749,wins_window:354,resolved_window:354,wr_window:100,trades_window:8},
+    {addr:'0x44116b11989f94c5f097bc4a985e34de210c715d',username:'1789190923',r_alltime:1.0,wr_alltime:88,total_wins:145,total_entered:164,wins_window:353,resolved_window:353,wr_window:100,trades_window:27},
+    {addr:'0xb9a42e27108f4853b1a72b6fde432f61d9e65a71',username:'Peek3',r_alltime:1.0,wr_alltime:93,total_wins:615,total_entered:659,wins_window:306,resolved_window:306,wr_window:100,trades_window:3},
+    {addr:'0x7347d3291b321d2ee8d43d24aff244e7fb8c3d35',username:'0x7347d3',r_alltime:1.0,wr_alltime:89,total_wins:260,total_entered:292,wins_window:291,resolved_window:291,wr_window:100,trades_window:8},
+    {addr:'0x6caa2c1a7502554c00b7e68ffdf6533926856b80',username:'Peek1',r_alltime:1.0,wr_alltime:94,total_wins:548,total_entered:586,wins_window:252,resolved_window:252,wr_window:100,trades_window:3},
+    {addr:'0x674887d1ac838099a48b629dff53f25b7b87ee08',username:'nj23adsknml3',r_alltime:1.0,wr_alltime:97,total_wins:118,total_entered:122,wins_window:231,resolved_window:231,wr_window:100,trades_window:19},
+    {addr:'0x412ae184236bf0fe1c35bd41ac6a164de0876275',username:'wxshaoyy',r_alltime:1.0,wr_alltime:68,total_wins:921,total_entered:1352,wins_window:230,resolved_window:232,wr_window:99,trades_window:3},
+    {addr:'0xd597ac39743503e7870b76f72320ef98ef4a3d0f',username:'anon',r_alltime:1.0,wr_alltime:97,total_wins:270,total_entered:279,wins_window:215,resolved_window:215,wr_window:100,trades_window:5},
+  ],
+  '13h': [
+    {addr:'0xe28feea8eb5e5f909d574a92f860fa751712a9b0',username:'BabaJohn',r_alltime:1.0,wr_alltime:99,total_wins:986,total_entered:1001,wins_window:1167,resolved_window:1167,wr_window:100,trades_window:7},
+    {addr:'0x424e6787f9f842576169776c0c77c4b2e7ea5a9f',username:'anon',r_alltime:1.0,wr_alltime:95,total_wins:235,total_entered:248,wins_window:743,resolved_window:743,wr_window:100,trades_window:6},
+    {addr:'0x888871f42f01d525c705f4ac4a3b69a00f02b6d9',username:'anon',r_alltime:1.0,wr_alltime:95,total_wins:232,total_entered:245,wins_window:741,resolved_window:741,wr_window:100,trades_window:8},
+    {addr:'0x0843b63f312fb74a0df3f2b8c3ff54e1b15c293d',username:'anon',r_alltime:1.0,wr_alltime:94,total_wins:236,total_entered:251,wins_window:716,resolved_window:716,wr_window:100,trades_window:9},
+    {addr:'0x20d2309cd92b797ae7ca175ed828ed8a27fbe29d',username:'anon',r_alltime:1.0,wr_alltime:99,total_wins:306,total_entered:309,wins_window:624,resolved_window:624,wr_window:100,trades_window:9},
+    {addr:'0x668c0a0197c36a808b5012132d3d0ccc4f704930',username:'tvirgl',r_alltime:1.0,wr_alltime:98,total_wins:207,total_entered:211,wins_window:588,resolved_window:588,wr_window:100,trades_window:22},
+    {addr:'0xfb1c3c1ab4fb2d0cbcbb9538c8d4d357dd95963e',username:'anon',r_alltime:1.0,wr_alltime:90,total_wins:313,total_entered:347,wins_window:553,resolved_window:553,wr_window:100,trades_window:2},
+    {addr:'0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6',username:'anon',r_alltime:1.0,wr_alltime:84,total_wins:632,total_entered:749,wins_window:546,resolved_window:546,wr_window:100,trades_window:8},
+    {addr:'0x7347d3291b321d2ee8d43d24aff244e7fb8c3d35',username:'0x7347d3',r_alltime:1.0,wr_alltime:89,total_wins:260,total_entered:292,wins_window:505,resolved_window:505,wr_window:100,trades_window:8},
+    {addr:'0x44116b11989f94c5f097bc4a985e34de210c715d',username:'1789190923',r_alltime:1.0,wr_alltime:88,total_wins:145,total_entered:164,wins_window:482,resolved_window:482,wr_window:100,trades_window:27},
+    {addr:'0xb9a42e27108f4853b1a72b6fde432f61d9e65a71',username:'Peek3',r_alltime:1.0,wr_alltime:93,total_wins:615,total_entered:659,wins_window:363,resolved_window:363,wr_window:100,trades_window:3},
+    {addr:'0x674887d1ac838099a48b629dff53f25b7b87ee08',username:'nj23adsknml3',r_alltime:1.0,wr_alltime:97,total_wins:118,total_entered:122,wins_window:361,resolved_window:361,wr_window:100,trades_window:19},
+    {addr:'0x6a656e69050f737be4ca86aea58c3309dc1ef7ab',username:'soulfly',r_alltime:1.0,wr_alltime:90,total_wins:741,total_entered:824,wins_window:312,resolved_window:332,wr_window:94,trades_window:8},
+    {addr:'0x532421bd5fc791b60fdeb2598c01f49563ca7302',username:'orthodoxtaco',r_alltime:1.0,wr_alltime:83,total_wins:532,total_entered:642,wins_window:307,resolved_window:339,wr_window:91,trades_window:4},
+    {addr:'0x412ae184236bf0fe1c35bd41ac6a164de0876275',username:'wxshaoyy',r_alltime:1.0,wr_alltime:68,total_wins:921,total_entered:1352,wins_window:301,resolved_window:319,wr_window:94,trades_window:3},
+  ],
+  '3d': [
+    {addr:'0x20d2309cd92b797ae7ca175ed828ed8a27fbe29d',username:'anon',r_alltime:1.0,wr_alltime:99,total_wins:306,total_entered:309,wins_window:3388,resolved_window:3388,wr_window:100,trades_window:9},
+    {addr:'0xe28feea8eb5e5f909d574a92f860fa751712a9b0',username:'BabaJohn',r_alltime:1.0,wr_alltime:99,total_wins:986,total_entered:1001,wins_window:3294,resolved_window:3294,wr_window:100,trades_window:7},
+    {addr:'0x668c0a0197c36a808b5012132d3d0ccc4f704930',username:'tvirgl',r_alltime:1.0,wr_alltime:98,total_wins:207,total_entered:211,wins_window:3264,resolved_window:3264,wr_window:100,trades_window:22},
+    {addr:'0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6',username:'anon',r_alltime:1.0,wr_alltime:84,total_wins:632,total_entered:749,wins_window:2690,resolved_window:2690,wr_window:100,trades_window:8},
+    {addr:'0x7347d3291b321d2ee8d43d24aff244e7fb8c3d35',username:'0x7347d3',r_alltime:1.0,wr_alltime:89,total_wins:260,total_entered:292,wins_window:2524,resolved_window:2524,wr_window:100,trades_window:8},
+    {addr:'0x674887d1ac838099a48b629dff53f25b7b87ee08',username:'nj23adsknml3',r_alltime:1.0,wr_alltime:97,total_wins:118,total_entered:122,wins_window:1974,resolved_window:1974,wr_window:100,trades_window:19},
+    {addr:'0x888871f42f01d525c705f4ac4a3b69a00f02b6d9',username:'anon',r_alltime:1.0,wr_alltime:95,total_wins:232,total_entered:245,wins_window:1733,resolved_window:1733,wr_window:100,trades_window:8},
+    {addr:'0x532421bd5fc791b60fdeb2598c01f49563ca7302',username:'orthodoxtaco',r_alltime:1.0,wr_alltime:83,total_wins:532,total_entered:642,wins_window:1647,resolved_window:1647,wr_window:100,trades_window:4},
+    {addr:'0x0843b63f312fb74a0df3f2b8c3ff54e1b15c293d',username:'anon',r_alltime:1.0,wr_alltime:94,total_wins:236,total_entered:251,wins_window:1485,resolved_window:1485,wr_window:100,trades_window:9},
+    {addr:'0x424e6787f9f842576169776c0c77c4b2e7ea5a9f',username:'anon',r_alltime:1.0,wr_alltime:95,total_wins:235,total_entered:248,wins_window:1332,resolved_window:1332,wr_window:100,trades_window:6},
+    {addr:'0xfb1c3c1ab4fb2d0cbcbb9538c8d4d357dd95963e',username:'anon',r_alltime:1.0,wr_alltime:90,total_wins:313,total_entered:347,wins_window:1169,resolved_window:1169,wr_window:100,trades_window:2},
+    {addr:'0x8584eb6388f3e81395e13ab5906661743cfc6b7d',username:'anon',r_alltime:1.0,wr_alltime:92,total_wins:733,total_entered:798,wins_window:1094,resolved_window:1094,wr_window:100,trades_window:5},
+    {addr:'0xb9a42e27108f4853b1a72b6fde432f61d9e65a71',username:'Peek3',r_alltime:1.0,wr_alltime:93,total_wins:615,total_entered:659,wins_window:1069,resolved_window:1069,wr_window:100,trades_window:3},
+    {addr:'0x7894c4edd968b59d9711de56018aeac6fdb55ef6',username:'wangqings',r_alltime:1.0,wr_alltime:93,total_wins:3210,total_entered:3466,wins_window:1059,resolved_window:1059,wr_window:100,trades_window:3},
+    {addr:'0x5d3cc45e538130b02c8f3c821638ec9cd350c298',username:'Eisregen',r_alltime:1.0,wr_alltime:98,total_wins:378,total_entered:384,wins_window:1049,resolved_window:1049,wr_window:100,trades_window:6},
+  ]
+};
+
+const historyData = [
+  {username:'0x04283f2F…',first_seen:'2026-04-06T08:32:53',scan_count:9,cum_wins:0,cum_resolved:8,cum_live_tx:28,health:0.506,pnl:586},
+  {username:'fcomp3',first_seen:'2026-04-06T08:32:56',scan_count:9,cum_wins:0,cum_resolved:65,cum_live_tx:16,health:0.28,pnl:-188},
+  {username:'anon (0xe6bd)',first_seen:'2026-04-06T08:32:57',scan_count:6,cum_wins:0,cum_resolved:21,cum_live_tx:12,health:0.50,pnl:0},
+  {username:'0x2c0AE3…',first_seen:'2026-04-06T08:32:57',scan_count:4,cum_wins:0,cum_resolved:17,cum_live_tx:11,health:0.50,pnl:8},
+  {username:'anon (0x8888)',first_seen:'2026-04-06T08:32:54',scan_count:6,cum_wins:0,cum_resolved:3,cum_live_tx:23,health:0.50,pnl:-7},
+  {username:'anon (0x424e)',first_seen:'2026-04-06T08:32:55',scan_count:6,cum_wins:0,cum_resolved:3,cum_live_tx:20,health:0.50,pnl:-18},
+  {username:'anon (0x30cb)',first_seen:'2026-04-06T08:32:55',scan_count:6,cum_wins:0,cum_resolved:3,cum_live_tx:20,health:0.50,pnl:-18},
+  {username:'anon (0xfb1c)',first_seen:'2026-04-06T08:32:57',scan_count:2,cum_wins:0,cum_resolved:5,cum_live_tx:11,health:0.598,pnl:48},
+  {username:'oVyg7f',first_seen:'2026-04-06T08:34:28',scan_count:8,cum_wins:0,cum_resolved:4,cum_live_tx:12,health:0.18,pnl:-600},
+  {username:'bipbipbop',first_seen:'2026-04-06T08:37:41',scan_count:3,cum_wins:0,cum_resolved:8,cum_live_tx:10,health:0.491,pnl:-18},
+  {username:'steamypunk',first_seen:'2026-04-06T08:40:36',scan_count:3,cum_wins:0,cum_resolved:4,cum_live_tx:9,health:0.478,pnl:-11},
+];
+
+function wrColor(wr) {
+  if (wr >= 97) return '#3fb950';
+  if (wr >= 90) return '#58a6ff';
+  if (wr >= 80) return '#d29922';
+  return '#f85149';
+}
+
+function statusBadge(addr) {
+  if (PINNED.has(addr)) return '<span class="pill pinned">📌 pinned</span>';
+  if (TRACKED.has(addr)) return '<span class="pill tracked">🔵 tracked</span>';
+  return '<span class="pill ranked">📈 ranked</span>';
+}
+
+function shortAddr(addr) {
+  return addr.slice(0,6) + '…' + addr.slice(-4);
+}
+
+function buildTable(window, tbodyId) {
+  const data = rankings[window];
+  const tbody = document.getElementById(tbodyId);
+  tbody.innerHTML = '';
+  data.forEach((w, i) => {
+    const rank = i + 1;
+    const rankClass = rank <= 3 ? 'rank top3' : 'rank';
+    const medal = rank === 1 ? '🥇' : rank === 2 ? '🥈' : rank === 3 ? '🥉' : rank;
+    const col = wrColor(w.wr_alltime);
+    const winPct = Math.round(w.wr_alltime);
+    const wPct = Math.round(w.wr_window);
+    const windowCol = wrColor(w.wr_window);
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td class="${rankClass}">${medal}</td>
+      <td>
+        <div class="username">${w.username === 'anon' ? '<span style="color:#8b949e">anon</span>' : w.username}</div>
+        <div class="addr">${shortAddr(w.addr)}</div>
+      </td>
+      <td>
+        <div class="wr-cell">
+          <div class="wr-bar-bg"><div class="wr-bar" style="width:${winPct}%;background:${col}"></div></div>
+          <span class="wr-pct num" style="color:${col}">${winPct}%</span>
+        </div>
+      </td>
+      <td>
+        <div class="wr-cell">
+          <div class="wr-bar-bg"><div class="wr-bar" style="width:${wPct}%;background:${windowCol}"></div></div>
+          <span class="wr-pct num" style="color:${windowCol}">${wPct}%</span>
+        </div>
+      </td>
+      <td class="num green">${w.total_wins.toLocaleString()}</td>
+      <td class="num muted">${w.total_entered.toLocaleString()}</td>
+      <td class="num blue">${w.trades_window}</td>
+      <td class="num" style="color:#bc8cff">${w.r_alltime.toFixed(3)}</td>
+      <td>${statusBadge(w.addr)}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+
+// Build all window tables
+['3h','8h','13h','3d'].forEach(w => buildTable(w, `table-${w}`));
+
+// Overview table
+const overviewWallets = {
+  'BabaJohn': {wr:99, total_wins:986, total_entered:1001, windows:['3h','8h','13h','3d'], note:'#1 across all windows. 5-min crypto markets. Expiry guard frequently fires.'},
+  'tvirgl': {wr:98, total_wins:207, total_entered:211, windows:['3h','8h','13h','3d'], note:'98% WR, 211 trades. Consistent performer.'},
+  'anon (0x20d2)': {wr:99, total_wins:306, total_entered:309, windows:['3h','8h','13h','3d'], note:'99% WR — ties BabaJohn on accuracy.'},
+  'nj23adsknml3': {wr:97, total_wins:118, total_entered:122, windows:['8h','13h','3d'], note:'Currently tracked. 97% WR, 19 live trades.'},
+  'Peek1': {wr:94, total_wins:548, total_entered:586, windows:['3h','8h'], note:'High volume, 94% WR. Active in short windows only.'},
+  'Peek3': {wr:93, total_wins:615, total_entered:659, windows:['3h','8h','13h','3d'], note:'93% WR. Consistent across all windows.'},
+  'wangqings': {wr:93, total_wins:3210, total_entered:3466, windows:['3d'], note:'Largest sample: 3,466 trades. Only appears in 3d window.'},
+  'wxshaoyy': {wr:68, total_wins:921, total_entered:1352, windows:['8h','13h'], note:'⚠️ 68% WR — lowest accuracy of named wallets. High volume.'},
+  '0x7347d3': {wr:89, total_wins:260, total_entered:292, windows:['3h','8h','13h','3d'], note:'Currently tracked. 89% WR.'},
+  'Eisregen': {wr:98, total_wins:378, total_entered:384, windows:['3d'], note:'Currently tracked. 98% WR. Only appears in 3d.'},
+  'vidarx': {wr:'—', total_wins:'—', total_entered:'—', windows:[], note:'📌 Pinned wallet — always injected at $1.50/trade.'},
+  '1789190923': {wr:88, total_wins:145, total_entered:164, windows:['3h','8h','13h'], note:'88% WR, very active (27 live trades in 3h window).'},
+};
+
+const ovTbody = document.getElementById('table-overview');
+Object.entries(overviewWallets).forEach(([name, d]) => {
+  const tr = document.createElement('tr');
+  const winBadges = ['3h','8h','13h','3d'].map(w =>
+    d.windows.includes(w) ? `<span class="window-badge w${w}">✓ ${w}</span>` : `<span class="window-badge" style="opacity:0.2">${w}</span>`
+  ).join(' ');
+  const col = typeof d.wr === 'number' ? wrColor(d.wr) : '#8b949e';
+  const wrBar = typeof d.wr === 'number' ? `<div class="wr-cell"><div class="wr-bar-bg"><div class="wr-bar" style="width:${d.wr}%;background:${col}"></div></div><span class="wr-pct num" style="color:${col}">${d.wr}%</span></div>` : '<span class="muted">—</span>';
+  tr.innerHTML = `
+    <td class="username">${name}</td>
+    <td>${wrBar}</td>
+    <td class="num muted">${typeof d.total_wins === 'number' ? d.total_wins.toLocaleString()+'/'+d.total_entered.toLocaleString() : '—'}</td>
+    <td><span class="window-badge w3h" style="opacity:${d.windows.includes('3h')?1:0.2}">3h</span></td>
+    <td><span class="window-badge w8h" style="opacity:${d.windows.includes('8h')?1:0.2}">8h</span></td>
+    <td><span class="window-badge w13h" style="opacity:${d.windows.includes('13h')?1:0.2}">13h</span></td>
+    <td><span class="window-badge w3d" style="opacity:${d.windows.includes('3d')?1:0.2}">3d</span></td>
+    <td>${winBadges}</td>
+    <td class="muted" style="font-size:11px;max-width:200px">${d.note}</td>
+  `;
+  ovTbody.appendChild(tr);
+});
+
+// History table
+const histTbody = document.getElementById('table-history');
+historyData.forEach(h => {
+  const tr = document.createElement('tr');
+  const hCol = h.health >= 0.5 ? '#58a6ff' : '#f85149';
+  const pnlCol = h.pnl >= 0 ? '#3fb950' : '#f85149';
+  tr.innerHTML = `
+    <td class="username">${h.username}</td>
+    <td class="muted" style="font-size:11px">${h.first_seen.slice(11)}</td>
+    <td class="num blue">${h.scan_count}</td>
+    <td class="num muted">${h.cum_wins}/${h.cum_resolved} <span style="color:#8b949e;font-size:10px">(${h.cum_resolved>0?Math.round(h.cum_wins/h.cum_resolved*100):0}%)</span></td>
+    <td class="num muted">${h.cum_live_tx}</td>
+    <td class="num" style="color:#f85149">0.000</td>
+    <td class="num" style="color:${pnlCol}">${h.pnl >= 0 ? '+' : ''}$${h.pnl.toLocaleString()}</td>
+    <td class="num" style="color:${hCol}">${h.health.toFixed(2)}</td>
+  `;
+  histTbody.appendChild(tr);
+});
+
+// Charts
+const top10_3h = rankings['3h'].slice(0, 10);
+const labels = top10_3h.map(w => w.username === 'anon' ? 'anon ('+shortAddr(w.addr)+')' : w.username);
+
+new Chart(document.getElementById('wrChart'), {
+  type: 'bar',
+  data: {
+    labels,
+    datasets: [{
+      label: 'All-Time WR %',
+      data: top10_3h.map(w => w.wr_alltime),
+      backgroundColor: top10_3h.map(w => wrColor(w.wr_alltime) + 'cc'),
+      borderColor: top10_3h.map(w => wrColor(w.wr_alltime)),
+      borderWidth: 1,
+      borderRadius: 3,
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: true,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { ticks: { color: '#8b949e', font: { size: 9 } }, grid: { color: '#21262d' } },
+      y: { min: 60, max: 100, ticks: { color: '#8b949e', font: { size: 10 }, callback: v => v+'%' }, grid: { color: '#21262d' } }
+    }
+  }
+});
+
+// Notable wallets by volume
+const volWallets = [
+  {name: 'wangqings', entered: 3466, wins: 3210},
+  {name: 'wxshaoyy', entered: 1352, wins: 921},
+  {name: 'BabaJohn', entered: 1001, wins: 986},
+  {name: 'Peek2', entered: 621, wins: 481},
+  {name: 'Peek3', entered: 659, wins: 615},
+  {name: 'soulfly', entered: 824, wins: 741},
+  {name: '0x04283f', entered: 749, wins: 632},
+  {name: 'anon(0xe907)', entered: 749, wins: 632},
+];
+const uniq = [];
+const seen = new Set();
+volWallets.forEach(v => { if (!seen.has(v.name)) { seen.add(v.name); uniq.push(v); } });
+const top8vol = uniq.slice(0,8);
+
+new Chart(document.getElementById('volumeChart'), {
+  type: 'bar',
+  data: {
+    labels: top8vol.map(w => w.name),
+    datasets: [
+      { label: 'Wins', data: top8vol.map(w => w.wins), backgroundColor: '#3fb95099', borderColor: '#3fb950', borderWidth: 1, borderRadius: 3 },
+      { label: 'Losses', data: top8vol.map(w => w.entered - w.wins), backgroundColor: '#f8514966', borderColor: '#f85149', borderWidth: 1, borderRadius: 3 },
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: true,
+    plugins: { legend: { labels: { color: '#8b949e', font: { size: 10 } } } },
+    scales: {
+      x: { stacked: true, ticks: { color: '#8b949e', font: { size: 9 } }, grid: { color: '#21262d' } },
+      y: { stacked: true, ticks: { color: '#8b949e', font: { size: 10 } }, grid: { color: '#21262d' } }
+    }
+  }
+});
+
+function switchTab(name, el) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('panel-' + name).classList.add('active');
+}
+</script>
+</body>
+</html>

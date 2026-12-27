@@ -1,0 +1,17 @@
+Timestamp,Agent,Metric,Current_Value,Target_Value,Status,Recommendation
+2026-04-05T04-08,updown,confidence_floor,2.0,1.5,NOT_IMPLEMENTED,Change to 1.5 for plus 3-5 percent more trades
+2026-04-05T04-08,copy_trade,min_win_rate,0.60,0.55,NOT_IMPLEMENTED,Change to 0.55 for plus 200-400 percent trades
+2026-04-05T04-08,signal_scanner,lookahead_candles,6,2,NOT_IMPLEMENTED,Change to 2 for plus 5-8 percent WR
+2026-04-05T08-08,updown,confidence_floor,2.0,1.5,NOT_IMPLEMENTED,Change to 1.5 for plus 3-5 percent more trades
+2026-04-05T08-08,copy_trade,min_win_rate,0.60,0.55,NOT_IMPLEMENTED,Change to 0.55 for plus 200-400 percent trades
+2026-04-05T08-08,signal_scanner,lookahead_candles,6,2,NOT_IMPLEMENTED,Change to 2 for plus 5-8 percent WR
+2026-04-05T10-05,updown,confidence_floor,2.0,1.5,NOT_IMPLEMENTED,Change to 1.5 for plus 3-5 percent more trades
+2026-04-05T10-05,copy_trade,min_win_rate,0.60,0.55,NOT_IMPLEMENTED,Change to 0.55 for plus 200-400 percent trades
+2026-04-05T10-05,signal_scanner,lookahead_candles,N/A,2,NOT_ACTIVE,agent_signal_scanner.py.bak only - not currently deployed
+2026-04-05T10-10,agent_updown,DEFAULT_MIN_CONFIDENCE,2,1.5,NOT_IMPLEMENTED,Reduce from 2 to 1.5 for +3–5% trade frequency
+2026-04-05T10-10,agent_copy_trade,MIN_WIN_RATE,0.60,0.55,OPTIMIZED,Already exceeds target
+2026-04-05T10-10,agent_signal_scanner,LOOKAHEAD_CANDLES,N/A,2,NOT_ACTIVE,Scanner disabled (.bak only)
+2026-04-05T10-15,agent_updown,DEFAULT_MIN_CONFIDENCE,2.0,1.5,NOT_IMPLEMENTED,Lower confidence floor to improve trade frequency (+3-5%)
+2026-04-05T10-15,agent_updown,CONFIDENCE_FLOOR,2.0,1.5,NOT_IMPLEMENTED,Above target; awaiting approval to lower
+2026-04-05T10-15,agent_copy_trade,MIN_WIN_RATE,0.60,0.55,NOT_IMPLEMENTED,Too restrictive; lower to enable +200-400% signals
+2026-04-05T10-15,agent_signal_scanner,LOOKAHEAD_CANDLES,NOT_ACTIVE,2,NOT_ACTIVE,Disabled during calibration; would add +5-8% WR if re-enabled

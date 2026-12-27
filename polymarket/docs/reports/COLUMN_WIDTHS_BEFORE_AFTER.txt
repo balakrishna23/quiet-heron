@@ -1,0 +1,125 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    DASHBOARD COLUMN WIDTH CHANGES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. LIVE SIGNAL FEED (Overview Tab)
+──────────────────────────────────────────────────────────────────────────────
+BEFORE:  Time(70) Kind(80) Leader(160) Market(FLEX) Reason(160) Copied?(70)
+         Total fixed: 540px
+         ❌ Market column squeezed between 160px Reason and 70px Copied?
+
+AFTER:   Time(60) Kind(65) Leader(180) Market(FLEX) Reason(140) Copied?(40)
+         Total fixed: 485px (55px freed for Market!)
+         ✅ Market column now has plenty of room for 50-100+ char market names
+         ✅ Copied? reduced from 70px to 40px (only holds ✓/✗)
+
+
+2. LIVE SIGNAL FEED (Live Signals Tab)
+──────────────────────────────────────────────────────────────────────────────
+BEFORE:  Time(80) Kind(90) Leader(180) Market(FLEX) Reason(200) Copied?(80)
+         Total fixed: 630px
+         ❌ Inconsistent with Overview tab
+         ❌ Reason column oversized for 20-60 char reasons
+
+AFTER:   Time(60) Kind(65) Leader(180) Market(FLEX) Reason(140) Copied?(40)
+         Total fixed: 485px (same as Overview tab!)
+         ✅ Consistent with Overview tab
+         ✅ Reason reduced from 200px to 140px (80px freed!)
+
+
+3. COPY PERFORMANCE TABLE
+──────────────────────────────────────────────────────────────────────────────
+BEFORE:  Wallet(AUTO) Tier(AUTO) Copies(AUTO) W/L(AUTO) WR%(AUTO)
+         Deployed(AUTO) PnL(AUTO) ROI%(AUTO)
+         ❌ All auto-sizing = first wallet determines all widths
+         ❌ Tier "S"/"A"/"B" could get excessive space
+
+AFTER:   Wallet(FLEX) Tier(50) Copies(60) W/L(80) WR%(70)
+         Deployed(80) PnL(100) ROI%(70)
+         ✅ Tier/Copies now 50-60px (1-3 char max)
+         ✅ PnL gets 100px (colored numbers need space)
+         ✅ Predictable layout every time
+
+
+4. LEADERBOARD TABLE
+──────────────────────────────────────────────────────────────────────────────
+BEFORE:  (15 columns with table-layout:fixed but NO width specs)
+         ❌ First wallet data determines all column widths
+         ❌ Could be super cramped or overly wide depending on data
+
+AFTER:   # | Wallet | Wilson | Paisal | Last Trade | (Their)WR | W/T | Avg% |
+         Their$PnL | (Our)Trades | W/L | CopyWR | Invested | ROI | Our$PnL
+         35px 150px 70px 70px 100px | 60px 70px 60px 80px | 60px 70px 70px 80px 70px 80px
+         ✅ All 15 columns have explicit widths
+         ✅ Consistent spacing across all 50 wallets
+         ✅ Short scores (Wilson, Paisal): 70px
+         ✅ Money columns (PnL): 80-100px
+
+
+5. RECENT ACTIVITY TABLE
+──────────────────────────────────────────────────────────────────────────────
+BEFORE:  Time(AUTO) Outcome(AUTO) Wallet(AUTO) Market(AUTO) Dir(AUTO)
+         Entry(AUTO) Size(AUTO) Exit(AUTO) PnL(AUTO) ROI(AUTO)
+         ❌ All 10 columns auto-sizing
+         ❌ No table-layout:fixed = width specs ignored
+         ❌ Market column gets crushed if first row has short market name
+
+AFTER:   Time(125) Outcome(70) Wallet(140) Market(FLEX) Dir(50)
+         Entry(70) Size(80) Exit(80) PnL(90) ROI(70)
+         ✓ table-layout:fixed enforces all widths
+         ✅ Time: 125px for "2024-01-15 14:32:10"
+         ✅ Outcome: 70px for "WON"/"OPEN"/"LOST"
+         ✅ Dir: 50px for "BUY"/"SELL"
+         ✅ Market: FLEX (primary data!)
+
+
+6. RECENT FORM TABLE
+──────────────────────────────────────────────────────────────────────────────
+BEFORE:  Wallet(AUTO) Last15(AUTO) W/L(AUTO) Win%(AUTO) Wilson(AUTO)
+         ❌ Chart column gets minimal space
+         ❌ Sparklines are unreadable
+
+AFTER:   Wallet(FLEX) Last15(120px) W/L(80) Win%(70) Wilson(70)
+         ✅ Last 15 sparkline charts now get 120px (visible!)
+         ✅ All columns proportional
+
+
+7. POLYMARKET TABLE
+──────────────────────────────────────────────────────────────────────────────
+BEFORE:  Market(NO WIDTH) Volume(90) Liquidity(90) Odds(160) Closes(80) Category(100)
+         ❌ Missing table-layout:fixed
+         ❌ Width specs were defined but not enforced
+
+AFTER:   Market(FLEX) Volume(90) Liquidity(90) Odds(160) Closes(80) Category(100)
+         ✓ table-layout:fixed added (now enforces all widths)
+         ✅ Market column flexes to fill remaining space
+         ✅ Odds visualizations (bars) have proper 160px
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                            KEY IMPROVEMENTS
+═══════════════════════════════════════════════════════════════════════════════
+
+DATA VOLUME → COLUMN WIDTH ALIGNMENT:
+  Small (1 char)          → 40-50px  (✓/✗, S/A/B, short tags)
+  Short (5-10 chars)      → 60-70px  (timestamps short form, "SIGNAL")
+  Medium (15-25 chars)    → 80-150px (times, wallet names, currencies)
+  Large (50-100+ chars)   → FLEX     (market names take remainder)
+
+CONSISTENCY:
+  ✅ Both Signal Feed tabs now use identical widths
+  ✅ All numeric columns are right-aligned
+  ✅ All flex columns allow market names to expand
+
+READABILITY:
+  ❌ Before: Market names often truncated/wrapped
+  ✅ After:  Market names fully visible
+
+  ❌ Before: Copied? column took 70-80px for 1 char
+  ✅ After:  Copied? column is 40px (fits ✓/✗ perfectly)
+
+  ❌ Before: Tier/Copies columns could sprawl
+  ✅ After:  Tier/Copies are 50-60px (predictable)
+
+
+═══════════════════════════════════════════════════════════════════════════════

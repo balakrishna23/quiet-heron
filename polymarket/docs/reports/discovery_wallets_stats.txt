@@ -1,0 +1,121 @@
+====================================================================================================
+PAISAL CHAIN DISCOVERY — COMPREHENSIVE WALLET STATISTICS
+====================================================================================================
+
+DATASET: 813,863 total trades from 40,394 wallets
+         8,844 resolved markets (HF filter: ≤30 min resolve time)
+         590 wallets qualifying with ≥18 resolved trades
+
+AGGREGATE PERFORMANCE:
+  Total P&L:           $243,620.51
+  Total trades:        19,047
+  Win rate:            4764/19047 = 25.0%
+  Profitable wallets:  39/590 (6.6%)
+
+P&L DISTRIBUTION (among qualifying wallets):
+  Min:      $-18,232.16
+  P10:      $-948.98
+  Median:   $-81.40
+  P90:      $-7.28
+  Max:      $456,426.34
+
+WIN RATE DISTRIBUTION (among qualifying wallets):
+  Min:      0.0%
+  Median:   21.7%
+  Mean:     26.3%
+  Max:      71.4%
+
+====================================================================================================
+TOP 20 WALLETS BY TOTAL P&L
+====================================================================================================
+
+ 1. 0x4bfb41d5b3570d | P&L $  456,426.34 |  58W/241L ( 19.4%) | Avg $1526.51/trade | Sharpe  0.46
+ 2. 0x20d2309cd92b79 | P&L $    3,768.14 |  28W/ 93L ( 23.1%) | Avg $  31.14/trade | Sharpe  0.63
+ 3. 0x674887d1ac8380 | P&L $      707.41 |   7W/ 47L ( 13.0%) | Avg $  13.10/trade | Sharpe  0.56
+ 4. 0x4f861888aeb208 | P&L $      674.60 |   9W/ 62L ( 12.7%) | Avg $   9.50/trade | Sharpe  0.35
+ 5. 0xe9076a87c5ed90 | P&L $      576.97 |   9W/ 52L ( 14.8%) | Avg $   9.46/trade | Sharpe  0.06
+ 6. 0x4d40c3f3627f64 | P&L $      414.87 |   3W/ 19L ( 13.6%) | Avg $  18.86/trade | Sharpe  0.86
+ 7. 0xa3d043b2da34f5 | P&L $      279.91 |   5W/ 13L ( 27.8%) | Avg $  15.55/trade | Sharpe  0.22
+ 8. 0x606345eae7b751 | P&L $      244.02 |   9W/ 38L ( 19.1%) | Avg $   5.19/trade | Sharpe  0.24
+ 9. 0x5e2b9261b0c4f6 | P&L $      166.87 |   8W/ 45L ( 15.1%) | Avg $   3.15/trade | Sharpe  0.24
+10. 0xf0078630935f98 | P&L $      156.02 |   5W/ 13L ( 27.8%) | Avg $   8.67/trade | Sharpe  0.12
+11. 0x3e556331fbcd70 | P&L $      141.84 |   6W/ 21L ( 22.2%) | Avg $   5.25/trade | Sharpe  0.09
+12. 0x6c4490948df4b4 | P&L $      124.17 |   8W/ 30L ( 21.1%) | Avg $   3.27/trade | Sharpe  0.09
+13. 0xb803872c95402a | P&L $      108.40 |   3W/ 15L ( 16.7%) | Avg $   6.02/trade | Sharpe  0.20
+14. 0x6d9f6ea54a3aaa | P&L $      100.92 |   5W/ 18L ( 21.7%) | Avg $   4.39/trade | Sharpe  0.30
+15. 0x662b35522289cc | P&L $       88.77 |   4W/ 22L ( 15.4%) | Avg $   3.41/trade | Sharpe  0.22
+16. 0xb029927f2bde57 | P&L $       88.53 |  14W/ 47L ( 23.0%) | Avg $   1.45/trade | Sharpe  0.03
+17. 0xb0f9634a8c5c59 | P&L $       81.88 |   3W/ 16L ( 15.8%) | Avg $   4.31/trade | Sharpe  0.59
+18. 0xcadc2cf1f93fc2 | P&L $       63.97 |   5W/ 13L ( 27.8%) | Avg $   3.55/trade | Sharpe  0.62
+19. 0xfb0f17657c9c24 | P&L $       60.71 |   7W/ 32L ( 17.9%) | Avg $   1.56/trade | Sharpe  0.06
+20. 0xa233c4023b1208 | P&L $       56.42 |   5W/ 14L ( 26.3%) | Avg $   2.97/trade | Sharpe  0.54
+
+====================================================================================================
+TOP 20 WALLETS BY WIN RATE (with ≥50 trades)
+====================================================================================================
+
+ 1. 0x1ad8fc991ff8c7 | WR  56.2% ( 36W/ 28L) | P&L $     -250.46 | Avg $  -3.91/trade
+ 2. 0x3d33868b9c4676 | WR  52.9% ( 27W/ 24L) | P&L $     -104.74 | Avg $  -2.05/trade
+ 3. 0x941e9756c3588c | WR  33.9% ( 21W/ 41L) | P&L $     -420.45 | Avg $  -6.78/trade
+ 4. 0x04437d41dfd62e | WR  33.3% ( 29W/ 58L) | P&L $     -167.52 | Avg $  -1.93/trade
+ 5. 0x09aedca3605e72 | WR  30.3% ( 23W/ 53L) | P&L $     -416.88 | Avg $  -5.49/trade
+ 6. 0x287e20496c9ed3 | WR  26.6% ( 17W/ 47L) | P&L $      -89.68 | Avg $  -1.40/trade
+ 7. 0x4c305f07eb3c91 | WR  26.3% ( 15W/ 42L) | P&L $      -42.92 | Avg $  -0.75/trade
+ 8. 0x812f6302a132c1 | WR  26.2% ( 17W/ 48L) | P&L $     -147.17 | Avg $  -2.26/trade
+ 9. 0xba679ab701e616 | WR  25.7% ( 19W/ 55L) | P&L $   -1,672.41 | Avg $ -22.60/trade
+10. 0x424eb20fcd2511 | WR  25.3% ( 23W/ 68L) | P&L $   -2,438.97 | Avg $ -26.80/trade
+11. 0xba016b05c84c9f | WR  25.0% ( 16W/ 48L) | P&L $     -698.67 | Avg $ -10.92/trade
+12. 0xf8e35e78265c83 | WR  24.0% ( 12W/ 38L) | P&L $   -4,202.00 | Avg $ -84.04/trade
+13. 0xe93706ceac6d4d | WR  23.5% ( 12W/ 39L) | P&L $       55.54 | Avg $   1.09/trade
+14. 0x20d2309cd92b79 | WR  23.1% ( 28W/ 93L) | P&L $    3,768.14 | Avg $  31.14/trade
+15. 0x9ef1dcac29e39d | WR  23.0% ( 20W/ 67L) | P&L $     -225.21 | Avg $  -2.59/trade
+16. 0xb029927f2bde57 | WR  23.0% ( 14W/ 47L) | P&L $       88.53 | Avg $   1.45/trade
+17. 0xd9013df863c1ba | WR  22.7% ( 22W/ 75L) | P&L $   -3,204.96 | Avg $ -33.04/trade
+18. 0x2ed38d810b1275 | WR  22.4% ( 15W/ 52L) | P&L $     -220.40 | Avg $  -3.29/trade
+19. 0x89b5cdaaa4866c | WR  22.4% ( 19W/ 66L) | P&L $   -5,165.69 | Avg $ -60.77/trade
+20. 0x5eb2c2e2fe1a7b | WR  21.8% ( 19W/ 68L) | P&L $   -4,209.58 | Avg $ -48.39/trade
+
+====================================================================================================
+BOTTOM 10 WALLETS BY TOTAL P&L (losers)
+====================================================================================================
+
+ 1. 0xb27bc932bf8110 | P&L $  -18,232.16 |   9W/ 38L ( 19.1%) | Avg $-387.92/trade
+ 2. 0x89b5cdaaa4866c | P&L $   -5,165.69 |  19W/ 66L ( 22.4%) | Avg $ -60.77/trade
+ 3. 0x2d8b401d2f0e69 | P&L $   -4,502.60 |   7W/ 33L ( 17.5%) | Avg $-112.57/trade
+ 4. 0xcb15489ebdbe6c | P&L $   -4,232.22 |  17W/ 71L ( 19.3%) | Avg $ -48.09/trade
+ 5. 0x460563d4d4f01f | P&L $   -4,228.43 |  10W/ 37L ( 21.3%) | Avg $ -89.97/trade
+ 6. 0x5eb2c2e2fe1a7b | P&L $   -4,209.58 |  19W/ 68L ( 21.8%) | Avg $ -48.39/trade
+ 7. 0xf8e35e78265c83 | P&L $   -4,202.00 |  12W/ 38L ( 24.0%) | Avg $ -84.04/trade
+ 8. 0x76d4d4703add6e | P&L $   -3,635.34 |  19W/ 78L ( 19.6%) | Avg $ -37.48/trade
+ 9. 0x04b6d7e930cf9e | P&L $   -3,498.48 |  15W/ 56L ( 21.1%) | Avg $ -49.27/trade
+10. 0xe1d6b51521bd43 | P&L $   -3,399.16 |  14W/ 74L ( 15.9%) | Avg $ -38.63/trade
+
+====================================================================================================
+WALLET SEGMENTATION
+====================================================================================================
+
+PROFITABLE (39 wallets, 6.6%):
+  Aggregate P&L:  $464,724.30
+  Total trades:   1,541
+  Avg per trade:  $301.57
+
+UNPROFITABLE (551 wallets, 93.4%):
+  Aggregate P&L:  $-221,103.79
+  Total trades:   17,506
+  Avg per trade:  $-12.63
+
+HIGH VOLUME (≥100 trades, 7 wallets):
+  Aggregate P&L:  $452,296.64
+  Total trades:   1,023
+  Avg per trade:  $442.13
+
+MEDIUM VOLUME (50-99 trades, 59 wallets):
+  Aggregate P&L:  $-57,414.73
+  Total trades:   4,077
+  Avg per trade:  $-14.08
+
+LOW VOLUME (<50 trades, 524 wallets):
+  Aggregate P&L:  $-151,261.40
+  Total trades:   13,947
+  Avg per trade:  $-10.85
+

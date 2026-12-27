@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paisal Agent Performance Dashboard</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #0f1117;
+            color: #c9d1d9;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .header {
+            border-bottom: 2px solid #21262d;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+        }
+        .header h1 {
+            color: #58a6ff;
+            font-size: 2.2em;
+            margin-bottom: 5px;
+        }
+        .timestamp {
+            color: #8b949e;
+            font-size: 0.9em;
+        }
+        .section {
+            margin-bottom: 30px;
+            background-color: #161b22;
+            border-left: 4px solid #58a6ff;
+            padding: 20px;
+            border-radius: 6px;
+        }
+        .section h2 {
+            color: #58a6ff;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #21262d;
+            padding-bottom: 10px;
+        }
+        .agent-card {
+            background-color: #0d1117;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-left: 4px solid #1f6feb;
+        }
+        .agent-card.healthy { border-left-color: #3fb950; }
+        .agent-card.warning { border-left-color: #d29922; }
+        .agent-card.error { border-left-color: #f85149; }
+        .agent-name {
+            color: #79c0ff;
+            font-weight: 600;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        .metric-row {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+        .metric-label {
+            color: #8b949e;
+            font-weight: 500;
+        }
+        .metric-value {
+            color: #c9d1d9;
+        }
+        .status-badge {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+        .status-running { background-color: #238636; color: white; }
+        .status-warning { background-color: #9e6a03; color: white; }
+        .status-error { background-color: #da3633; color: white; }
+        .status-inactive { background-color: #30363d; color: #c9d1d9; }
+        .flag-box {
+            background-color: #3d2817;
+            border: 1px solid #d29922;
+            border-radius: 4px;
+            padding: 12px;
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+        .flag-title {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th {
+            background-color: #0d1117;
+            color: #79c0ff;
+            text-align: left;
+            padding: 10px;
+            border-bottom: 1px solid #21262d;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #21262d;
+        }
+        tr:hover { background-color: #161b22; }
+        .recommendation {
+            background-color: #1f6feb;
+            background-color: rgba(31, 111, 235, 0.1);
+            border-left: 3px solid #1f6feb;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 4px;
+        }
+        .footer {
+            text-align: center;
+            color: #8b949e;
+            font-size: 0.85em;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #21262d;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        @media (max-width: 768px) {
+            .grid-2 { grid-template-columns: 1fr; }
+            .metric-row { grid-template-columns: 150px 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Paisal Agent Performance Dashboard</h1>
+            <div class="timestamp">Report generated: 2026-04-05 10:10:00 | Next run: 2026-04-05 13:10:00</div>
+        </div>
+
+        <div class="section">
+            <h2>Live-State Summary</h2>
+            <p style="margin-bottom: 15px;"><strong>Infrastructure Actions:</strong> None — all clear</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Agent</th>
+                        <th>PID</th>
+                        <th>Uptime</th>
+                        <th>RSS</th>
+                        <th>CLOSE_WAIT</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>agent_updown</td>
+                        <td>1957</td>
+                        <td>02:00:48</td>
+                        <td>94.8 MB</td>
+                        <td>12</td>
+                        <td><span class="status-badge status-running">RUNNING</span></td>
+                    </tr>
+                    <tr>
+                        <td>agent_copy_trade</td>
+                        <td>1122</td>
+                        <td>02:14:41</td>
+                        <td>57.6 MB</td>
+                        <td style="color: #ffa500;"><strong>126</strong></td>
+                        <td><span class="status-badge status-warning">RUNNING</span></td>
+                    </tr>
+                    <tr>
+                        <td>agent_signal_scanner</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td><span class="status-badge status-inactive">NOT_ACTIVE</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Flags (No Autofix)</h2>
+            <div class="flag-box">
+                <div class="flag-title">CLOSE_WAIT Count High (agent_copy_trade)</div>
+                <div>PID 1122 has 126 CLOSE_WAIT sockets — suggests slow TCP cleanup or potential socket leak. Requires code investigation; cannot autofix.</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Performance Metrics</h2>
+            <div class="agent-card healthy">
+                <div class="agent-name">agent_updown</div>
+                <div class="metric-row">
+                    <div class="metric-label">Confidence Floor:</div>
+                    <div class="metric-value">2 (MIN_CONF_FLOOR)</div>
+                </div>
+                <div class="metric-row">
+                    <div class="metric-label">Win Rate:</div>
+                    <div class="metric-value">83.3% (macd_hist sniper)</div>
+                </div>
+                <div class="metric-row">
+                    <div class="metric-label">Today's Trades:</div>
+                    <div class="metric-value">0 (0W / 0L) — no active markets</div>
+                </div>
+                <div class="metric-row">
+                    <div class="metric-label">P&L / ROI:</div>
+                    <div class="metric-value">N/A (calibration mode)</div>
+                </div>
+                <div class="metric-row">
+                    <div class="metric-label">Status:</div>
+                    <div class="metric-value"><span class="status-badge status-running">HEALTHY</span></div>
+                </div>
+            </div>
+
+            <div class="agent-card warning">
+                <div class="agent-name">agent_copy_trade</div>
+                <div class="metric-row">
+                    <div class="metric-label">Daily Trades:</div>
+                    <div class="metric-value">0 (copies: 0, fills: 0)</div>
+                </div>
+                <div class="metric-row">
+                    <div class="metric-label">Signals Detected:</div>
+                    <div class="metric-value">28 | Scams Skipped: 7</div>
+                </div>
+                <div class="metric-row">
+                    <div class="metric-label">Portfolio Utilization:</div>
+                    <div class="metric-value">$9.02 / $9.32 (97% CAP HIT)</div>
+                </div>
+                <div class="metric-row">
+                    <div class="metric-label">Daily Loss:</div>
+                    <div class="metric-value">$0.00</div>
+                </div>
+                <div class="metric-row">
+                    <div class="metric-label">Status:</div>
+                    <div class="metric-value"><span class="status-badge status-warning">SOCKET WARNING</span></div>
+                </div>
+            </div>
+
+            <div class="agent-card">
+                <div class="agent-name">agent_signal_scanner</div>
+                <div class="metric-row">
+                    <div class="metric-label">Status:</div>
+                    <div class="metric-value"><span class="status-badge status-inactive">NOT_ACTIVE</span> (only .bak file exists)</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Algorithm Optimization Status</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Parameter</th>
+                        <th>Current</th>
+                        <th>Target</th>
+                        <th>Status</th>
+                        <th>Expected Impact if Optimized</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: rgba(255, 165, 0, 0.1);">
+                        <td><strong>DEFAULT_MIN_CONFIDENCE</strong> (updown)</td>
+                        <td>2</td>
+                        <td>1.5</td>
+                        <td><span class="status-badge status-warning">NOT_OPTIMIZED</span></td>
+                        <td>+3–5% trade frequency</td>
+                    </tr>
+                    <tr style="background-color: rgba(56, 185, 80, 0.1);">
+                        <td><strong>MIN_WIN_RATE</strong> (copy_trade)</td>
+                        <td>0.60</td>
+                        <td>0.55</td>
+                        <td><span class="status-badge status-running">OPTIMIZED</span></td>
+                        <td>Already exceeds target</td>
+                    </tr>
+                    <tr style="background-color: rgba(48, 54, 61, 0.5);">
+                        <td><strong>LOOKAHEAD_CANDLES</strong> (signal_scanner)</td>
+                        <td>—</td>
+                        <td>2</td>
+                        <td><span class="status-badge status-inactive">DISABLED</span></td>
+                        <td>+5–8% WR (if re-enabled)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Next Actions</h2>
+            <div class="recommendation">
+                <strong>Phase 1 (Awaiting Approval):</strong><br>
+                Reduce DEFAULT_MIN_CONFIDENCE from 2 to 1.5 to increase trade frequency by ~5% on macd_div strategy.
+            </div>
+            <div class="recommendation">
+                <strong>Infra Notes:</strong><br>
+                Monitor CLOSE_WAIT trend on agent_copy_trade (PID 1122) next cycle. If exceeds 200, may indicate socket leak requiring restart. Portfolio cap at 97% — consider increasing to deploy more capital.
+            </div>
+            <div class="recommendation">
+                <strong>Phase 2 & 3:</strong><br>
+                Bayesian wallet filtering + multi-strategy ensemble, market regime detection, tier-based sizing, dynamic confidence floor (roadmap items).
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Paisal Agent Monitor v1.0 | Report generated: 2026-04-05 10:10:00 PDT</p>
+            <p>Next scheduled run: 2026-04-05 13:10:00 (3h interval)</p>
+        </div>
+    </div>
+</body>
+</html>

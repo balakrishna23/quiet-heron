@@ -1,0 +1,17 @@
+# Large data files & databases
+*.jsonl
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.pkl
+*.gz
+
+# Python cache & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS metadata
+.DS_Store

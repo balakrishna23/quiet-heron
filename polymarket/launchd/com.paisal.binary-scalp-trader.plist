@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.paisal.binary-scalp-trader</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/opt/homebrew/bin/python3</string>
+        <string>-m</string>
+        <string>agents.polymarket.polymarket_scalp_trader</string>
+        <string>--daemon</string>
+        <string>--interval</string>
+        <string>20</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/harshaamanaganti/Documents/Claude/Projects/MoneyMachine</string>
+    <key>StandardOutPath</key>
+    <string>/tmp/scalp_trader.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/scalp_trader.err</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+</dict>
+</plist>
