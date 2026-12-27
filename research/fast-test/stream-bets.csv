@@ -1,4 +1,19 @@
 round,coin,bot,side,seen,price,spent,chance,delay,mark,profit
+28 Dec 00:00,xrp,instant,up,0.36,0.364,9.1,0.4165,0.0149,waiting,0.0
+28 Dec 00:00,xrp,fast,up,0.36,0.365,7.3,0.4165,0.2505,waiting,0.0
+28 Dec 00:00,xrp,late,up,0.36,0.365,7.3,0.4165,1.0164,waiting,0.0
+28 Dec 00:00,sol,instant,up,0.4,0.403,20.0,0.4538,0.0219,waiting,0.0
+28 Dec 00:00,sol,fast,up,0.4,0.403,20.0,0.4538,0.2588,waiting,0.0
+28 Dec 00:00,sol,late,up,0.4,0.4,20.0,0.4538,1.0039,waiting,0.0
+28 Dec 00:00,eth,instant,up,0.38,0.38,20.0,0.4403,0.0158,waiting,0.0
+28 Dec 00:00,doge,instant,down,0.33,0.3375,6.75,0.3889,0.0165,waiting,0.0
+28 Dec 00:00,doge,fast,down,0.33,0.34,5.1,0.3889,0.2566,waiting,0.0
+28 Dec 00:00,btc,instant,up,0.39,0.39,20.0,0.453,0.0309,waiting,0.0
+28 Dec 00:00,btc,fast,up,0.39,0.39,20.0,0.453,0.2652,waiting,0.0
+28 Dec 00:00,btc,late,up,0.39,0.39,20.0,0.453,1.0003,waiting,0.0
+28 Dec 00:00,bnb,instant,up,0.37,0.37,20.0,0.437,0.0392,waiting,0.0
+28 Dec 00:00,bnb,fast,up,0.37,0.3767,5.65,0.437,0.2509,waiting,0.0
+28 Dec 00:00,bnb,late,up,0.37,0.3791,20.0,0.437,1.0024,waiting,0.0
 27 Dec 23:45,xrp,instant,up,0.55,0.5586,20.0,0.6054,0.0312,wrong,-20.0883
 27 Dec 23:45,xrp,fast,up,0.55,0.5586,20.0,0.6054,0.2515,wrong,-20.0883
 27 Dec 23:45,xrp,late,up,0.55,0.5572,20.0,0.6054,1.0169,wrong,-20.0886

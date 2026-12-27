@@ -1,4 +1,15 @@
 round,coin,bot,side,seen,price,spent,chance,delay,mark,profit
+28 Dec 00:00,zec,toss,down,0.43,0.43,7.74,0.5,0.196,waiting,0.0
+28 Dec 00:00,xrp,toss,down,0.54,0.54,20.0,0.5,0.2019,waiting,0.0
+28 Dec 00:00,sol,toss,up,0.53,0.54,20.0,0.5,0.196,waiting,0.0
+28 Dec 00:00,sol,formula,up,0.12,0.1251,11.3775,0.2123,0.1531,waiting,0.0
+28 Dec 00:00,hype,toss,down,0.3,0.31,9.3,0.5,0.1875,waiting,0.0
+28 Dec 00:00,eth,toss,up,0.6,0.6055,20.0,0.5,0.1778,waiting,0.0
+28 Dec 00:00,doge,toss,down,0.35,0.3568,16.77,0.5,0.196,waiting,0.0
+28 Dec 00:00,btc,toss,up,0.53,0.53,20.0,0.5,0.1778,waiting,0.0
+28 Dec 00:00,btc,formula,up,0.21,0.21,20.0,0.2957,0.144,waiting,0.0
+28 Dec 00:00,bnb,toss,down,0.57,0.578,14.508,0.5,0.196,waiting,0.0
+28 Dec 00:00,bnb,formula,up,0.19,0.2,2.0,0.286,0.1552,waiting,0.0
 27 Dec 23:45,zec,toss,down,0.83,0.8238,20.0,0.5,0.1511,right,4.2419
 27 Dec 23:45,xrp,toss,down,0.42,0.43,4.3,0.5,0.1511,right,5.6755
 27 Dec 23:45,sol,toss,up,0.6,0.5967,20.0,0.5,0.1654,wrong,-20.0807
