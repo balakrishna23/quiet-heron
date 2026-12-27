@@ -21,7 +21,8 @@ DAILY_DRAWDOWN_HALT_PCT = 0.05  # halt if -5% bankroll in single day
 FAST_LOSS_STREAK = 5            # 5 losses in FAST_LOSS_WINDOW_SEC → halt
 FAST_LOSS_WINDOW_SEC = 90 * 60  # 90 min sliding window
 LOSS_STREAK_HALT = 3            # halt after N consecutive losses
-SHARPE_HALT_MIN = 0.5           # halt if rolling 50-trade Sharpe < this
+SHARPE_HALT_MIN = 0.0           # halt if the last 50 trades lost money on average (per-trade
+                                # Sharpe; a real 61% even-money edge scores only about 0.23)
 SHARPE_WINDOW = 50              # rolling Sharpe window size
 HALT_COOLDOWN_SEC = 6 * 3600    # 6h cooldown after halt
 BET_MIN = 1.00                  # Polymarket floor

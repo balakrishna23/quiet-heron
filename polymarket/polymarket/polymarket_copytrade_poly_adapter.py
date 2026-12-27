@@ -38,10 +38,10 @@ from typing import Optional
 log = logging.getLogger(__name__)
 
 # ── Paper-trade / DRY_RUN gate ─────────────────────────────────────────────────
-# When DRY_RUN=1 in env, all order-placing methods return simulated success
+# Unless DRY_RUN=0 is set in env, all order-placing methods return simulated success
 # without touching CLOB. Sim trades append to data/sim_trades.jsonl.
 # get_balance() still hits CLOB (read-only, safe).
-PAPER_TRADE = os.getenv("DRY_RUN", "0") == "1"
+PAPER_TRADE = os.getenv("DRY_RUN", "1") != "0"
 _SIM_LOG_DIR = Path(__file__).resolve().parent.parent / "data"
 _SIM_LOG_DIR.mkdir(parents=True, exist_ok=True)
 _SIM_JOURNAL_PATH = _SIM_LOG_DIR / "sim_trades.jsonl"

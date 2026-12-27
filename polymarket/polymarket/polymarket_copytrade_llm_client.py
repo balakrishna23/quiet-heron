@@ -24,8 +24,10 @@ Usage:
     # Returns dict (parsed JSON) or None on failure
 """
 from __future__ import annotations
-import json, os, re, urllib.request, logging, time
+import json, os, re, urllib.error, urllib.request, logging, time
 from typing import Optional
+
+import requests
 
 log = logging.getLogger("llm_client")
 

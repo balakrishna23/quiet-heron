@@ -344,7 +344,7 @@ MIN_POLY_PRICE       = 0.35   # skip minority-side bets — only follow when mar
 # confirm → "execute") but does NOT place real orders. Instead it logs SIM_BUY
 # entries to the simulation journal and tracks them to resolution. This lets us
 # validate signal quality and momentum gate tuning without risking capital.
-DRY_RUN = False  # LIVE — real orders placed
+DRY_RUN = os.getenv("DRY_RUN", "1") != "0"  # PAPER by default; real orders only when DRY_RUN=0
 from pathlib import Path as _PathCT  # early import — needed by _SIM_JOURNAL below
 _SIM_JOURNAL = str(_PathCT(__file__).resolve().parent / "sim_trades.jsonl")
 WILSON_TOP_N_LEADERS = TOP_N_WALLETS  # same as watchlist size — watch 10, copy 10

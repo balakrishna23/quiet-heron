@@ -32,6 +32,7 @@ CLI:
 from __future__ import annotations
 
 import argparse
+import json
 import logging
 import time
 from pathlib import Path
@@ -55,6 +56,9 @@ MAX_TRADE_AGE_S  = 90         # only mirror a wallet fill this fresh (copy lag)
 HOLD_SEC         = 6 * 3600   # fallback time-stop if wallet never closes
 MAX_ENTRY_SPREAD = 0.06       # skip wide books (taker cost too high)
 MIN_PX, MAX_PX   = 0.05, 0.95
+# Taker fee = shares * rate * price * (1 - price). 0.05 is the highest published
+# rate (docs.polymarket.com, Dec 2026); some categories pay 0.01 or nothing.
+TAKER_FEE_RATE   = 0.05
 # risk
 DAILY_LOSS_LIMIT = 25.0
 MAX_DRAWDOWN     = 100.0
@@ -82,6 +86,37 @@ def _book(token_id: str):
         return mid, bid, ask
     except Exception:
         return None, None, None
+
+
+def _settled_price(token_id, condition_id) -> float | None:
+    """Final payout per share (1.0, 0.0, or 0.5 for a split) once the market has
+    resolved. None if it is still open or the lookup failed."""
+    if not condition_id:
+        return None
+    try:
+        rows = feed._get_json(f"{feed.GAMMA_HOST}/markets",
+                              params={"condition_ids": condition_id, "closed": "true"})
+        for m in rows or []:
+            if not m.get("closed"):
+                continue
+            toks, pxs = m.get("clobTokenIds"), m.get("outcomePrices")
+            toks = json.loads(toks) if isinstance(toks, str) else toks
+            pxs = json.loads(pxs) if isinstance(pxs, str) else pxs
+            for t, p in zip(toks or [], pxs or []):
+                if str(t) == str(token_id):
+                    p = float(p)
+                    if p >= 0.99:
+                        return 1.0
+                    if p <= 0.01:
+                        return 0.0
+                    return 0.5 if p == 0.5 else None
+    except Exception as e:  # noqa: BLE001
+        log.warning("settlement lookup failed for %s: %s", str(token_id)[-6:], e)
+    return None
+
+
+def _taker_fee(shares: float, price: float) -> float:
+    return shares * TAKER_FEE_RATE * price * (1.0 - price)
 
 
 def _size_for(w: dict) -> float:
@@ -146,12 +181,24 @@ def _manage_open(opens: list[dict], recent_fills: list[dict]) -> list[dict]:
             exit_reason = "mirror_exit"
         elif (now - pos["entry_ts"]) >= HOLD_SEC:
             _, bid, _ = _book(tok)
-            exit_px = bid or pos["entry_px"]
-            exit_reason = "time_stop"
+            settled = None if bid else _settled_price(tok, pos.get("condition_id"))
+            if bid:
+                exit_px, exit_reason = bid, "time_stop"
+            elif settled is not None:
+                exit_px, exit_reason = settled, "settled"
+            else:
+                # No buyer and no result yet. Booking this at entry price would
+                # record a likely loser as break-even, so keep it open.
+                log.warning("cannot price %s: no bid, not settled; still open", tok[-6:])
         if exit_reason:
-            pnl = (exit_px - pos["entry_px"]) * pos["shares"]   # taker both sides
+            # taker both sides; settlement itself is free (fee is 0 at price 0 or 1)
+            fees = _taker_fee(pos["shares"], pos["entry_px"])
+            if exit_reason != "settled":
+                fees += _taker_fee(pos["shares"], exit_px)
+            pnl = (exit_px - pos["entry_px"]) * pos["shares"] - fees
             _record({**pos, "exit_ts": int(now), "exit_px": round(exit_px, 4),
-                     "exit_reason": exit_reason, "pnl": round(pnl, 4),
+                     "exit_reason": exit_reason, "fees": round(fees, 4),
+                     "pnl": round(pnl, 4),
                      "won": int(pnl > 0)})
             log.info("EXIT %s %s @ %.3f (%s) pnl=$%.2f",
                      wal[:10], tok[-6:], exit_px, exit_reason, pnl)

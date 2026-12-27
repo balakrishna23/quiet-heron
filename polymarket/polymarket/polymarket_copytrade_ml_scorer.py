@@ -11,7 +11,7 @@ Pipeline
      • latency=3s (chain detection → order placed)
      • slippage=+1¢ over whale fill price
      • bet size=$1.20 (POLY_BET_FLOOR)
-     • fee=0.2% (Polymarket maker fee)
+     • taker fee = shares × 0.05 × price × (1 − price)
    Looks up market resolution → computes P&L.
 
 2. **Feature engineering**: 30+ behavioral features per wallet from
@@ -94,7 +94,9 @@ LATENCY_SEC          = float(os.getenv("ML_LATENCY_SEC", "3.0"))
 # 0.005 = 0.5¢ matches observed average fill quality on Polymarket V2.
 SLIPPAGE             = float(os.getenv("ML_SLIPPAGE", "0.005"))
 BET_SIZE_USDC        = float(os.getenv("ML_BET_SIZE_USDC", "1.20"))
-FEE_RATE             = float(os.getenv("ML_FEE_RATE", "0.002"))
+# Taker fee = shares * rate * price * (1 - price), charged on entry only because
+# bets here are held to the result. 0.05 is the highest published rate (Dec 2026).
+FEE_RATE             = float(os.getenv("ML_FEE_RATE", "0.05"))
 MAX_ENTRY_PRICE      = float(os.getenv("ML_MAX_ENTRY_PRICE", "0.95"))
 MIN_ENTRY_PRICE      = float(os.getenv("ML_MIN_ENTRY_PRICE", "0.05"))
 
@@ -288,8 +290,7 @@ def backtest_copy_pnl(
         payout = 1.0 if won else 0.0
         our_shares = BET_SIZE_USDC / our_price
         gross_pnl = (payout - our_price) * our_shares
-        # Subtract fees (we pay on entry and exit)
-        fees = BET_SIZE_USDC * FEE_RATE * 2
+        fees = our_shares * FEE_RATE * our_price * (1.0 - our_price)
         net_pnl = gross_pnl - fees
         pnl_pct = net_pnl / BET_SIZE_USDC
 

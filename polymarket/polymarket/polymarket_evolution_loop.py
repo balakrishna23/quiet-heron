@@ -334,8 +334,12 @@ def evolve(target_wr: float = 0.70,
 
     rows = _load_labeled_rows()
     log.info("loaded %d honest rows", len(rows))
-    if len(rows) < 6000:
+    if len(rows) < 7000:
         return {"error": f"too_few_rows ({len(rows)})"}
+    # Keep the newest 20% as a final exam the search never sees. The best of many
+    # tries always looks good on the data it was picked on.
+    all_rows, rows = rows, rows[:int(len(rows) * 0.8)]
+    candidate: tuple[dict, dict] | None = None
 
     # Bootstrap baseline from saved best (if any)
     best_payload = _load_best()
@@ -406,14 +410,14 @@ def evolve(target_wr: float = 0.70,
             "iter %d/%d  wr=%.4f wilson=%.4f trades=%d  %s  (%.0fs) src=%s",
             i + 1, max_iterations,
             eval_r.get("wr", 0), score, eval_r.get("trades", 0),
-            "★ APPLIED" if improved else "skip",
+            "★ BEST SO FAR" if improved else "skip",
             dt, entry["source"],
         )
 
         if improved:
             best_score = score
             best_wr = eval_r.get("wr", 0.0)
-            _save_best(cfg, eval_r)
+            candidate = (cfg, eval_r)
             iters_no_improve = 0
             # Hard stop on target reached (need both point WR and wilson_lower confirmation)
             if best_wr >= target_wr and best_score >= target_wr - 0.03:
@@ -426,7 +430,18 @@ def evolve(target_wr: float = 0.70,
                 log.info("converged: %d iters w/o improvement", iters_no_improve)
                 break
 
+    final_exam, applied = None, False
+    if candidate:
+        final_exam = _eval_config(candidate[0], all_rows, window=len(rows))
+        applied = (final_exam.get("trades", 0) >= min_trades
+                   and final_exam.get("wilson_lower", 0.0) > 0.5)
+        if applied:
+            _save_best(*candidate)
+        log.info("final exam on unseen data: %s -> %s", final_exam,
+                 "APPLIED" if applied else "REJECTED, settings unchanged")
+
     return {
+        "final_exam": final_exam, "applied": applied,
         "iterations_run": i + 1,
         "duration_sec": round(time.time() - t_start, 1),
         "best_wr": round(best_wr, 4),

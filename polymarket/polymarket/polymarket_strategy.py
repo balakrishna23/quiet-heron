@@ -93,10 +93,15 @@ def gate_spread(market_ctx: dict) -> tuple[bool, str]:
 
 
 def gate_edge(p_up: float, market_ctx: dict | None = None) -> tuple[bool, str]:
-    """Dynamic edge gate. Edge must exceed:
+    """Dynamic edge gate. Edge is how far the model's probability for the chosen
+    side sits above the market's own probability (the mid price; 0.5 if unknown).
+    It must exceed:
         max(EDGE_THRESHOLD, spread/2 + SLIP_ESTIMATE + EDGE_BUFFER)
     so we trade only when model edge clears cost-of-execution + safety margin."""
-    edge = abs(p_up - 0.5)
+    mid = 0.5
+    if market_ctx and market_ctx.get("best_bid") and market_ctx.get("best_ask"):
+        mid = (market_ctx["best_bid"] + market_ctx["best_ask"]) / 2.0
+    edge = (p_up - mid) if p_up >= 0.5 else (mid - p_up)
     floor = EDGE_THRESHOLD
     if market_ctx:
         bid = market_ctx.get("best_bid")

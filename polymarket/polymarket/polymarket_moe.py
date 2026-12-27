@@ -114,7 +114,7 @@ def train_moe() -> dict:
              {REGIMES[i]: int((best_specialist == i).sum()) for i in range(4)})
 
     gating_clf = LogisticRegression(
-        multi_class="multinomial", max_iter=500, C=1.0,
+        max_iter=500, C=1.0,
     )
     gating_clf.fit(gating_X, best_specialist)
     weights = gating_clf.predict_proba(gating_X)

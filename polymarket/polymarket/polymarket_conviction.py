@@ -91,7 +91,7 @@ def aggregate(features: dict, ctx: dict, p_up: float,
             hist = scalp._recent_prices_for_cid(condition_id)
             if len(hist) >= 30:
                 cur = hist[-1]
-                edge_r = mk.markov_edge(hist, cur, steps=10)
+                edge_r = mk.markov_edge(hist, cur, steps_to_expiry=10)
                 if edge_r.get("side"):
                     votes["markov"] = {"dir": edge_r["side"],
                                        "w": WEIGHTS["markov"] * (0.8 if edge_r.get("confident") else 0.4)}

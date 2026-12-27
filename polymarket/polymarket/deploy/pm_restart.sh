@@ -26,10 +26,11 @@ DASH=com.paisal.copy-trade-dashboard      # :7771 polymarket dashboard server
 MAS=com.paisal.binary-mas                 # the multi-agent system
 
 # ── 0) AUTO-PUSH: snapshot code to GitHub on every restart ───────────────────
-say "0) auto-push code to git…"
-( cd "$REPO" 2>/dev/null && {
+# Off unless AUTO_PUSH=1, and never adds new files: a wallet key and a password
+# have already reached GitHub from this project.
+[ "${AUTO_PUSH:-0}" = "1" ] && say "0) auto-push code to git…" && ( cd "$REPO" 2>/dev/null && {
     if [ -n "$(git status --porcelain)" ]; then
-        git add -A && git commit -m "auto: deploy restart $(date '+%F %T')" >/dev/null 2>&1
+        git add -u && git commit -m "auto: deploy restart $(date '+%F %T')" >/dev/null 2>&1
         print -P "   %F{green}✓ committed working-tree changes%f"
     else
         print -P "   %F{8}· nothing to commit%f"

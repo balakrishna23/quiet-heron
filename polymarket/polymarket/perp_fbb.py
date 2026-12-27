@@ -55,6 +55,11 @@ import logging
 import numpy as np
 import pandas as pd
 
+try:
+    from . import perp_constants as C
+except ImportError:
+    from agents.polymarket import perp_constants as C
+
 log = logging.getLogger("perp_fbb")
 
 # ─────────────────────────────────────────────────────────────────────────────

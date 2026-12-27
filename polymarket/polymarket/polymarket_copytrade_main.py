@@ -23,6 +23,7 @@ load_dotenv(dotenv_path=os.path.expanduser("~/.config/paisal/agents.env"))
 # ISP (Excitel) DNS-blocks *.polymarket.com → block page → HTTP 000. Resolve PM
 # hosts via Cloudflare DoH and monkeypatch socket.getaddrinfo before any CLOB/gamma
 # call, else poly_adapter init fails and execution is silently disabled.
+from polymarket_copytrade_paper_fill import simulate_buy as _paper_buy
 import polymarket_copytrade_dns
 polymarket_copytrade_dns.install()
 from datetime import datetime, timedelta, timezone
@@ -802,7 +803,7 @@ MIN_RESOLVE_SECS     = int(os.getenv("MIN_RESOLVE_SECS", "90"))     # 1.5 min
 # confirm → "execute") but does NOT place real orders. Instead it logs SIM_BUY
 # entries to the simulation journal and tracks them to resolution. This lets us
 # validate signal quality and momentum gate tuning without risking capital.
-DRY_RUN = os.getenv("DRY_RUN", "0") == "1"  # PAPER mode when 1
+DRY_RUN = os.getenv("DRY_RUN", "1") != "0"  # PAPER by default; real orders only when DRY_RUN=0
 # Sim starting balance for paper trade — bypasses real on-chain balance fetch
 SIM_START_BALANCE_USDC = float(os.getenv("SIM_START_BALANCE_USDC", "100.0"))
 from pathlib import Path as _PathCT  # early import — needed by _SIM_JOURNAL below
@@ -2446,7 +2447,7 @@ def _redeem_via_safe(condition_id: str) -> dict:
     or raises on failure.
     """
     # ── Paper-trade gate ─────────────────────────────────────────────────────
-    if os.getenv("DRY_RUN", "0") == "1":
+    if DRY_RUN:
         log.info(f"  📝 PAPER redeem skipped for cid={condition_id[:14]}...")
         return {"tx": "0xsim_redeem", "status": 1, "_paper": True}
     if not _polygon_reachable():
@@ -2538,7 +2539,7 @@ _RESTING_BUYS: dict[str, dict] = {}   # order_id → {ts,token_id,size,question,
 # Price history per token_id: deque of (ts, mid). 5-min rolling volatility input.
 # Populated every coinflip sweep cycle (~every few seconds), trimmed to 300s.
 from collections import deque as _deque
-_COINFLIP_PX_HIST: dict[str, "deque"] = {}
+_COINFLIP_PX_HIST: dict[str, "_deque"] = {}
 _COINFLIP_PX_WINDOW = 300.0
 
 
@@ -4384,6 +4385,15 @@ def _market_duration_mins(question: str) -> int | None:
     return end - start
 
 
+def _paper_asks(token_id: str) -> list:
+    """Asks from the order book fetched moments ago by the safety check, or []."""
+    with _safety_cache_lock:
+        entry = _orderbook_cache.get(token_id)
+    if entry and entry[0] > time.time():
+        return entry[1][1] or []
+    return []
+
+
 def execute_polymarket_copy(trade: dict, poly_client, active_count: int = 0,
                              copy_scores: dict = None, copy_mult: float = 1.0,
                              open_nonexp_count: int = 0,
@@ -4676,6 +4686,11 @@ def execute_polymarket_copy(trade: dict, poly_client, active_count: int = 0,
             f"{_copy_resolved} resolved copies]"
         )
 
+        if DRY_RUN and not _paper_buy(_paper_asks(token_id), limit_price, copy_size):
+            log.info(f"  📝 PAPER miss: nothing on offer at {limit_price:.3f} or below")
+            _emit_reject("paper_no_fill", "execute")
+            return False
+
         try:
             resp = poly_client.place_limit(
                 token_id=token_id, price=limit_price, size=size_in_shares,
@@ -4828,7 +4843,12 @@ def execute_polymarket_copy(trade: dict, poly_client, active_count: int = 0,
 
     # ── DRY_RUN: simulate the fill without placing a real order ──────────────
     if DRY_RUN:
-        size_in_shares = round(copy_size / limit_price, 4)
+        _fill = _paper_buy(_paper_asks(token_id), limit_price, copy_size)
+        if not _fill:
+            log.info(f"  📝 PAPER miss: book could not fill ${copy_size} at {limit_price:.3f}")
+            _emit_reject("paper_no_fill", "execute")
+            return False
+        size_in_shares = round(_fill["shares"], 4)
         log.info(
             f"  🧪 SIM_BUY: {direction} \"{question[:50]}\" @ {limit_price:.3f} "
             f"${copy_size} shares={size_in_shares} [DRY_RUN — no real order]"
@@ -4840,8 +4860,9 @@ def execute_polymarket_copy(trade: dict, poly_client, active_count: int = 0,
                     "event": "SIM_BUY", "ts": datetime.now(timezone.utc).isoformat(),
                     "question": question[:80], "direction": direction,
                     "token_id": token_id, "condition_id": trade.get("condition_id", ""),
-                    "whale_price": price, "sim_entry": limit_price,
-                    "size_usdc": copy_size, "shares": size_in_shares,
+                    "whale_price": price, "sim_entry": round(_fill["avg_price"], 4),
+                    "size_usdc": round(_fill["cost"], 4), "fee_usdc": round(_fill["fee"], 4),
+                    "shares": size_in_shares,
                     "source_name": trade.get("source_name", ""),
                     "source_wallet": trade.get("source_wallet", ""),
                 }) + "\n")

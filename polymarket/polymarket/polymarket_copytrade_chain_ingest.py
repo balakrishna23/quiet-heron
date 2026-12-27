@@ -4454,7 +4454,7 @@ class SDChainWatcher(threading.Thread):
                 # event, no recovery. Operators can re-run a reconcile over the
                 # file's contents to recover.
                 try:
-                    _dlq = _AGENTS_DATA / "ingest_dlq.jsonl"
+                    _dlq = _SCRIPT_DIR / "ingest_dlq.jsonl"
                     with open(_dlq, "a") as _dlqf:
                         _dlqf.write(orjson.dumps({
                             "ts":          time.time(),
