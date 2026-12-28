@@ -1,0 +1,19 @@
+
+PRACTICE: 3,148 bets, 1,562 events. Holding: +6.2% +/- 2.4 per bet, 100 days, +1.84% per 30 days
+  after 7 days         sold  86%,   21 days |   +3.3% +/-  2.7 per bet |  +4.75% per 30 days, against holding +2.91 +/- 2.53
+  after 14 days        sold  81%,   26 days |   +3.6% +/-  2.8 per bet |  +4.14% per 30 days, against holding +2.30 +/- 2.01
+  after 30 days        sold  75%,   37 days |   +4.2% +/-  2.7 per bet |  +3.41% per 30 days, against holding +1.57 +/- 1.29
+  after 60 days        sold  51%,   54 days |   +4.5% +/-  3.3 per bet |  +2.51% per 30 days, against holding +0.66 +/- 0.85
+  at 85c               sold  59%,   65 days |   +6.4% +/-  3.6 per bet |  +2.96% per 30 days, against holding +1.12 +/- 0.78
+  at 90c               sold  54%,   74 days |   +6.3% +/-  3.6 per bet |  +2.56% per 30 days, against holding +0.71 +/- 0.56
+  at 95c               sold  46%,   83 days |   +6.2% +/-  3.6 per bet |  +2.22% per 30 days, against holding +0.37 +/- 0.33
+  cut losses at -20c   sold  42%,   73 days |   +4.0% +/-  3.3 per bet |  +1.64% per 30 days, against holding -0.20 +/- 0.74
+
+EXAM: 2,611 bets, 1,275 events. Holding: +11.6% +/- 3.2 per bet, 56 days, +6.22% per 30 days
+  PASS | after 7 days         sold  90%,   20 days |   +9.8% +/-  2.7 per bet | +14.92% per 30 days, against holding +8.70 +/- 2.27
+  PASS | after 14 days        sold  86%,   25 days |  +10.9% +/-  2.8 per bet | +12.82% per 30 days, against holding +6.59 +/- 1.79
+  PASS | after 30 days        sold  73%,   37 days |  +11.4% +/-  3.4 per bet |  +9.24% per 30 days, against holding +3.02 +/- 1.40
+  PASS | after 60 days        sold  18%,   53 days |  +12.0% +/-  4.2 per bet |  +6.82% per 30 days, against holding +0.59 +/- 0.59
+  PASS | at 85c               sold  47%,   43 days |  +12.6% +/-  3.4 per bet |  +8.88% per 30 days, against holding +2.65 +/- 1.12
+  PASS | at 90c               sold  35%,   48 days |  +11.9% +/-  3.6 per bet |  +7.39% per 30 days, against holding +1.16 +/- 0.72
+  FAIL | at 95c               sold  24%,   52 days |  +11.4% +/-  4.4 per bet |  +6.58% per 30 days, against holding +0.36 +/- 0.37

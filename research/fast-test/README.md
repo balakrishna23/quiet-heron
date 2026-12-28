@@ -1,5 +1,7 @@
 # 15-minute dummy bots
 
+**Paused on 28 December 2026, about 22:00, by the owner.** The records are kept. [How to switch it on](../../docs/0-THE-WHOLE-PICTURE.md).
+
 Pretend bets on "Up or Down in 15 minutes" for eight coins, with real prices. The rules are in [PLAN.md](PLAN.md). This score is kept apart from the main rule's.
 
 - **See it:** open `fast.html` in a browser (it refreshes itself), or `fast-bets.csv` in Excel.

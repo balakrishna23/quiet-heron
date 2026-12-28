@@ -87,7 +87,7 @@ The Polymarket key was also displayed in the Claude session that produced this r
 
 **Step 1: stop building** on copy trading and scalping as they work today. Better code will not fix ideas that lose after fees.
 
-**Step 2: follow the one rule that passed, on paper.** This now runs by itself every day at 18:45, with [live dummy bets](../research/live-test/README.md) every 10 minutes from 27 December 2026; read [the report](../research/slow-market-test/tracker/report.md). The rule is frozen. Wait for 300 finished bets, which will probably take several months. The rule passes if profit per dollar is above zero by more than its margin of error.
+**Step 2: follow the one rule that passed, on paper.** **Paused since 28 December 2026, about 22:00.** When switched on, it runs by itself every day at 18:45, with [live dummy bets](../research/live-test/README.md) every 10 minutes; read [the report](../research/slow-market-test/tracker/report.md). The rule is frozen. Wait for 300 finished bets, which will probably take several months. The rule passes if profit per dollar is above zero by more than its margin of error.
 
 **Step 3: only if step 2 passes, small real money.** Only where it is legal, from a new wallet, and only an amount you can afford to lose completely.
 

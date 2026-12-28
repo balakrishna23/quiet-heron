@@ -1,0 +1,30 @@
+
+practice: 3,148 bets; money-weighted profit held to the end +0.9%
+  day    0-1   bets seen   792 | sellers got  -0.5c, buyers paid  +1.3c, mid  +0.4c | by money: mid  -1.8c
+  day    1-2   bets seen 1,169 | sellers got  -0.7c, buyers paid  +1.2c, mid  +0.2c | by money: mid  -2.6c
+  day    2-4   bets seen 1,772 | sellers got  -0.2c, buyers paid  +2.1c, mid  +1.0c | by money: mid  -2.1c
+  day    4-7   bets seen 1,943 | sellers got  -0.2c, buyers paid  +1.7c, mid  +0.8c | by money: mid  -1.7c
+  day    7-14  bets seen 2,242 | sellers got  -0.1c, buyers paid  +2.3c, mid  +1.1c | by money: mid  -1.3c
+  day   14-30  bets seen 2,405 | sellers got  +0.3c, buyers paid  +2.7c, mid  +1.5c | by money: mid  -1.1c
+  day   30-60  bets seen 2,334 | sellers got  +0.7c, buyers paid  +2.7c, mid  +1.7c | by money: mid  -0.9c
+          bets  held       usd
+size                          
+under $1   266  12.7     170.3
+$1-10     1000  11.9    4301.4
+$10-50     737   5.4   17840.2
+$50-100   1145   0.1  106690.0
+
+exam: 2,611 bets; money-weighted profit held to the end +7.4%
+  day    0-1   bets seen   527 | sellers got  +4.3c, buyers paid  +2.4c, mid  +3.4c | by money: mid  -0.1c
+  day    1-2   bets seen   858 | sellers got  +4.0c, buyers paid  +2.3c, mid  +3.2c | by money: mid  -0.6c
+  day    2-4   bets seen 1,347 | sellers got  +4.8c, buyers paid  +3.8c, mid  +4.3c | by money: mid  +0.3c
+  day    4-7   bets seen 1,563 | sellers got  +4.9c, buyers paid  +4.0c, mid  +4.5c | by money: mid  +1.4c
+  day    7-14  bets seen 2,057 | sellers got  +5.9c, buyers paid  +5.3c, mid  +5.6c | by money: mid  +2.6c
+  day   14-30  bets seen 2,292 | sellers got  +6.5c, buyers paid  +6.2c, mid  +6.4c | by money: mid  +3.3c
+  day   30-60  bets seen 2,202 | sellers got  +6.2c, buyers paid  +7.3c, mid  +6.7c | by money: mid  +3.5c
+          bets  held      usd
+size                         
+under $1   140  23.7     85.2
+$1-10     1111  14.9   4990.9
+$10-50     822   8.4  19401.8
+$50-100    538   6.4  46454.4

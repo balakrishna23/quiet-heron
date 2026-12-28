@@ -12,6 +12,9 @@ All on public blockchain data, 27 December 2026. No wallet, no orders. The studi
 | [Let the bot learn from its own answers](learning-test/README.md) | About the same as our rule alone; no learner passed the real-money check | Failed so far; runs beside our rule |
 | [Offer less and wait, in slow markets](patient-test/README.md) | All 8 versions lost in practice; the best made −3.2% ± 7.0 in the exam | Failed |
 | [Ten more ideas for fast markets](fast-ideas-test/README.md) | 6 of 10 sat an exam, none passed. The best one was retested on 80,775 older bets: −0.2% ± 1.1 | Failed |
+| [More tactics for slow markets](slow-ideas-test/README.md) | 54 versions, 13 sat an exam, 4 passed it, 1 passed in real money: "No" at 75–90¢ on far-off deadlines, +6.9% ± 6.8 | **Own dummy bot** |
+| [Sell early instead of holding](sell-early-test/README.md) | 6 of 7 ways passed with every bet equal, only "sell at 85¢" in real money | Side count on live bets |
+| [Bets that cannot lose](sure-thing-test/README.md) | 1,070 open questions, less than 1¢ of sure profit on sale | Failed |
 
 ## What we learned
 
@@ -20,8 +23,12 @@ All on public blockchain data, 27 December 2026. No wallet, no orders. The studi
 - Slow markets are less sharp. People overpay for "Yes, it will happen".
 - Cheap offers in slow markets get filled mostly when we are wrong, so patience does not pay.
 - That edge is small, and only small amounts can be bought at good prices.
+- Counting every bet equally flatters a rule. In real money our main rule made +3.2% ± 3.3 over both periods, mostly from small fills in quiet markets.
+- Do not chase a "Yes" that has just jumped: that lost 8–24% in practice, in all eight versions.
 - A test can lie. One method showed up to 28% profit where none was possible (see the wrong-price test).
 
 ## Next step
+
+**All of the jobs below were switched off on 28 December 2026, about 22:00.** [How to switch them on](../docs/0-THE-WHOLE-PICTURE.md).
 
 Separately, [15-minute dummy bots](fast-test/README.md), including a fast one with live price streams, bet on coin moves for quick feedback; we expect them to lose. For the main rule, two jobs run by themselves: [live dummy bets](live-test/README.md) every 10 minutes, and marking plus learning every evening at 18:45 ([report](slow-market-test/tracker/report.md)). Wait for 300 finished bets.

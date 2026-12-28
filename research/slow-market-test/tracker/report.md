@@ -1,6 +1,6 @@
 # Practice tracker report
 
-Run on 27 December 2026, 18:45. Public data version v2026-12-24.1, up to about 2026-12-24.
+Run on 28 December 2026, 18:45. Public data version v2026-12-24.1, up to about 2026-12-24.
 Dummy bets only. No real money.
 
 ## Official

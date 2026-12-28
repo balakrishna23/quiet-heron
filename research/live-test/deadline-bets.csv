@@ -1,0 +1,420 @@
+﻿bought,question,grp,price,spent,bid,ask,move,if_sold,status,profit,ends,m
+2026-12-28 13:10 UTC,"Will Hyperliquid perform an airdrop by December 31, 2027?",existing,0.7883,23.0722,0.73,0.78,0.0,-1.9494,waiting,0.0,2028-01-01,2100106
+2026-12-28 13:10 UTC,Will Arc launch a token by June 30 2027?,existing,0.79,100.0,0.78,0.79,0.0,-2.3158,waiting,0.0,2027-07-01,2245064
+2026-12-28 13:10 UTC,"AI data center in space by December 31, 2027?",existing,0.77,100.0,0.73,0.77,0.0,-6.3448,waiting,0.0,2028-01-01,2255930
+2026-12-28 13:10 UTC,"Will Hotstuff launch a token by June 30, 2027?",existing,0.85,100.0,0.83,0.85,0.0,-3.1029,waiting,0.0,2027-07-01,2315057
+2026-12-28 13:10 UTC,"Will Phantom launch a token by December 31, 2027?",existing,0.79,100.0,0.76,0.79,0.0,-4.8475,waiting,0.0,2028-01-01,2325379
+2026-12-28 13:10 UTC,"Will Rabby launch a token by December 31, 2027?",existing,0.77,17.5329,0.76,0.77,0.0,-0.4293,waiting,0.0,2028-01-01,2325392
+2026-12-28 14:10 UTC,"Will Papertrade launch a token by June 30, 2027?",existing,0.896,100.0,0.832,0.892,-0.01,-7.6629,waiting,0.0,2027-07-01,2363003
+2026-12-28 13:10 UTC,"Will Papertrade launch a token by September 30, 2027?",existing,0.817,100.0,0.783,0.821,0.002,-5.0766,waiting,0.0,2027-10-01,2363004
+2026-12-28 13:10 UTC,"Will Veda launch a token by June 30, 2027?",existing,0.84,100.0,0.82,0.87,0.02,-3.181,waiting,0.0,2027-07-01,2688536
+2026-12-28 13:10 UTC,"Will KAST launch a token by June 30, 2027?",existing,0.84,100.0,0.82,0.84,0.01,-3.181,waiting,0.0,2027-07-01,2696773
+2026-12-28 13:10 UTC,"Will KAST launch a token by September 30, 2027?",existing,0.84,100.0,0.81,0.84,0.0,-4.3714,waiting,0.0,2027-10-01,2696774
+2026-12-28 13:10 UTC,"Iran leadership change by June 30, 2027?",existing,0.82,100.0,0.81,0.82,0.0,-2.1195,waiting,0.0,2027-07-01,2737233
+2026-12-28 13:10 UTC,"Will Samuel Alito announce his retirement by June 30, 2027?",existing,0.88,100.0,0.87,0.88,0.0,-1.7364,waiting,0.0,2027-07-01,2744695
+2026-12-28 13:10 UTC,"Will Alibaba be removed from Chinese Military Companies list by June 30, 2027?",existing,0.89,100.0,0.87,0.89,0.0,-2.7972,waiting,0.0,2027-07-01,2914102
+2026-12-28 13:10 UTC,"Will YMTC be removed from Chinese Military Companies list by June 30, 2027?",existing,0.89,100.0,0.86,0.89,0.0,-3.9208,waiting,0.0,2027-07-01,2914111
+2026-12-28 13:10 UTC,"Will CXMT be removed from Chinese Military Companies list by June 30, 2027?",existing,0.77,100.0,0.005,0.009,-0.753,-100.5006,waiting,0.0,2027-07-01,2914117
+2026-12-28 13:10 UTC,"Will Tencent be removed from Chinese Military Companies list by June 30, 2027?",existing,0.8702,100.0,0.86,0.87,0.0,-1.8235,waiting,0.0,2027-07-01,2914127
+2026-12-28 13:10 UTC,"Will CATL be removed from Chinese Military Companies list by June 30, 2027?",existing,0.88,100.0,0.86,0.88,0.0,-2.8727,waiting,0.0,2027-07-01,2914128
+2026-12-28 13:10 UTC,"Will Baidu be removed from Chinese Military Companies list by June 30, 2027?",existing,0.89,100.0,0.87,0.89,0.0,-2.7972,waiting,0.0,2027-07-01,2914143
+2026-12-28 13:10 UTC,"Will DeepSeek be added to the Chinese Military Companies list by June 30, 2027?",existing,0.79,100.0,0.78,0.79,0.0,-2.3158,waiting,0.0,2027-07-01,2915296
+2026-12-28 13:10 UTC,"Will ByteDance be added to the Chinese Military Companies list by June 30, 2027?",existing,0.84,100.0,0.83,0.84,0.0,-1.9905,waiting,0.0,2027-07-01,2915297
+2026-12-28 13:10 UTC,"Will Xiaomi be added to the Chinese Military Companies list by June 30, 2027?",existing,0.84,100.0,0.83,0.84,0.0,-1.9905,waiting,0.0,2027-07-01,2915298
+2026-12-28 13:10 UTC,"Will Turkey rejoin the F-35 program by June 30, 2027?",existing,0.83,100.0,0.78,0.83,0.0,-6.8741,waiting,0.0,2027-07-01,2922430
+2026-12-28 13:10 UTC,"Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",existing,0.8,100.0,0.79,0.8,0.0,-2.25,waiting,0.0,2028-01-01,3090817
+2026-12-28 15:20 UTC,"Will Courtyard launch a token by June 30, 2027?",existing,0.87,100.0,0.81,0.87,-0.01,-7.5466,waiting,0.0,2027-07-01,3127302
+2026-12-28 13:10 UTC,"Ethereum tapered issuance burn implemented by December 31, 2028?",existing,0.83,100.0,0.78,0.83,0.0,-6.8741,waiting,0.0,2029-01-01,3338522
+2026-12-28 14:10 UTC,Will Stephen A. Smith announce a Presidential run before 2028?,existing,0.89,100.0,0.85,0.89,0.0,-5.0444,waiting,0.0,2028-01-01,3347344
+2026-12-28 13:10 UTC,Will John Fetterman announce a Presidential run before 2028?,existing,0.8921,100.0,0.88,0.89,0.0,-1.8938,waiting,0.0,2028-01-01,3347360
+2026-12-28 13:10 UTC,Will Jared Polis announce a Presidential run before 2028?,existing,0.83,100.0,0.8,0.83,0.0,-4.4645,waiting,0.0,2028-01-01,3347361
+2026-12-28 13:10 UTC,Will Nikki Haley announce a presidential run before 2028?,existing,0.85,100.0,0.82,0.85,0.0,-4.2794,waiting,0.0,2028-01-01,3347385
+2026-12-28 13:10 UTC,New pandemic before 2028?,existing,0.8392,100.0,0.81,0.84,0.01,-4.2792,waiting,0.0,2028-01-01,3567199
+2026-12-28 13:10 UTC,"Will CMI declare the Riemann Hypothesis solved by December 31, 2027?",existing,0.88,100.0,0.85,0.88,0.0,-4.0091,waiting,0.0,2028-01-01,3572730
+2026-12-28 14:10 UTC,"Tesla and SpaceX merger officially announced by June 30, 2027?",existing,0.7502,100.0,0.71,0.75,0.0,-6.6132,waiting,0.0,2027-07-01,3585432
+2026-12-28 13:10 UTC,"Will MegaETH hit $0.10 by September 30, 2027?",existing,0.892,100.0,0.85,0.89,0.0,-5.2457,waiting,0.0,2027-10-01,3849943
+2026-12-28 13:10 UTC,"Will MegaETH hit $0.10 by December 31, 2027?",existing,0.88,100.0,0.85,0.88,0.01,-4.0091,waiting,0.0,2028-01-01,3849944
+2026-12-28 13:10 UTC,"Kraken IPO by June 30, 2027?",existing,0.811,100.0,0.804,0.811,0.0,-1.8081,waiting,0.0,2027-07-01,3886789
+2026-12-28 13:10 UTC,Will OpenAI IPO by March 31 2027?,existing,0.78,100.0,0.84,0.87,0.08,6.5923,waiting,0.0,2027-04-01,3956999
+2026-12-28 13:10 UTC,"US Treasury announces Bitcoin purchase by December 31, 2027?",existing,0.81,100.0,0.79,0.82,0.01,-3.4191,waiting,0.0,2028-01-01,4178338
+2026-12-28 13:10 UTC,"Claude 6 released by March 31, 2027?",existing,0.79,100.0,0.77,0.79,-0.005,-3.5816,waiting,0.0,2027-03-31,4215003
+2026-12-28 13:10 UTC,"Lindsay Clancy convicted of murder by December 31, 2027?",existing,0.8859,100.0,0.85,0.88,0.0,-4.6237,waiting,0.0,2028-01-01,4223710
+2026-12-28 13:10 UTC,KOSPI all-time high before 2028?,existing,0.82,100.0,0.81,0.82,0.0,-2.1195,waiting,0.0,2028-01-01,4345610
+2026-12-28 13:10 UTC,"Will CMI declare the Navier-Stokes problem solved by December 31, 2027?",existing,0.88,100.0,0.87,0.88,0.0,-1.7364,waiting,0.0,2028-01-01,4412663
+2026-12-28 13:10 UTC,Fed rate cut by June 2027 meeting?,existing,0.8,100.0,0.69,0.77,-0.055,-14.75,waiting,0.0,2027-07-08,4617383
+2026-12-28 13:10 UTC,"Will OpenAI announce bankruptcy by December 31, 2028?",existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2029-01-01,4662585
+2026-12-28 13:10 UTC,"Will OpenAI announce bankruptcy by December 31, 2029?",existing,0.81,100.0,0.8,0.81,0.0,-2.1846,waiting,0.0,2030-01-01,4662586
+2026-12-28 13:10 UTC,"Will Anthropic announce bankruptcy by December 31, 2028?",existing,0.89,100.0,0.87,0.89,0.0,-2.7972,waiting,0.0,2029-01-01,4662694
+2026-12-28 13:10 UTC,"Will Anthropic announce bankruptcy by December 31, 2029?",existing,0.81,100.0,0.8,0.81,0.0,-2.1846,waiting,0.0,2030-01-01,4662695
+2026-12-28 13:10 UTC,"Will NuScale announce bankruptcy by December 31, 2028?",existing,0.84,100.0,0.8,0.84,0.0,-5.5619,waiting,0.0,2029-01-01,4662697
+2026-12-28 13:10 UTC,"Will CoreWeave announce bankruptcy by December 31, 2027?",existing,0.87,13.05,0.86,0.87,0.0,-0.2348,waiting,0.0,2028-01-01,4662699
+2026-12-28 15:20 UTC,"Will CoreWeave announce bankruptcy by December 31, 2028?",existing,0.75,100.0,0.72,0.76,0.005,-5.25,waiting,0.0,2029-01-01,4662700
+2026-12-28 13:10 UTC,"Will Payward announce bankruptcy by December 31, 2029?",existing,0.78,7.8,0.74,0.78,0.0,-0.4858,waiting,0.0,2030-01-01,4713546
+2026-12-28 13:10 UTC,"Will the next Grok model (4.8+) debut at a score of at least 1470 by June 30, 2027?",existing,0.75,78.375,0.38,0.67,-0.215,-39.6447,waiting,0.0,2027-07-01,4854158
+2026-12-28 13:10 UTC,"Will Putin meet with Zelenskyy by December 31, 2027?",existing,0.8496,100.0,0.82,0.84,-0.005,-4.2386,waiting,0.0,2028-01-01,5105322
+2026-12-28 13:10 UTC,"Will Ohio enact a data center moratorium by December 31, 2027?",existing,0.84,100.0,0.82,0.84,0.0,-3.181,waiting,0.0,2028-01-01,5123850
+2026-12-28 13:10 UTC,"Will Texas enact a data center moratorium by December 31, 2027?",existing,0.82,100.0,0.81,0.82,0.0,-2.1195,waiting,0.0,2028-01-01,5123857
+2026-12-28 13:10 UTC,"Will Indiana enact a data center moratorium by December 31, 2027?",existing,0.82,100.0,0.81,0.82,0.0,-2.1195,waiting,0.0,2028-01-01,5126779
+2026-12-28 13:10 UTC,"Will Missouri enact a data center moratorium by June 30, 2027?",existing,0.87,35.0784,0.86,0.87,0.0,-0.6312,waiting,0.0,2027-07-01,5126792
+2026-12-28 13:10 UTC,"Will Missouri enact a data center moratorium by December 31, 2027?",existing,0.8716,100.0,0.83,0.87,0.0,-5.4124,waiting,0.0,2028-01-01,5126793
+2026-12-28 13:10 UTC,"Will Louisiana enact a data center moratorium by December 31, 2027?",existing,0.8915,29.9006,0.87,0.9,0.005,-0.883,waiting,0.0,2028-01-01,5126796
+2026-12-28 13:10 UTC,Will the Iranian regime fall before 2028?,existing,0.85,100.0,0.84,0.85,0.0,-1.9265,waiting,0.0,2028-01-01,5194535
+2026-12-28 13:10 UTC,"Will Russia invade another country by December 31, 2027?",existing,0.8,100.0,0.79,0.8,0.0,-2.25,waiting,0.0,2028-01-01,5203112
+2026-12-28 13:10 UTC,"Erdoğan out by December 31, 2027?",existing,0.86,100.0,0.85,0.86,0.0,-1.8628,waiting,0.0,2027-12-31,5212541
+2026-12-28 13:10 UTC,"Friedrich Merz out as Chancellor of Germany before June 30, 2027?",existing,0.84,100.0,0.82,0.84,0.0,-3.181,waiting,0.0,2027-07-01,5324613
+2026-12-28 13:10 UTC,"Friedrich Merz out as Chancellor of Germany before December 31, 2027?",existing,0.75,100.0,0.74,0.75,0.0,-2.5833,waiting,0.0,2028-01-01,5324615
+2026-12-28 13:10 UTC,"Israel withdraws from Lebanon by December 31, 2027?",existing,0.83,100.0,0.81,0.83,0.0,-3.2596,waiting,0.0,2028-01-01,5325719
+2026-12-28 13:10 UTC,"Israel withdraws from Lebanon by June 30, 2027?",existing,0.87,100.0,0.86,0.87,0.005,-1.7994,waiting,0.0,2027-07-01,5325721
+2026-12-28 13:10 UTC,"Will Russia capture Oleksiievo-Druzhkivka by March 31, 2027?",existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2027-04-01,5327983
+2026-12-28 13:10 UTC,"Will North Carolina enact a data center moratorium by December 31, 2027?",existing,0.83,18.75,0.82,0.83,0.0,-0.3853,waiting,0.0,2028-01-01,5347190
+2026-12-28 13:10 UTC,"Will North Carolina enact a data center moratorium by December 31, 2028?",existing,0.81,100.0,0.78,0.81,0.0,-4.6537,waiting,0.0,2029-01-01,5347191
+2026-12-28 13:10 UTC,"Will Canza launch a token by March 31, 2027?",existing,0.89,6.4258,0.87,0.89,0.005,-0.1797,waiting,0.0,2027-04-01,5386902
+2026-12-28 13:10 UTC,"Russia coup attempt by December 31, 2027?",existing,0.8996,100.0,0.88,0.9,0.005,-2.6756,waiting,0.0,2028-01-01,5400315
+2026-12-28 13:10 UTC,"Zelenskyy out as Ukraine president by June 30, 2027?",existing,0.88,100.0,0.86,0.88,0.0,-2.8727,waiting,0.0,2027-07-01,5419411
+2026-12-28 16:20 UTC,"Next Claude Haiku (5.6+) released by January 31, 2027?",existing,0.8931,16.075,0.84,0.89,0.0,-1.041,waiting,0.0,2027-04-01,5443474
+2026-12-28 13:10 UTC,"Iran coup attempt by December 31, 2027?",existing,0.84,100.0,0.82,0.84,0.0,-3.181,waiting,0.0,2028-01-01,5458444
+2026-12-28 13:10 UTC,"Will Russia capture Orikhiv by March 31, 2027?",existing,0.87,100.0,0.84,0.87,0.0,-4.0983,waiting,0.0,2027-04-01,5605529
+2026-12-28 13:10 UTC,"Will Trump rename an ocean by December 31, 2027?",existing,0.88,100.0,0.84,0.88,0.0,-5.1455,waiting,0.0,2028-01-01,5609254
+2026-12-28 13:10 UTC,"Will Trump's approval rating hit 41% by June 30, 2027?",existing,0.89,100.0,0.87,0.89,0.0,-2.7972,waiting,0.0,2027-07-01,5637043
+2026-12-28 13:10 UTC,"Oracle downgraded to junk by Moody's or S&P by June 30, 2027?",existing,0.84,100.0,0.82,0.84,0.0,-3.181,waiting,0.0,2027-07-01,5939429
+2026-12-28 13:10 UTC,"CoreWeave downgraded by Moody's or S&P by June 30, 2027?",existing,0.78,100.0,0.75,0.78,0.0,-4.9462,waiting,0.0,2027-07-01,5939469
+2026-12-28 13:10 UTC,"Will Tesla perform another live stunt with the Roadster by April 30, 2027?",existing,0.8458,100.0,0.81,0.84,0.0,-5.0054,waiting,0.0,2027-05-01,5951500
+2026-12-28 13:10 UTC,"Will Russia capture Dobropillia by March 31, 2027?",existing,0.86,100.0,0.83,0.86,-0.005,-4.1884,waiting,0.0,2027-04-01,5994195
+2026-12-28 13:10 UTC,"Will Ukraine agree to cede territory to Russia by December 31, 2027?",existing,0.8534,100.0,0.84,0.85,0.0,-2.3063,waiting,0.0,2028-01-01,5994302
+2026-12-28 14:10 UTC,"Will Russia enter Sloviansk by June 30, 2027?",existing,0.88,100.0,0.83,0.88,-0.01,-6.2818,waiting,0.0,2027-07-01,6017717
+2026-12-28 13:10 UTC,"Will Russia enter Kherson by December 31, 2027?",existing,0.8885,100.0,0.86,0.88,0.0,-3.766,waiting,0.0,2028-01-01,6018052
+2026-12-28 13:10 UTC,"Will Russia enter Zaporizhia by December 31, 2027?",existing,0.81,100.0,0.78,0.81,0.0,-4.6537,waiting,0.0,2028-01-01,6018053
+2026-12-28 13:10 UTC,"Viktor Orbán arrested by June 30, 2027?",existing,0.76,100.0,0.69,0.73,-0.035,-10.4105,waiting,0.0,2027-07-01,6082702
+2026-12-28 13:10 UTC,"Venezuela election scheduled by March 31, 2027?",existing,0.86,100.0,0.84,0.86,0.0,-3.0256,waiting,0.0,2027-04-01,6255158
+2026-12-28 13:10 UTC,"U.S. recognizes Russian sovereignty over Crimea by December 31, 2027?",existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-01,6261548
+2026-12-28 13:10 UTC,"US recognizes Russian sovereignty over Ukraine by December 31, 2027?",existing,0.87,100.0,0.86,0.88,0.005,-1.7994,waiting,0.0,2028-01-01,6262233
+2026-12-28 13:10 UTC,"Ukraine agrees not to join NATO by December 31, 2027?",existing,0.8223,100.0,0.8,0.82,0.0,-3.5974,waiting,0.0,2028-01-01,6280833
+2026-12-28 13:10 UTC,"U.S. agrees to give Ukraine security guarantee by December 31, 2027?",existing,0.77,100.0,0.72,0.76,-0.015,-7.6435,waiting,0.0,2028-01-01,6280835
+2026-12-28 13:10 UTC,"U.S. agrees to give Ukraine security guarantee by June 30, 2027?",existing,0.86,100.0,0.82,0.85,-0.005,-5.3512,waiting,0.0,2027-07-01,6280836
+2026-12-28 13:10 UTC,"European country agrees to give Ukraine security guarantee by December 31, 2027?",existing,0.75,100.0,0.69,0.73,-0.025,-9.25,waiting,0.0,2028-01-01,6280934
+2026-12-28 13:10 UTC,"Ukraine election called by June 30, 2027?",existing,0.8368,100.0,0.791,0.831,-0.001,-6.2939,waiting,0.0,2027-07-01,6280951
+2026-12-28 13:10 UTC,"Ukraine election called by December 31, 2027?",existing,0.78,100.0,0.72,0.77,-0.01,-8.7923,waiting,0.0,2028-01-01,6280952
+2026-12-28 13:10 UTC,"Will Flávio Bolsonaro return to Brazil by June 30, 2027?",existing,0.86,100.0,0.81,0.86,0.0,-6.514,waiting,0.0,2027-07-01,6360930
+2026-12-28 13:10 UTC,"Brazil's top courts strike down oil export tax by June 30, 2028?",existing,0.86,100.0,0.85,0.86,0.0,-1.8628,waiting,0.0,2028-07-01,6401212
+2026-12-28 13:10 UTC,"Major airlines suspend Ben Gurion flights by January 31, 2027?",existing,0.88,100.0,0.86,0.88,0.0,-2.8727,waiting,0.0,2027-02-01,6401312
+2026-12-28 13:10 UTC,"Will MetaMask launch a token by December 31, 2027?",existing,0.8694,100.0,0.84,0.87,0.01,-4.0389,waiting,0.0,2028-01-01,6422902
+2026-12-28 13:10 UTC,"Will Felix Protocol launch a token by June 30, 2027?",existing,0.89,100.0,0.86,0.89,0.005,-3.9208,waiting,0.0,2027-07-01,6422997
+2026-12-28 13:10 UTC,"Will Felix Protocol launch a token by December 31, 2027?",existing,0.88,100.0,0.84,0.88,0.0,-5.1455,waiting,0.0,2028-01-01,6422998
+2026-12-28 13:10 UTC,"Next Israeli election called by December 31, 2027?",existing,0.8333,100.0,0.81,0.82,-0.01,-3.6333,waiting,0.0,2028-01-01,6435723
+2026-12-28 13:10 UTC,"Will JetBlue announce bankruptcy by December 31, 2027?",existing,0.8,100.0,0.78,0.8,0.0,-3.5,waiting,0.0,2028-01-01,6435756
+2026-12-28 13:10 UTC,"El Salvador ends Haiti deployment by March 31, 2027?",existing,0.87,100.0,0.85,0.87,0.0,-2.9489,waiting,0.0,2027-04-01,6437504
+2026-12-28 13:10 UTC,"Will J.D. Vance announce a presidential run by March 31, 2027?",existing,0.8374,100.0,0.82,0.83,0.0,-2.8951,waiting,0.0,2027-04-01,6597784
+2026-12-28 13:10 UTC,"Will Marco Rubio announce a presidential run by March 31, 2027?",existing,0.86,100.0,0.83,0.86,0.0,-4.1884,waiting,0.0,2027-04-01,6597786
+2026-12-28 13:10 UTC,"Will Jon Ossoff announce a presidential run by March 31, 2027?",existing,0.8,100.0,0.78,0.8,0.0,-3.5,waiting,0.0,2027-04-01,6597869
+2026-12-28 13:10 UTC,Trump impeached and removed before 2028?,existing,0.7961,100.0,0.792,0.793,0.0055,-1.5355,waiting,0.0,2028-01-01,6654951
+2026-12-28 13:10 UTC,Trump removed via 25th Amendment before 2028?,existing,0.8465,100.0,0.75,0.82,-0.05,-12.1703,waiting,0.0,2028-01-01,6703774
+2026-12-28 15:20 UTC,"Will the new Senate confirm a Trump Cabinet or federal judge nominee by March 31, 2027?",existing,0.8449,100.0,0.81,0.86,0.015,-4.9095,waiting,0.0,2027-04-01,6703822
+2026-12-28 13:10 UTC,"Will the House impeach Kash Patel by June 30, 2027?",existing,0.81,100.0,0.78,0.8,-0.01,-4.6537,waiting,0.0,2027-07-01,6704049
+2026-12-28 13:10 UTC,"Will the House impeach Robert F. Kennedy Jr. by June 30, 2027?",existing,0.78,100.0,0.78,0.81,0.025,-1.1,waiting,0.0,2027-07-01,6704050
+2026-12-28 13:10 UTC,"Will the House impeach Linda McMahon by June 30, 2027?",existing,0.81,100.0,0.78,0.8,-0.005,-4.6537,waiting,0.0,2027-07-01,6704051
+2026-12-28 13:10 UTC,"Marco Rubio out as Secretary of State by March 31, 2027?",existing,0.79,100.0,0.78,0.79,0.0,-2.3158,waiting,0.0,2027-04-01,6723102
+2026-12-28 13:10 UTC,"Will the next Qwen Max model (3.9+) debut at a score of at least 1520 by June 30, 2027?",existing,0.882,100.0,0.846,0.879,-0.0015,-4.6716,waiting,0.0,2027-07-01,6770168
+2026-12-28 13:10 UTC,"Jensen Huang divorce by March 31, 2027?",existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2027-04-01,6908170
+2026-12-28 13:10 UTC,"EU adopts Chinese telecom gear phase-out law by December 31, 2027?",existing,0.87,100.0,0.81,0.86,-0.025,-7.5466,waiting,0.0,2028-01-01,6935357
+2026-12-28 13:10 UTC,"Trump meets with Kim Jong Un by June 30, 2027?",existing,0.78,100.0,0.77,0.78,0.0,-2.3821,waiting,0.0,2027-07-01,6946449
+2026-12-28 13:10 UTC,"Will Gemini Krypton debut at a score of at least 1560 by June 30, 2027?",existing,0.79,0.079,0.69,0.79,-0.045,-0.0108,waiting,0.0,2027-07-01,6948990
+2026-12-28 13:10 UTC,"Strait of Hormuz traffic returns to normal by June 30, 2027?",existing,0.85,100.0,0.84,0.85,0.0,-1.9265,waiting,0.0,2027-07-01,7029326
+2026-12-28 13:10 UTC,Will Lee Zeldin leave the Trump administration before 2028?,existing,0.75,100.0,0.73,0.76,0.005,-3.9167,waiting,0.0,2028-01-01,7029713
+2026-12-28 13:10 UTC,Will Dan Scavino leave the Trump administration before 2028?,existing,0.75,100.0,0.65,0.71,-0.05,-14.5833,waiting,0.0,2028-01-01,7029717
+2026-12-28 13:10 UTC,Will Russell Vought leave the Trump administration before 2028?,existing,0.75,100.0,0.74,0.77,0.02,-2.5833,waiting,0.0,2028-01-01,7029719
+2026-12-28 14:10 UTC,Will Tom Homan leave the Trump administration before 2028?,existing,0.75,100.0,0.72,0.76,0.01,-5.25,waiting,0.0,2028-01-01,7029720
+2026-12-28 13:10 UTC,Will John Ratcliffe leave the Trump administration before 2028?,existing,0.76,100.0,0.72,0.74,-0.02,-6.4632,waiting,0.0,2028-01-01,7029721
+2026-12-28 13:10 UTC,"Will Qatar join the Mecca Agreement by December 31, 2027?",existing,0.8242,9.7998,0.8,0.82,0.0,-0.3739,waiting,0.0,2028-01-01,7029789
+2026-12-28 13:10 UTC,"Will Syria join the Mecca Agreement by December 31, 2027?",existing,0.8675,100.0,0.81,0.86,0.0,-7.2892,waiting,0.0,2028-01-01,7029792
+2026-12-28 16:20 UTC,"DeepSeek added to the Entity List by March 31, 2027?",existing,0.85,100.0,0.8,0.85,0.0,-6.6324,waiting,0.0,2027-04-01,7096091
+2026-12-28 16:20 UTC,"US confirms DeepSeek used Blackwell chips by March 31, 2027?",existing,0.8331,54.7652,0.78,0.83,0.0,-3.9451,waiting,0.0,2027-04-01,7096634
+2026-12-28 13:10 UTC,"GTA VI story DLC announced by March 31, 2027?",existing,0.78,100.0,0.77,0.78,0.0,-2.3821,waiting,0.0,2027-04-01,7153577
+2026-12-28 13:10 UTC,Will a Senate committee vote to subpoena Kash Patel before 2028?,existing,0.75,100.0,0.74,0.75,0.0,-2.5833,waiting,0.0,2028-01-01,7153865
+2026-12-28 13:10 UTC,Will a Senate committee vote to subpoena Kristi Noem before 2028?,existing,0.84,100.0,0.78,0.84,-0.005,-7.9429,waiting,0.0,2028-01-01,7153869
+2026-12-28 13:10 UTC,Will a Senate committee vote to subpoena Eric Trump before 2028?,existing,0.7933,48.39,0.75,0.8,-0.005,-3.1402,waiting,0.0,2028-01-01,7153870
+2026-12-28 13:10 UTC,"Cuban regime falls by June 30, 2027?",existing,0.75,100.0,0.75,0.77,0.015,-1.25,waiting,0.0,2027-07-01,7155684
+2026-12-28 13:10 UTC,"US announces end of Iranian blockade by February 28, 2027?",existing,0.83,100.0,0.81,0.83,0.0,-3.2596,waiting,0.0,2027-03-01,7155711
+2026-12-28 13:10 UTC,"US obtains Iranian enriched uranium by December 31, 2027?",existing,0.89,100.0,0.87,0.89,0.0,-2.7972,waiting,0.0,2028-01-01,7155752
+2026-12-28 13:10 UTC,"Will Anthropic be added to the S&P 500 by June 30, 2027?",existing,0.893,100.0,0.891,0.9,0.004,-0.759,waiting,0.0,2027-07-01,7177977
+2026-12-28 16:20 UTC,"Next Gemini Neon (4.1+) released by January 31, 2027?",existing,0.7529,100.0,0.72,0.75,0.0,-5.6053,waiting,0.0,2027-02-01,7182932
+2026-12-28 13:10 UTC,"Will the S&P 500 close in a bear market by March 31, 2027?",existing,0.78,100.0,0.76,0.78,0.0,-3.6641,waiting,0.0,2027-04-01,7206242
+2026-12-28 13:10 UTC,"Jensen Huang announced resignation or removal again by March 31, 2027?",existing,0.88,100.0,0.87,0.88,0.0,-1.7364,waiting,0.0,2027-04-01,7287078
+2026-12-28 13:10 UTC,Will Chris Van Hollen announce a presidential run before 2028?,existing,0.75,100.0,0.74,0.75,0.0,-2.5833,waiting,0.0,2028-01-01,7297985
+2026-12-28 13:10 UTC,Will James Talarico announce a presidential run before 2028?,existing,0.89,100.0,0.87,0.89,0.0,-2.7972,waiting,0.0,2028-01-01,7297987
+2026-12-28 13:10 UTC,Will Safe Superintelligence (SSI) be acquired before 2028?,existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2028-01-01,7299068
+2026-12-28 13:10 UTC,Will Reflection AI be acquired before 2028?,existing,0.8162,100.0,0.8,0.81,0.0,-2.9058,waiting,0.0,2028-01-01,7299070
+2026-12-28 13:10 UTC,Will Physical Intelligence be acquired before 2028?,existing,0.8838,100.0,0.87,0.88,0.0,-2.1439,waiting,0.0,2028-01-01,7299072
+2026-12-28 13:10 UTC,Will AMI Labs be acquired before 2028?,existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2028-01-01,7299074
+2026-12-28 13:10 UTC,Will Perplexity be acquired before 2028?,existing,0.86,100.0,0.85,0.86,0.0,-1.8628,waiting,0.0,2028-01-01,7299076
+2026-12-28 13:10 UTC,Will Trump and Xi hug before 2028?,existing,0.88,100.0,0.83,0.88,0.0,-6.2818,waiting,0.0,2028-01-01,7299810
+2026-12-28 13:10 UTC,"Poilievre announced resignation or removal by March 31, 2027?",existing,0.835,100.0,0.78,0.83,0.0,-7.4108,waiting,0.0,2027-04-01,7299966
+2026-12-28 13:10 UTC,"Will Nscale IPO by June 30, 2027?",existing,0.82,100.0,0.78,0.81,-0.01,-5.778,waiting,0.0,2027-07-01,7301691
+2026-12-28 13:10 UTC,"Will Crusoe IPO by June 30, 2027?",existing,0.8392,100.0,0.82,0.83,0.0,-3.0969,waiting,0.0,2027-07-01,7301693
+2026-12-28 13:10 UTC,"Will Crusoe IPO by December 31, 2027?",existing,0.77,100.0,0.76,0.77,0.0,-2.4487,waiting,0.0,2028-01-01,7301694
+2026-12-28 13:10 UTC,"Will Vera Rubin be rentable on-demand by March 31, 2027?",existing,0.75,100.0,0.74,0.75,0.0,-2.5833,waiting,0.0,2027-04-01,7326399
+2026-12-28 13:10 UTC,"Will an open-source model be ranked #1 on Arena by December 31, 2027?",existing,0.81,100.0,0.8,0.81,0.0,-2.1846,waiting,0.0,2028-01-01,7328320
+2026-12-28 13:10 UTC,"Will NVIDIA resume China AI chip shipments by March 31, 2027?",existing,0.82,100.0,0.81,0.82,0.0,-2.1195,waiting,0.0,2027-04-01,7330163
+2026-12-28 13:10 UTC,"Will Ali al-Zaidi cease to be Prime Minister of Iraq by June 30, 2027?",existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2027-07-01,7337260
+2026-12-28 13:10 UTC,"US-China-Russia Nuclear Deal by December 31, 2027?",existing,0.84,100.0,0.79,0.84,0.0,-6.7524,waiting,0.0,2028-01-01,7337268
+2026-12-28 13:10 UTC,Will the 7-day average ship traffic through the Strait of Hormuz reach 6+ by January 31?,existing,0.87,100.0,0.84,0.87,0.0,-4.0983,waiting,0.0,2027-02-01,7342210
+2026-12-28 13:10 UTC,Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 32+ by January 31?,existing,0.81,100.0,0.79,0.81,0.0,-3.4191,waiting,0.0,2027-02-01,7342216
+2026-12-28 13:10 UTC,"Will China blockade Taiwan by December 31, 2027?",existing,0.87,100.0,0.86,0.87,0.005,-1.7994,waiting,0.0,2028-01-01,7351773
+2026-12-28 13:10 UTC,"Will CoreWeave (CRWV) get a credit rating downgrade by June 30, 2027?",existing,0.7551,37.4363,0.74,0.75,0.0,-1.2056,waiting,0.0,2027-07-01,7358965
+2026-12-28 13:10 UTC,"Will Meta (META) get a credit rating downgrade by June 30, 2027?",existing,0.8751,51.6994,0.86,0.87,0.0,-1.2135,waiting,0.0,2027-07-01,7358970
+2026-12-28 13:10 UTC,"Will Intel (INTC) get a credit rating downgrade by June 30, 2027?",existing,0.8451,38.0056,0.83,0.84,0.0,-0.9748,waiting,0.0,2027-07-01,7358992
+2026-12-28 13:10 UTC,"Will TeraWulf (WULF) get a credit rating downgrade by June 30, 2027?",existing,0.8251,40.0345,0.81,0.82,0.0,-1.0834,waiting,0.0,2027-07-01,7358997
+2026-12-28 13:10 UTC,Will Amazon (AMZN) get a credit rating downgrade before 2028?,existing,0.86,100.0,0.85,0.87,0.01,-1.8628,waiting,0.0,2028-01-01,7359089
+2026-12-28 13:10 UTC,Will Microsoft (MSFT) get a credit rating downgrade before 2028?,existing,0.88,100.0,0.86,0.88,0.0,-2.8727,waiting,0.0,2028-01-01,7359105
+2026-12-28 13:10 UTC,Will Micron (MU) get a credit rating downgrade before 2028?,existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-01,7359107
+2026-12-28 13:10 UTC,Will Sandisk (SNDK) get a credit rating downgrade before 2028?,existing,0.85,100.0,0.8,0.82,-0.015,-6.6324,waiting,0.0,2028-01-01,7359113
+2026-12-28 13:10 UTC,Will Intel (INTC) get a credit rating downgrade before 2028?,existing,0.76,100.0,0.75,0.76,0.0,-2.5158,waiting,0.0,2028-01-01,7359116
+2026-12-28 13:10 UTC,"Will the US approve NVIDIA Blackwell sales to China by December 31, 2027?",existing,0.85,100.0,0.84,0.85,0.0,-1.9265,waiting,0.0,2028-01-01,7360379
+2026-12-28 13:10 UTC,"Will Lambda IPO by December 31, 2027?",existing,0.8,100.0,0.73,0.76,-0.045,-9.75,waiting,0.0,2028-01-01,7360381
+2026-12-28 13:10 UTC,"Will the US and China announce an AI safety agreement by June 30, 2027?",existing,0.8,100.0,0.76,0.8,0.0,-6.0,waiting,0.0,2027-07-01,7360571
+2026-12-28 13:10 UTC,"Benjamin Netanyahu announced resignation or removal by June 30, 2027?",existing,0.88,100.0,0.85,0.88,0.0,-4.0091,waiting,0.0,2027-07-01,7367342
+2026-12-28 13:10 UTC,"Another Politburo member purged by June 30, 2027?",existing,0.75,100.0,0.72,0.73,-0.015,-5.25,waiting,0.0,2027-07-01,7367423
+2026-12-28 13:10 UTC,"US-Iran Hormuz Agreement by March 31, 2027?",existing,0.87,100.0,0.85,0.87,0.0,-2.9489,waiting,0.0,2027-04-01,7370256
+2026-12-28 13:10 UTC,"Bab el-Mandeb Strait effectively closed by December 31, 2027?",existing,0.86,100.0,0.83,0.86,0.005,-4.1884,waiting,0.0,2028-01-01,7390304
+2026-12-28 13:10 UTC,"Jensen Huang announced resignation or removal again by June 30, 2027?",existing,0.8,100.0,0.79,0.8,0.0,-2.25,waiting,0.0,2027-07-01,7390308
+2026-12-28 13:10 UTC,"Next US-Iran senior diplomatic meeting by February 28, 2027?",existing,0.79,100.0,0.78,0.79,0.0,-2.3158,waiting,0.0,2027-03-01,7395037
+2026-12-28 13:10 UTC,"Houthis enter Aden by March 31, 2027?",existing,0.7718,100.0,0.74,0.76,-0.01,-5.256,waiting,0.0,2027-04-01,7397824
+2026-12-28 13:10 UTC,"Houthis enter Aden by February 28, 2027?",existing,0.85,100.0,0.85,0.86,0.01,-0.75,waiting,0.0,2027-03-01,7397825
+2026-12-28 13:10 UTC,"Another NATO Article 4 invocation by December 31, 2027?",existing,0.79,100.0,0.74,0.78,-0.025,-7.3791,waiting,0.0,2028-01-01,7398179
+2026-12-28 13:10 UTC,"Another NATO Article 4 invocation by June 30, 2027?",existing,0.85,100.0,0.82,0.85,0.0,-4.2794,waiting,0.0,2027-07-01,7398180
+2026-12-28 13:10 UTC,"Another NATO Article 4 invocation by March 31, 2027?",existing,0.8955,100.0,0.88,0.89,0.0,-2.2557,waiting,0.0,2027-04-01,7398181
+2026-12-28 13:10 UTC,"Nord Stream pipeline turned on by December 31, 2027?",existing,0.88,18.8408,0.86,0.88,0.005,-0.5412,waiting,0.0,2028-01-01,7398319
+2026-12-28 13:10 UTC,"Another NVIDIA board member announced resignation or removal by January 31, 2027?",existing,0.82,100.0,0.79,0.82,0.0,-4.5585,waiting,0.0,2027-02-01,7403819
+2026-12-28 13:10 UTC,"Iran full airspace closure by February 28, 2027?",existing,0.8237,44.07,0.77,0.82,0.0,-3.2634,waiting,0.0,2027-03-01,7404247
+2026-12-28 13:10 UTC,"Will Iran target the United Arab Emirates by January 31, 2027?",existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2027-02-01,7404275
+2026-12-28 13:10 UTC,"Will Riyadh airport be closed by January 31, 2027?",existing,0.86,100.0,0.84,0.86,0.0,-3.0256,waiting,0.0,2027-02-01,7404326
+2026-12-28 13:10 UTC,"Will Russia capture all of Dobropillia by June 30, 2027?",existing,0.8317,100.0,0.8,0.83,0.0,-4.6511,waiting,0.0,2027-07-01,7404340
+2026-12-28 13:10 UTC,"Will Russia capture all of Krasnopodillya by January 31, 2027?",existing,0.84,100.0,0.82,0.84,-0.005,-3.181,waiting,0.0,2027-02-01,7404354
+2026-12-28 13:10 UTC,"Will Ukraine re-enter Velyka Novosilka by March 31, 2027?",existing,0.87,100.0,0.85,0.87,0.0,-2.9489,waiting,0.0,2027-04-01,7404373
+2026-12-28 13:10 UTC,"Will a Chinese model be ranked #1 on Arena by December 31, 2027?",existing,0.8948,62.7909,0.88,0.89,0.0,-1.3715,waiting,0.0,2028-01-01,7404394
+2026-12-28 13:10 UTC,"Will Russia capture the Ukrposhta Post Office in Kostyantynivka by March 31, 2027?",existing,0.88,100.0,0.86,0.88,0.0,-2.8727,waiting,0.0,2027-04-01,7433939
+2026-12-28 13:10 UTC,Will a 1+ Year Enrichment Moratorium be in a US-Iran deal before 2028?,existing,0.85,100.0,0.81,0.85,0.0,-5.4559,waiting,0.0,2028-01-01,7433950
+2026-12-28 13:10 UTC,Will a ≤5% Uranium Enrichment Cap (1+ Year) be in a US-Iran deal before 2028?,existing,0.77,100.0,0.74,0.77,0.0,-5.0461,waiting,0.0,2028-01-01,7433952
+2026-12-28 13:10 UTC,Will a US-Iran deal before 2028 include Surrender of Iranian Enriched Uranium?,existing,0.86,100.0,0.81,0.86,-0.005,-6.514,waiting,0.0,2028-01-01,7433955
+2026-12-28 13:10 UTC,"Will the RSA-2048 challenge number be factored by December 31, 2027?",existing,0.86,100.0,0.85,0.86,0.0,-1.8628,waiting,0.0,2028-01-01,7468166
+2026-12-28 13:10 UTC,"Will the RSA-2048 challenge number be factored by December 31, 2028?",existing,0.76,100.0,0.75,0.76,0.0,-2.5158,waiting,0.0,2029-01-01,7475983
+2026-12-28 13:10 UTC,"Will Kraken delist WLFI by March 31, 2027?",existing,0.88,100.0,0.85,0.88,0.0,-4.0091,waiting,0.0,2027-04-01,7491665
+2026-12-28 14:10 UTC,"Will Ukraine re-enter the Royal Café Alex in Kostyantynivka by March 31, 2027?",existing,0.757,100.0,0.7,0.75,0.0,-8.7415,waiting,0.0,2027-04-01,7492313
+2026-12-28 13:10 UTC,"Will a polynomial-time classical factoring algorithm be found by December 31, 2027?",existing,0.892,100.0,0.87,0.89,0.0,-3.0035,waiting,0.0,2028-01-01,7492403
+2026-12-28 15:20 UTC,"Lisa Murkowski leaves the Republican Party by December 31, 2027?",existing,0.7522,67.67,0.64,0.84,0.015,-10.934,waiting,0.0,2028-01-01,7506250
+2026-12-28 13:10 UTC,"Will Sheikh Hasina return to Bangladesh by March 31, 2027?",existing,0.85,100.0,0.84,0.86,0.015,-1.9265,waiting,0.0,2027-04-01,7506656
+2026-12-28 13:10 UTC,"Russia x Ukraine ceasefire by June 30, 2027?",existing,0.83,100.0,0.82,0.83,0.0,-2.0548,waiting,0.0,2027-07-01,7506891
+2026-12-28 13:10 UTC,"Fetterman leaves the Democrats by June 30, 2027?",existing,0.7686,100.0,0.75,0.76,0.0,-3.5764,waiting,0.0,2027-07-01,7513189
+2026-12-28 13:10 UTC,"Ilhan Omar arrested by June 30, 2027?",existing,0.83,100.0,0.81,0.83,0.0,-3.2596,waiting,0.0,2027-07-01,7515370
+2026-12-28 13:10 UTC,"Will the US federal government take a stake in NVIDIA by March 31, 2027?",existing,0.88,45.4784,0.85,0.88,0.0,-1.8233,waiting,0.0,2027-04-01,7518914
+2026-12-28 13:10 UTC,"Will the US federal government take a stake in NVIDIA by June 30, 2027?",existing,0.75,100.0,0.74,0.75,0.0,-2.5833,waiting,0.0,2027-07-01,7518915
+2026-12-28 13:10 UTC,"Will the US federal government take a stake in OpenAI by December 31, 2027?",existing,0.8,100.0,0.78,0.8,0.0,-3.5,waiting,0.0,2028-01-01,7519079
+2026-12-28 13:10 UTC,"Will the US federal government take a stake in NVIDIA Corporation by December 31, 2027?",existing,0.76,100.0,0.74,0.75,-0.005,-3.8316,waiting,0.0,2028-01-01,7519081
+2026-12-28 13:10 UTC,"Will the US federal government take a stake in Micron Technology, Inc. by December 31, 2027?",existing,0.8886,100.0,0.86,0.87,-0.005,-3.7733,waiting,0.0,2028-01-01,7519086
+2026-12-28 13:10 UTC,"Will the US federal government take a stake in Anthropic PBC by December 31, 2027?",existing,0.86,100.0,0.83,0.86,0.0,-4.1884,waiting,0.0,2028-01-01,7519087
+2026-12-28 13:10 UTC,"Will the US federal government take a stake in Eli Lilly and Company by December 31, 2027?",existing,0.89,62.3,0.82,0.87,-0.025,-5.2427,waiting,0.0,2028-01-01,7519088
+2026-12-28 13:10 UTC,"Will the US federal government take a stake in Pfizer Inc. by December 31, 2027?",existing,0.86,4.63,0.85,0.86,0.0,-0.0862,waiting,0.0,2028-01-01,7519089
+2026-12-28 13:10 UTC,Will CoreWeave default before 2028?,existing,0.82,100.0,0.81,0.82,0.0,-2.1195,waiting,0.0,2028-01-31,7523808
+2026-12-28 13:10 UTC,Will Nebius default before 2028?,existing,0.88,100.0,0.87,0.88,0.0,-1.7364,waiting,0.0,2028-01-31,7523809
+2026-12-28 13:10 UTC,Will Lambda default before 2028?,existing,0.83,100.0,0.82,0.83,0.0,-2.0548,waiting,0.0,2028-01-31,7523810
+2026-12-28 13:10 UTC,Will Crusoe default before 2028?,existing,0.8687,100.0,0.85,0.86,0.0,-2.8086,waiting,0.0,2028-01-31,7523811
+2026-12-28 14:10 UTC,Will Nscale default before 2028?,existing,0.75,100.0,0.74,0.75,0.0,-2.5833,waiting,0.0,2028-01-31,7523812
+2026-12-28 13:10 UTC,Will IREN default before 2028?,existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-31,7523813
+2026-12-28 13:10 UTC,Will Applied Digital default before 2028?,existing,0.83,100.0,0.83,0.84,0.01,-0.85,waiting,0.0,2028-01-31,7523814
+2026-12-28 13:10 UTC,Will Core Scientific default before 2028?,existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-31,7523815
+2026-12-28 13:10 UTC,Will Thinking Machines default before 2028?,existing,0.86,100.0,0.85,0.86,0.0,-1.8628,waiting,0.0,2028-01-31,7523816
+2026-12-28 13:10 UTC,Will Reflection default before 2028?,existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2028-01-31,7523817
+2026-12-28 13:10 UTC,Will Fluidstack default before 2028?,existing,0.8589,100.0,0.84,0.85,0.0,-2.9006,waiting,0.0,2028-01-31,7523818
+2026-12-28 13:10 UTC,Will Together AI default before 2028?,existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-31,7523819
+2026-12-28 13:10 UTC,"US-Iran Nuclear Deal by June 30, 2027?",existing,0.8293,100.0,0.81,0.82,0.0,-3.1755,waiting,0.0,2027-07-01,7523885
+2026-12-28 13:10 UTC,"UNSC Resolution Endorsing US-Iran Nuclear Deal by June 30, 2027?",existing,0.88,11.528,0.86,0.88,0.0,-0.3312,waiting,0.0,2027-07-01,7523909
+2026-12-28 15:20 UTC,Raphaël Glucksmann drops out of French presidential election by February 28?,existing,0.8989,40.45,0.88,0.89,0.0,-1.0545,waiting,0.0,2027-03-01,7532941
+2026-12-28 13:10 UTC,Will Harry Styles release an album before 2028?,existing,0.78,15.6,0.76,0.78,0.0,-0.5716,waiting,0.0,2028-01-01,7535002
+2026-12-28 13:10 UTC,Will Ariana Grande release an album before 2028?,existing,0.8582,93.54,0.84,0.85,0.0,-2.6434,waiting,0.0,2028-01-01,7535009
+2026-12-28 13:10 UTC,Will Rihanna release an album before 2028?,existing,0.86,17.243,0.85,0.86,0.0,-0.3212,waiting,0.0,2028-01-01,7535010
+2026-12-28 13:10 UTC,"Will Crude Oil reach a new all-time high by December 31, 2027?",existing,0.81,100.0,0.8,0.81,0.0,-2.1846,waiting,0.0,2028-01-01,7547642
+2026-12-28 13:10 UTC,"Will Crude Oil reach a new all-time high by September 30, 2027?",existing,0.89,100.0,0.86,0.88,-0.01,-3.9208,waiting,0.0,2027-10-01,7547832
+2026-12-28 15:20 UTC,Will any Category 4+ hurricane make landfall in the US before 2028?,existing,0.8,80.0,0.75,0.8,0.0,-5.8,waiting,0.0,2028-01-01,7550240
+2026-12-28 13:10 UTC,"Will Satoshi move any Bitcoin by December 31, 2027?",existing,0.77,100.0,0.76,0.77,0.0,-2.4487,waiting,0.0,2028-01-01,7559110
+2026-12-28 13:10 UTC,"Will Satoshi move any Bitcoin by June 30, 2027?",existing,0.86,100.0,0.84,0.85,-0.01,-3.0256,waiting,0.0,2027-07-01,7559111
+2026-12-28 13:10 UTC,"Pedro Sánchez in jail by December 31, 2027?",existing,0.863,100.0,0.85,0.86,0.0,-2.1892,waiting,0.0,2028-01-01,7560075
+2026-12-28 13:10 UTC,"Bitcoin BIP-360 activated by December 31, 2027?",existing,0.7971,33.48,0.81,0.84,0.045,0.2004,waiting,0.0,2028-01-01,7560492
+2026-12-28 13:10 UTC,"Bitcoin BIP-360 activated by June 30, 2027?",existing,0.89,100.0,0.87,0.89,0.0,-2.7972,waiting,0.0,2027-07-01,7560494
+2026-12-28 13:10 UTC,"Bitcoin quantum-resistant upgrade activated by June 30, 2027?",existing,0.76,100.0,0.75,0.76,0.0,-2.5158,waiting,0.0,2027-07-01,7560559
+2026-12-28 13:10 UTC,"Cloudflare warning details published by March 31, 2027?",existing,0.8,100.0,0.78,0.8,0.0,-3.5,waiting,0.0,2027-04-01,7560696
+2026-12-28 14:10 UTC,"SHA-256 collision released by December 31, 2028?",existing,0.82,100.0,0.78,0.82,0.0,-5.778,waiting,0.0,2029-01-01,7561108
+2026-12-28 13:10 UTC,"Will Curve25519 be broken by June 30, 2027?",existing,0.83,100.0,0.81,0.83,0.0,-3.2596,waiting,0.0,2027-07-01,7562425
+2026-12-28 13:10 UTC,"Will P-256 be broken by June 30, 2027?",existing,0.86,100.0,0.83,0.85,-0.005,-4.1884,waiting,0.0,2027-07-01,7562431
+2026-12-28 13:10 UTC,"Will BLS12-381 be broken by December 31, 2027?",existing,0.8,100.0,0.73,0.76,-0.045,-9.75,waiting,0.0,2028-01-01,7562442
+2026-12-28 15:20 UTC,"Will Curve448 be broken by December 31, 2028?",existing,0.75,52.5,0.14,0.89,-0.215,-43.3562,waiting,0.0,2029-01-01,7562480
+2026-12-28 13:10 UTC,"Will a Brainpool curve be broken by June 30, 2027?",existing,0.879,100.0,0.852,0.879,0.0,-3.6767,waiting,0.0,2027-07-01,7562481
+2026-12-28 16:20 UTC,"Will the SM2 curve be broken by June 30, 2027?",existing,0.89,100.0,0.86,0.89,0.0,-3.9208,waiting,0.0,2027-07-01,7562686
+2026-12-28 13:10 UTC,"Will AES be broken by December 31, 2027?",existing,0.85,100.0,0.81,0.86,0.005,-5.4559,waiting,0.0,2028-01-01,7563258
+2026-12-28 13:10 UTC,"Will AES be broken by December 31, 2028?",existing,0.79,100.0,0.75,0.79,0.0,-6.1133,waiting,0.0,2029-01-01,7563259
+2026-12-28 13:10 UTC,Will DeepSeek be added to the Entity List before 2028?,existing,0.8,100.0,0.78,0.8,0.0,-3.5,waiting,0.0,2028-01-01,7568766
+2026-12-28 13:10 UTC,Virginia enacts data center moratorium before 2028?,existing,0.83,100.0,0.81,0.83,0.0,-3.2596,waiting,0.0,2028-01-01,7568770
+2026-12-28 13:10 UTC,"Trump meets with Putin by March 31, 2027?",existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2027-04-01,7575443
+2026-12-28 13:10 UTC,"Trump meets with Putin by June 30, 2027?",existing,0.7548,100.0,0.74,0.75,0.0,-3.1905,waiting,0.0,2027-07-01,7575444
+2026-12-28 13:10 UTC,"UN Security Council formally recommends a Secretary-General by January 31, 2027?",existing,0.79,100.0,0.77,0.79,0.0,-3.5816,waiting,0.0,2027-02-01,7586435
+2026-12-28 13:10 UTC,Will Oman join the Abraham Accords before 2028?,existing,0.89,100.0,0.87,0.89,0.0,-2.7972,waiting,0.0,2028-01-01,7589011
+2026-12-28 13:10 UTC,Will Kuwait join the Abraham Accords before 2028?,existing,0.84,100.0,0.82,0.84,0.0,-3.181,waiting,0.0,2028-01-01,7589012
+2026-12-28 13:10 UTC,Will Syria join the Abraham Accords before 2028?,existing,0.7622,100.0,0.74,0.76,0.0,-4.1037,waiting,0.0,2028-01-01,7589013
+2026-12-28 13:10 UTC,Will Saudi Arabia join the Abraham Accords before 2028?,existing,0.78,100.0,0.77,0.78,0.0,-2.3821,waiting,0.0,2028-01-01,7589015
+2026-12-28 13:10 UTC,Will Azerbaijan join the Abraham Accords before 2028?,existing,0.88,100.0,0.87,0.88,0.0,-1.7364,waiting,0.0,2028-01-01,7589016
+2026-12-28 13:10 UTC,Will Somaliland join the Abraham Accords before 2028?,existing,0.82,100.0,0.81,0.82,0.0,-2.1195,waiting,0.0,2028-01-01,7589017
+2026-12-28 13:10 UTC,Will Pakistan join the Abraham Accords before 2028?,existing,0.84,100.0,0.8,0.83,-0.005,-5.5619,waiting,0.0,2028-01-01,7589018
+2026-12-28 13:10 UTC,Will Qatar join the Abraham Accords before 2028?,existing,0.89,100.0,0.86,0.89,0.0,-3.9208,waiting,0.0,2028-01-01,7589019
+2026-12-28 13:10 UTC,"Will Saudi Arabia recognize Israel by December 31, 2027?",existing,0.79,100.0,0.78,0.79,0.0,-2.3158,waiting,0.0,2028-01-01,7589377
+2026-12-28 13:10 UTC,"Will Lebanon recognize Israel by December 31, 2027?",existing,0.8053,100.0,0.787,0.805,-0.0005,-3.2501,waiting,0.0,2028-01-01,7589378
+2026-12-28 13:10 UTC,"Will Syria recognize Israel by December 31, 2027?",existing,0.8,100.0,0.78,0.8,-0.005,-3.5,waiting,0.0,2028-01-01,7589382
+2026-12-28 13:10 UTC,"Will Kuwait recognize Israel by December 31, 2027?",existing,0.84,100.0,0.83,0.84,0.0,-1.9905,waiting,0.0,2028-01-01,7589384
+2026-12-28 13:10 UTC,"Will Qatar recognize Israel by December 31, 2027?",existing,0.8181,100.0,0.8,0.81,0.0,-3.1175,waiting,0.0,2028-01-01,7589385
+2026-12-28 13:10 UTC,"Will Indonesia recognize Israel by December 31, 2027?",existing,0.88,100.0,0.86,0.88,0.0,-2.8727,waiting,0.0,2028-01-01,7589386
+2026-12-28 13:10 UTC,Will Trump pardon Sam Bankman-Fried before 2028?,existing,0.87,100.0,0.84,0.87,0.0,-4.0983,waiting,0.0,2028-01-01,7592395
+2026-12-28 16:20 UTC,Will Trump pardon Bob Menendez before 2028?,existing,0.89,100.0,0.85,0.89,0.0,-5.0444,waiting,0.0,2028-01-01,7592409
+2026-12-28 14:10 UTC,Will Trump pardon Derek Chauvin before 2028?,existing,0.88,44.088,0.85,0.93,0.03,-1.7675,waiting,0.0,2028-01-01,7592411
+2026-12-28 13:10 UTC,Will Trump pardon Ghislaine Maxwell before 2028?,existing,0.89,100.0,0.84,0.89,0.0,-6.168,waiting,0.0,2028-01-01,7592414
+2026-12-28 13:10 UTC,Will Trump pardon Keonne Rodriguez before 2028?,existing,0.78,100.0,0.76,0.78,0.01,-3.6641,waiting,0.0,2028-01-01,7592417
+2026-12-28 13:10 UTC,Will Trump pardon Andrew Tate before 2028?,existing,0.88,100.0,0.86,0.88,0.0,-2.8727,waiting,0.0,2028-01-01,7592420
+2026-12-28 13:10 UTC,Will Trump pardon Jensen Huang before 2028?,existing,0.88,100.0,0.87,0.88,0.0,-1.7364,waiting,0.0,2028-01-01,7592421
+2026-12-28 13:10 UTC,Will Trump pardon Howard Lutnick before 2028?,existing,0.76,100.0,0.75,0.76,0.005,-2.5158,waiting,0.0,2028-01-01,7592423
+2026-12-28 13:10 UTC,"Supreme Court justice confirmed by January 20, 2029?",existing,0.7696,100.0,0.74,0.76,0.0,-5.0,waiting,0.0,2029-01-21,7592769
+2026-12-28 13:10 UTC,"Lebanon declares state of emergency by March 31, 2027?",existing,0.79,100.0,0.69,0.84,-0.0,-13.7082,waiting,0.0,2027-04-01,7643369
+2026-12-28 13:10 UTC,"Will Bitcoin's cryptography be broken by December 31, 2027?",existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-01,7649691
+2026-12-28 13:10 UTC,"Will Bitcoin's cryptography be broken by December 31, 2028?",existing,0.8,100.0,0.79,0.8,0.0,-2.25,waiting,0.0,2029-01-01,7649692
+2026-12-28 13:10 UTC,"Will Ethereum's cryptography be broken by December 31, 2028?",existing,0.8662,100.0,0.84,0.86,0.0,-3.698,waiting,0.0,2029-01-01,7650669
+2026-12-28 13:10 UTC,"Will Solana's cryptography be broken by December 31, 2028?",existing,0.76,100.0,0.77,0.84,0.05,0.1158,waiting,0.0,2029-01-01,7650694
+2026-12-28 13:10 UTC,"Israeli airspace closed by January 31, 2027?",existing,0.8358,100.0,0.83,0.84,0.02,-1.5117,waiting,0.0,2027-02-01,7658217
+2026-12-28 13:10 UTC,"FDA approves first generative AI-designed cancer drug by December 31, 2027?",existing,0.8251,40.0015,0.81,0.82,0.0,-1.0825,waiting,0.0,2028-01-01,7663397
+2026-12-28 13:10 UTC,Will Stripe IPO before 2028?,existing,0.83,100.0,0.82,0.83,0.0,-2.0548,waiting,0.0,2028-01-01,7665476
+2026-12-28 13:10 UTC,Will Celonis IPO before 2028?,existing,0.8795,100.0,0.86,0.87,0.0,-2.8144,waiting,0.0,2028-01-01,7665490
+2026-12-28 13:10 UTC,Will Anduril IPO before 2028?,existing,0.8946,100.0,0.88,0.89,0.0,-2.1624,waiting,0.0,2028-01-01,7665496
+2026-12-28 13:10 UTC,Will Rippling IPO before 2028?,existing,0.88,36.01,0.87,0.88,0.0,-0.6253,waiting,0.0,2028-01-01,7665501
+2026-12-28 13:10 UTC,Will Remote IPO before 2028?,existing,0.7669,100.0,0.73,0.77,-0.005,-5.9809,waiting,0.0,2028-01-01,7665516
+2026-12-28 13:10 UTC,Will Mistral AI IPO before 2028?,existing,0.79,100.0,0.76,0.79,0.0,-4.8475,waiting,0.0,2028-01-01,7665519
+2026-12-28 13:10 UTC,Will Deel IPO before 2028?,existing,0.78,100.0,0.77,0.78,0.0,-2.3821,waiting,0.0,2028-01-01,7665522
+2026-12-28 13:10 UTC,Will Fannie Mae IPO before 2028?,existing,0.84,64.68,0.83,0.84,0.0,-1.2874,waiting,0.0,2028-01-01,7665537
+2026-12-28 13:10 UTC,Will Freddie Mac IPO before 2028?,existing,0.84,100.0,0.82,0.84,0.0,-3.181,waiting,0.0,2028-01-01,7665538
+2026-12-28 13:10 UTC,Will ByteDance IPO before 2028?,existing,0.82,100.0,0.79,0.82,0.0,-4.5585,waiting,0.0,2028-01-01,7665539
+2026-12-28 13:10 UTC,Will Waymo IPO before 2028?,existing,0.85,100.0,0.84,0.85,0.0,-1.9265,waiting,0.0,2028-01-01,7665540
+2026-12-28 13:10 UTC,Will Revolut IPO before 2028?,existing,0.76,100.0,0.72,0.76,0.0,-6.4632,waiting,0.0,2028-01-01,7665541
+2026-12-28 13:10 UTC,Will Canva IPO before 2028?,existing,0.8,100.0,0.78,0.8,0.0,-3.5,waiting,0.0,2028-01-01,7665542
+2026-12-28 13:10 UTC,Will OKX IPO before 2028?,existing,0.76,100.0,0.72,0.75,-0.01,-6.4632,waiting,0.0,2028-01-01,7665556
+2026-12-28 13:10 UTC,Will Cognition IPO before 2028?,existing,0.76,100.0,0.74,0.76,0.0,-3.8316,waiting,0.0,2028-01-01,7665558
+2026-12-28 13:10 UTC,"Will Russia capture all of Vovchansk by March 31, 2027?",existing,0.85,100.0,0.8,0.85,0.0,-6.6324,waiting,0.0,2027-04-01,7666152
+2026-12-28 13:10 UTC,"Will the U.S. invade Iran by June 30, 2027?",existing,0.88,100.0,0.87,0.88,0.005,-1.7364,waiting,0.0,2027-07-01,7669265
+2026-12-28 13:10 UTC,"Will the U.S. invade Iran by December 31, 2027?",existing,0.82,100.0,0.79,0.81,-0.01,-4.5585,waiting,0.0,2028-01-01,7669266
+2026-12-28 13:10 UTC,"ICC convicts Duterte of crimes against humanity by December 31, 2027?",existing,0.87,100.0,0.84,0.87,0.0,-4.0983,waiting,0.0,2028-01-01,7670145
+2026-12-28 13:10 UTC,"Mike Waltz announced resignation or removal by June 30, 2027?",existing,0.85,100.0,0.82,0.85,0.0,-4.2794,waiting,0.0,2027-07-01,7671192
+2026-12-28 13:10 UTC,Will Abdul El-Sayed announce a presidential run before 2028?,existing,0.82,100.0,0.8,0.81,-0.01,-3.339,waiting,0.0,2028-01-01,7692986
+2026-12-28 13:10 UTC,Will NVIDIA (NVDA) file a financial restatement by March 31?,existing,0.86,100.0,0.85,0.86,0.0,-1.8628,waiting,0.0,2027-04-01,7694113
+2026-12-28 13:10 UTC,Will Apple acquire or acquihire an AI lab before 2028?,existing,0.78,100.0,0.76,0.78,0.0,-3.6641,waiting,0.0,2028-01-01,7706398
+2026-12-28 13:10 UTC,Will Meta acquire or acquihire an AI lab before 2028?,existing,0.76,100.0,0.71,0.73,-0.035,-7.7789,waiting,0.0,2028-01-01,7706408
+2026-12-28 13:10 UTC,Will Thinking Machines Lab be acquired or acquihired before 2028?,existing,0.86,100.0,0.85,0.86,0.0,-1.8628,waiting,0.0,2028-01-01,7706415
+2026-12-28 13:10 UTC,Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?,existing,0.82,100.0,0.81,0.82,0.0,-2.1195,waiting,0.0,2028-01-01,7706416
+2026-12-28 13:10 UTC,Will Mistral AI be acquired or acquihired before 2028?,existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2028-01-01,7706417
+2026-12-28 13:10 UTC,Will Physical Intelligence be acquired or acquihired before 2028?,existing,0.88,100.0,0.87,0.89,0.01,-1.7364,waiting,0.0,2028-01-01,7706420
+2026-12-28 13:10 UTC,Will Periodic Labs be acquired or acquihired before 2028?,existing,0.86,100.0,0.85,0.86,0.0,-1.8628,waiting,0.0,2028-01-01,7706421
+2026-12-28 13:10 UTC,Will AMI Labs be acquired or acquihired before 2028?,existing,0.83,100.0,0.82,0.83,0.0,-2.0548,waiting,0.0,2028-01-01,7706422
+2026-12-28 13:10 UTC,Will Cohere be acquired or acquihired before 2028?,existing,0.85,100.0,0.83,0.85,0.0,-3.1029,waiting,0.0,2028-01-01,7706423
+2026-12-28 13:10 UTC,Will Perplexity be acquired or acquihired before 2028?,existing,0.83,100.0,0.82,0.83,0.0,-2.0548,waiting,0.0,2028-01-01,7706424
+2026-12-28 13:10 UTC,"Trump impeached and removed by September 30, 2027?",existing,0.81,100.0,0.8,0.81,0.0,-2.1846,waiting,0.0,2027-10-01,7708964
+2026-12-28 13:10 UTC,"Haley Stevens joins Trump administration by March 31, 2027?",existing,0.75,100.0,0.7,0.75,0.0,-7.9167,waiting,0.0,2027-04-01,7711061
+2026-12-28 13:10 UTC,"Next Israeli election called by June 30, 2027?",existing,0.87,100.0,0.85,0.87,0.0,-2.9489,waiting,0.0,2027-07-01,7711505
+2026-12-28 13:10 UTC,"Roman Gofman out as director of Mossad by March 31, 2027?",existing,0.85,100.0,0.84,0.85,0.0,-1.9265,waiting,0.0,2027-04-01,7711669
+2026-12-28 13:10 UTC,Will Sierra be acquired or acquihired before 2028?,existing,0.78,100.0,0.82,0.83,0.065,4.0282,waiting,0.0,2028-01-01,7712332
+2026-12-28 15:20 UTC,"Will SpaceXAI have a #1 AI model by December 31, 2027?",existing,0.85,100.0,0.82,0.85,0.0,-4.2794,waiting,0.0,2028-01-01,7714564
+2026-12-28 13:10 UTC,"Sam Altman out as OpenAI CEO by June 30, 2027?",existing,0.87,100.0,0.82,0.87,0.0,-6.3971,waiting,0.0,2027-07-01,7733077
+2026-12-28 13:10 UTC,"Sam Altman out as OpenAI CEO by December 31, 2027?",existing,0.7868,100.0,0.74,0.78,0.0,-7.0193,waiting,0.0,2028-01-01,7733078
+2026-12-28 14:10 UTC,"Will the US confirm that aliens exist by December 31, 2027?",existing,0.89,100.0,0.86,0.88,-0.01,-3.9208,waiting,0.0,2028-01-01,7733391
+2026-12-28 13:10 UTC,"Gadi Eisenkot announced resignation or removal by June 30, 2027?",existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2027-07-01,7733923
+2026-12-28 13:10 UTC,"Gadi Eisenkot announced resignation or removal by September 30, 2027?",existing,0.8151,100.0,0.8,0.81,0.0,-2.7796,waiting,0.0,2027-10-01,7733924
+2026-12-28 13:10 UTC,"Gadi Eisenkot announced resignation or removal by December 31, 2027?",existing,0.77,100.0,0.75,0.77,-0.005,-3.7474,waiting,0.0,2028-01-01,7733925
+2026-12-28 13:10 UTC,Will Safe Superintelligence default before 2028?,existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2028-01-31,7737429
+2026-12-28 13:10 UTC,Will Runway default before 2028?,existing,0.88,100.0,0.87,0.88,0.0,-1.7364,waiting,0.0,2028-01-31,7737433
+2026-12-28 13:10 UTC,Will Midjourney default before 2028?,existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-31,7737434
+2026-12-28 13:10 UTC,Will Recursion default before 2028?,existing,0.8818,100.0,0.88,0.89,0.01,-0.7939,waiting,0.0,2028-01-31,7737435
+2026-12-28 13:10 UTC,Will Poolside default before 2028?,existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-31,7737436
+2026-12-28 13:10 UTC,Will Mistral AI default before 2028?,existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2028-01-31,7737439
+2026-12-28 13:10 UTC,Will Figure AI default before 2028?,existing,0.88,100.0,0.87,0.88,0.0,-1.7364,waiting,0.0,2028-01-31,7737440
+2026-12-28 13:10 UTC,Will Fireworks AI default before 2028?,existing,0.88,100.0,0.87,0.88,0.0,-1.7364,waiting,0.0,2028-01-31,7737441
+2026-12-28 13:10 UTC,Will Perplexity default before 2028?,existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2028-01-31,7737443
+2026-12-28 13:10 UTC,"Marco Rubio out as Secretary of State by February 28, 2027?",existing,0.88,100.0,0.87,0.88,0.005,-1.7364,waiting,0.0,2027-03-01,7746053
+2026-12-28 13:10 UTC,"Jo Hee-de out as Chief Justice of South Korea by May 31, 2027?",existing,0.78,100.0,0.7,0.78,-0.02,-11.3564,waiting,0.0,2027-06-01,7746101
+2026-12-28 13:10 UTC,"Howard Lutnick out as Secretary of Commerce by February 28, 2027?",existing,0.81,100.0,0.8,0.81,0.0,-2.1846,waiting,0.0,2027-03-01,7751489
+2026-12-28 13:10 UTC,"Howard Lutnick out as Secretary of Commerce by January 31, 2027?",existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2027-02-01,7751490
+2026-12-28 16:20 UTC,"Will Databricks' valuation hit (HIGH) $300B by June 30, 2027?",existing,0.897,100.0,0.87,0.897,0.0,-3.525,waiting,0.0,2027-07-01,7821739
+2026-12-28 13:10 UTC,"Will Perplexity's valuation hit (LOW) $17.5B by June 30, 2027?",existing,0.825,82.4835,0.79,0.82,0.0,-4.221,waiting,0.0,2027-07-01,7821751
+2026-12-28 13:10 UTC,"Will Databricks' valuation hit (LOW) $140B by December 31, 2027?",existing,0.89,100.0,0.85,0.89,0.0,-5.0444,waiting,0.0,2028-01-01,7821830
+2026-12-28 13:10 UTC,"Will Perplexity's valuation hit (LOW) $12.5B by December 31, 2027?",existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2028-01-01,7821838
+2026-12-28 13:10 UTC,"Will Anduril's valuation hit (HIGH) $250B by December 31, 2027?",existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-01,7821839
+2026-12-28 13:10 UTC,"Will Anduril's valuation hit (HIGH) $200B by December 31, 2027?",existing,0.76,100.0,0.72,0.78,0.0,-6.4632,waiting,0.0,2028-01-01,7821841
+2026-12-28 13:10 UTC,"Will Revolut's valuation hit (HIGH) $200B by December 31, 2027?",existing,0.89,100.0,0.84,0.89,0.0,-6.168,waiting,0.0,2028-01-01,7821848
+2026-12-28 13:10 UTC,"Will Revolut's valuation hit (LOW) $75B by December 31, 2027?",existing,0.83,100.0,0.6,0.92,-0.045,-28.5608,waiting,0.0,2028-01-01,7821852
+2026-12-28 13:10 UTC,"Will Stripe's valuation hit (HIGH) $300B by December 31, 2027?",existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-01,7821854
+2026-12-28 13:10 UTC,"Andy Burnham out as UK PM by September 30, 2027?",existing,0.8534,100.0,0.83,0.85,0.0,-3.4738,waiting,0.0,2027-10-01,7826387
+2026-12-28 13:10 UTC,"US federally charges Cuba leader Miguel Diaz-Canel by March 31, 2027?",existing,0.86,100.0,0.69,0.8,-0.095,-20.4674,waiting,0.0,2027-04-01,7826613
+2026-12-28 13:10 UTC,"Ex-Cuba leader Raul Castro in US custody by March 31, 2027?",existing,0.8523,100.0,0.842,0.852,0.0,-1.9465,waiting,0.0,2027-04-01,7826622
+2026-12-28 13:10 UTC,"Ex-Cuba leader Raul Castro in US custody by June 30, 2027?",existing,0.834,100.0,0.818,0.84,0.003,-2.7485,waiting,0.0,2027-07-01,7826623
+2026-12-28 13:10 UTC,"Ex-Cuba leader Raul Castro in US custody by December 31, 2027?",existing,0.81,100.0,0.8,0.81,0.0,-2.1846,waiting,0.0,2028-01-01,7826624
+2026-12-28 13:10 UTC,"Cuba leader Miguel Diaz-Canel in US custody by June 30, 2027?",existing,0.76,100.0,0.77,0.79,0.025,0.1158,waiting,0.0,2027-07-01,7826625
+2026-12-28 13:10 UTC,"Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",existing,0.82,100.0,0.82,0.83,0.01,-0.9,waiting,0.0,2027-04-01,7826626
+2026-12-28 13:10 UTC,Will Susan Rice be arrested before 2028?,existing,0.86,100.0,0.82,0.87,0.005,-5.3512,waiting,0.0,2028-01-01,7827321
+2026-12-28 13:10 UTC,Will Benjamin Netanyahu be arrested before 2028?,existing,0.7752,100.0,0.79,0.84,0.05,0.786,waiting,0.0,2028-01-01,7827324
+2026-12-28 13:10 UTC,Will Tom Homan be arrested before 2028?,existing,0.82,100.0,0.79,0.82,0.0,-4.5585,waiting,0.0,2028-01-01,7827325
+2026-12-28 13:10 UTC,Will Jensen Huang be arrested before 2028?,existing,0.88,100.0,0.85,0.88,0.0,-4.0091,waiting,0.0,2028-01-01,7827331
+2026-12-28 13:10 UTC,Will Tucker Carlson be arrested before 2028?,existing,0.88,100.0,0.79,0.89,-0.015,-10.8273,waiting,0.0,2028-01-01,7827334
+2026-12-28 13:10 UTC,"Will Marco Rubio visit Cuba by March 31, 2027?",existing,0.86,100.0,0.82,0.85,-0.01,-5.3512,waiting,0.0,2027-04-01,7829130
+2026-12-28 13:10 UTC,"Will Pete Hegseth visit Cuba by June 30, 2027?",existing,0.8296,100.0,0.79,0.81,-0.005,-5.6238,waiting,0.0,2027-07-01,7829134
+2026-12-28 13:10 UTC,"Will Pete Hegseth visit Cuba by December 31, 2027?",existing,0.7611,100.0,0.73,0.76,0.0,-5.2847,waiting,0.0,2028-01-01,7829135
+2026-12-28 16:20 UTC,"US Enacts TRACE Act by June 30, 2027?",existing,0.875,35.087,0.83,0.87,0.0,-2.0233,waiting,0.0,2027-07-01,7836175
+2026-12-28 15:20 UTC,"Will the 120th Congress confirm a federal judge by June 30, 2027?",existing,0.8392,100.0,0.79,0.82,0.0,-6.6625,waiting,0.0,2027-07-01,7836559
+2026-12-28 13:10 UTC,"By Jun 30, 2027: ↑ 40%",existing,0.76,100.0,0.72,0.76,0.005,-6.4632,waiting,0.0,2027-06-30,7843702
+2026-12-28 13:10 UTC,"Will Trump be impeached by March 31, 2027?",existing,0.82,100.0,0.74,0.78,-0.05,-10.6561,waiting,0.0,2027-04-01,7849900
+2026-12-28 13:10 UTC,"Will any AI model reach 80% on the Vals Index by March 31, 2027?",existing,0.82,13.12,0.77,0.82,0.0,-0.9181,waiting,0.0,2027-04-01,7852667
+2026-12-28 13:10 UTC,"Will any AI model score 80% or higher on the Vals Index by March 31, 2027?",existing,0.8,32.08,0.77,0.8,0.01,-1.5238,waiting,0.0,2027-04-01,7852712
+2026-12-28 13:10 UTC,"Will any AI model score 85% or higher on the Vals Index by March 31, 2027?",existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2027-04-01,7852713
+2026-12-28 13:10 UTC,Will Snap be acquired before 2028?,existing,0.86,100.0,0.84,0.86,0.0,-3.0256,waiting,0.0,2028-01-01,7867844
+2026-12-28 13:10 UTC,Will Viking Therapeutics be acquired before 2028?,existing,0.83,100.0,0.81,0.83,0.0,-3.2596,waiting,0.0,2028-01-01,7867848
+2026-12-28 13:10 UTC,Will Ubisoft be acquired before 2028?,existing,0.89,100.0,0.88,0.89,0.0,-1.6736,waiting,0.0,2028-01-01,7867849
+2026-12-28 13:10 UTC,Will PayPal be acquired before 2028?,existing,0.82,100.0,0.81,0.82,0.0,-2.1195,waiting,0.0,2028-01-01,7867851
+2026-12-28 13:10 UTC,Will MGM Resorts be acquired before 2028?,existing,0.83,45.65,0.81,0.83,0.0,-1.488,waiting,0.0,2028-01-01,7867852
+2026-12-28 13:10 UTC,Will Ambarella be acquired before 2028?,existing,0.82,100.0,0.79,0.82,0.0,-4.5585,waiting,0.0,2028-01-01,7867853
+2026-12-28 13:10 UTC,Will Knife River be acquired before 2028?,existing,0.84,100.0,0.64,0.8,-0.115,-24.6095,waiting,0.0,2028-01-01,7867856
+2026-12-28 13:10 UTC,Will Capri Holdings be acquired before 2028?,existing,0.7741,75.09,0.76,0.77,0.0,-2.2181,waiting,0.0,2028-01-01,7867857
+2026-12-28 13:10 UTC,Will UGI be acquired before 2028?,existing,0.78,100.0,0.77,0.78,0.0,-2.3821,waiting,0.0,2028-01-01,7867859
+2026-12-28 13:10 UTC,Will Workday be acquired before 2028?,existing,0.79,100.0,0.77,0.79,0.0,-3.5816,waiting,0.0,2028-01-01,7867860
+2026-12-28 13:10 UTC,Will Wendy’s be acquired before 2028?,existing,0.7701,63.15,0.74,0.78,0.0,-3.1958,waiting,0.0,2028-01-01,7867864
+2026-12-28 13:10 UTC,Will Ocular Therapeutix be acquired before 2028?,existing,0.7817,93.8,0.76,0.78,0.0,-3.624,waiting,0.0,2028-01-01,7867866
+2026-12-28 16:20 UTC,"Will GameStop acquire eBay by December 31, 2027?",existing,0.8911,100.0,0.86,0.89,0.0,-4.0334,waiting,0.0,2028-01-01,7871530
+2026-12-28 13:10 UTC,"Will NVIDIA close above its Jensen-return close by January 29, 2027?",existing,0.78,100.0,0.77,0.78,0.0,-2.3821,waiting,0.0,2027-01-30,7871854
+2026-12-28 13:10 UTC,Will a Senate committee vote to subpoena Ron DeSantis before 2028?,existing,0.78,100.0,0.75,0.78,0.0,-4.9462,waiting,0.0,2028-01-01,7871914
+2026-12-28 13:10 UTC,"Will Raúl Castro visit Türkiye by June 30, 2027?",existing,0.84,100.0,0.82,0.84,0.0,-3.181,waiting,0.0,2027-07-01,7872185
+2026-12-28 13:10 UTC,"Will Miguel Díaz-Canel visit Türkiye by June 30, 2027?",existing,0.85,100.0,0.84,0.85,0.0,-1.9265,waiting,0.0,2027-07-01,7872186
+2026-12-28 13:10 UTC,"Will Álvaro López Miera visit Türkiye by June 30, 2027?",existing,0.85,100.0,0.83,0.85,0.0,-3.1029,waiting,0.0,2027-07-01,7872191
+2026-12-28 13:10 UTC,"Will Raúl Castro leave Cuba by June 30, 2027?",existing,0.7547,100.0,0.78,0.8,0.045,2.1236,waiting,0.0,2027-07-01,7879914
+2026-12-28 13:10 UTC,"Will Alejandro Castro Espín leave Cuba by June 30, 2027?",existing,0.7585,100.0,0.68,0.74,-0.015,-11.555,waiting,0.0,2027-07-01,7879920
+2026-12-28 13:10 UTC,"Will David Koch be named in newly released Epstein files by March 31, 2027?",existing,0.885,70.8,0.86,0.88,0.0,-2.4071,waiting,0.0,2027-04-01,7891392
+2026-12-28 13:10 UTC,"Will Piers Morgan be named in newly released Epstein files by March 31, 2027?",existing,0.76,100.0,0.71,0.85,0.03,-7.7789,waiting,0.0,2027-04-01,7891395
+2026-12-28 13:10 UTC,"Will Waymo launch in Boston, MA by December 31, 2027?",existing,0.84,100.0,0.79,0.83,-0.005,-6.7524,waiting,0.0,2028-01-01,7891789
+2026-12-28 13:10 UTC,"Will Waymo launch in Madrid, Spain by December 31, 2027?",existing,0.7681,77.1682,0.75,0.76,0.0,-2.7106,waiting,0.0,2028-01-01,7891794
+2026-12-28 13:10 UTC,"Will Waymo launch in New York, NY by December 31, 2027?",existing,0.79,64.78,0.51,0.78,-0.13,-23.6402,waiting,0.0,2028-01-01,7891798
+2026-12-28 14:10 UTC,"Will Waymo launch in Washington, DC by December 31, 2027?",existing,0.8533,51.286,0.8,0.86,0.005,-3.5821,waiting,0.0,2028-01-01,7891806
+2026-12-28 13:10 UTC,"UK replaces House of Lords with Senate by December 31, 2028?",existing,0.87,100.0,0.83,0.87,0.0,-5.2477,waiting,0.0,2029-01-01,7892367
+2026-12-28 13:10 UTC,"Serbia blames Russia for arms factory explosion by June 30, 2027?",existing,0.76,100.0,0.74,0.76,0.0,-3.8316,waiting,0.0,2027-07-01,7892402
+2026-12-28 13:10 UTC,"Situational Awareness announces fund wind-down by June 30, 2027?",existing,0.89,100.0,0.87,0.89,0.0,-2.7972,waiting,0.0,2027-07-01,7913387
+2026-12-28 13:10 UTC,"Situational Awareness announces fund wind-down by December 31, 2027?",existing,0.81,100.0,0.78,0.81,0.0,-4.6537,waiting,0.0,2028-01-01,7913388
+2026-12-28 13:10 UTC,"Will Russia capture Mala Tokmachka by March 31, 2027?",existing,0.82,100.0,0.77,0.83,0.005,-6.9976,waiting,0.0,2027-04-01,7929225
+2026-12-28 13:10 UTC,"Will Russia capture Kupiansk-Vuzlovyi by March 31, 2027?",existing,0.87,100.0,0.85,0.87,0.0,-2.9489,waiting,0.0,2027-04-01,7929227
+2026-12-28 14:10 UTC,"Next Gemini Helium released by February 28, 2027?",existing,0.8785,92.24,0.82,0.9,0.015,-6.7005,waiting,0.0,2027-03-01,7929930
+2026-12-28 13:10 UTC,"DOJ criminally charges NVIDIA by December 31, 2027?",existing,0.8044,100.0,0.77,0.8,0.0,-5.2501,waiting,0.0,2028-01-01,7988099
+2026-12-28 13:10 UTC,Will Anthropic (ANT) hit (HIGH) $300 before 2028?,existing,0.76,100.0,0.67,0.75,-0.035,-13.0421,waiting,0.0,2028-01-01,7991319
+2026-12-28 13:10 UTC,Will Anthropic (ANT) hit (LOW) $60 before 2028?,existing,0.87,60.9,0.84,0.86,-0.005,-2.4959,waiting,0.0,2028-01-01,7991328
+2026-12-28 13:10 UTC,"Will the US nationalize AI compute by December 31, 2027?",existing,0.86,100.0,0.84,0.86,-0.005,-3.0256,waiting,0.0,2028-01-01,7994637
+2026-12-28 13:10 UTC,"Will the US nationalize AI compute by December 31, 2028?",existing,0.81,100.0,0.79,0.81,0.0,-3.4191,waiting,0.0,2029-01-01,7994638
+2026-12-28 13:10 UTC,Will GBP/USD hit 1.38 (High) before 2028?,existing,0.85,100.0,0.82,0.85,0.0,-4.2794,waiting,0.0,2028-01-01,7994984
+2026-12-28 13:10 UTC,Will USD/KRW hit 1475 (High) before 2028?,existing,0.76,100.0,0.73,0.76,0.0,-5.1474,waiting,0.0,2028-01-01,7994993
+2026-12-28 13:10 UTC,Will EUR/USD hit 0.98 (Low) before 2028?,existing,0.77,100.0,0.75,0.77,0.0,-3.7474,waiting,0.0,2028-01-01,7995008
+2026-12-28 13:10 UTC,"Will JetBlue file for bankruptcy by December 31, 2027?",existing,0.82,100.0,0.79,0.82,0.0,-4.5585,waiting,0.0,2028-01-01,7995618
+2026-12-28 13:10 UTC,Will Anthropic be the world's largest company before 2028?,existing,0.87,100.0,0.86,0.87,0.0,-1.7994,waiting,0.0,2028-01-01,7998011
+2026-12-28 13:10 UTC,McEntee's Republican nomination odds hit 15% by March 31?,existing,0.89,100.0,0.87,0.89,0.005,-2.7972,waiting,0.0,2027-04-01,8000361
+2026-12-28 13:10 UTC,"Rahul Gandhi arrested by June 30, 2027?",existing,0.78,35.88,0.63,0.83,-0.03,-7.2947,waiting,0.0,2027-07-01,8014132

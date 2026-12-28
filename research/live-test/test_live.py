@@ -2,7 +2,7 @@ import json, time, numpy as np, pytest, live
 
 NOW = 1_800_000_000.
 def market(**k):
-    d = dict(m=1, question="Will A win?", slug="a", outcomes='["Yes", "No"]', c0=NOW - 5 * live.DAY, e0=NOW + 60 * live.DAY, bid=.38, ask=.40, open=True, volume=10., token="T", event_id="9", event="ev")
+    d = dict(m=1, neg=True, question="Will A win?", slug="a", outcomes='["Yes", "No"]', c0=NOW - 5 * live.DAY, e0=NOW + 60 * live.DAY, bid=.38, ask=.40, open=True, volume=10., token="T", event_id="9", event="ev")
     return d | k
 
 
@@ -84,3 +84,23 @@ def test_a_rehearsal_never_touches_the_real_record(monkeypatch, tmp_path):
     monkeypatch.setattr(live, "DB", tmp_path / "rehearsal.db")
     live.database().close()
     assert (tmp_path / "rehearsal.db").exists()
+
+
+def test_side_count_sells_once_at_85_and_leaves_the_real_record_alone(monkeypatch, tmp_path):
+    bid = ["0.84"]
+    def fake(method, url, **k):
+        if url.endswith("/books"):
+            return [dict(asset_id=q["token_id"], bids=[dict(price=bid[0], size="30"), dict(price="0.80", size="999")], asks=[dict(price="0.90", size="5")]) for q in k["json"]]
+        return dict(markets=[])
+    monkeypatch.setattr(live, "ask", fake)
+    db = live.database(tmp_path / "x.db")
+    db.execute("insert into bets(m,question,event_id,token,bought,ends,price,spent,shares,bid0,ask0,learner,bid,ask) values(1,'q','9','T',?,?,.6,60,100,.58,.6,1,.58,.6)", (NOW, NOW + 1e6))
+    live.refresh(db, NOW + 600)
+    assert not db.execute("select * from early").fetchall() and "no bet" in live.early_words(db, live.score(db))
+    bid[0] = "0.85"; live.refresh(db, NOW + 1200)
+    bid[0] = "0.95"; live.refresh(db, NOW + 1800)
+    assert db.execute("select m,ts,price,shares from early").fetchall() == [(1, NOW + 1200, .85, 30.)]          # only 30 shares had a buyer near the best price
+    b = live.score(db)
+    assert b.status[0] == "waiting" and b.spent[0] == 60 and b.shares[0] == 100
+    want = 30 * (.85 - .05 * .85 * .15) + 70 * .95 - 60 - 100 * .05 * .6 * .4
+    assert f"${want:+,.0f}." in live.early_words(db, b)

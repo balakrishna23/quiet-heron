@@ -1,6 +1,6 @@
 # The whole picture
 
-Written 27 December 2026. Read this first: how Polymarket works, how our work fits together, where everything is, and what the evidence says.
+Written 27 December 2026, updated 28 December. Read this first: how Polymarket works, how our work fits together, where everything is, and what the evidence says.
 
 ## 1. How a bet works on Polymarket
 
@@ -19,16 +19,24 @@ Sources: [order lifecycle](https://docs.polymarket.com/concepts/order-lifecycle.
 
 ## 2. What runs on this PC
 
+**Nothing right now.** All four tasks were switched off on 28 December 2026, about 22:00. Their records are kept. The table shows what each one does when switched on.
+
+When they stopped, the main rule had 284 open bets and the deadline bot 419, none finished. The first are due on 27 and 30 January 2027. The 15-minute coin bots were losing about 21–43¢ per dollar, while the coin toss lost about 1¢.
+
+To switch them back on, in PowerShell: `Get-ScheduledTask Polymarket* | Enable-ScheduledTask | Start-ScheduledTask`. Open bets can still be marked later. Bets that would have been found during the pause are missed, and so are price moves.
+
 All of it uses pretend money and public prices. No wallet, login or order code.
 
 | Windows task | When | What it does | See it |
 |---|---|---|---|
-| `PolymarketLiveDummyBets` | Every 10 minutes | **Main rule** on live prices, plus the fast learner | `research/live-test/live.html` |
+| `PolymarketLiveDummyBets` | Every 10 minutes | **Main rule** on live prices, the deadline bot, a "sell at 85¢" side count and the fast learner | `research/live-test/live.html` |
 | `PolymarketPracticeTracker` | Daily, 18:45 | Main rule on the public record; marks answers; the learner studies them | `research/slow-market-test/tracker/report.md` |
 | `PolymarketFastDummyBets` | Always on | Three 15-minute coin bots | `research/fast-test/fast.html` |
 | `PolymarketStreamDummyBets` | Always on | The Fast bot, with live price streams | `research/fast-test/stream.html` |
 
 **The main rule:** in a question with several possible answers, buy "No" at 50–75¢, when the market is at least 1 day old and has more than 30 days left. Hold to the end.
+
+**The deadline bot (since 28 December):** on "Will X happen by [date]?" with more than 30 days left, buy "No" at 75–90¢. It has its own record and verdict: [plan](../research/live-test/PLAN-DEADLINE.md).
 
 ## 3. Where everything is
 
@@ -55,6 +63,8 @@ All of it uses pretend money and public prices. No wallet, login or order code.
 | **Makers beat takers** | Our two waiting-offer tests failed: small slow offers were filled mostly when wrong | True on average, on both Polymarket and Kalshi ([Becker](https://jbecker.dev/research/prediction-market-microstructure)) |
 
 These studies partly use the same public trades as we do, so they support our result but are not fully separate proof.
+
+**What our main rule really earns.** Counted by the money that was really on sale, it made **+3.2% ± 3.3** per dollar over both periods. Fills under $50, in quiet markets, made +8.3% ± 4.2. Fills of $50–100, like our live bets, made +1.7% ± 3.5. Part of the higher figures above came from odd cheap trades nobody could have copied ([details](../research/sell-early-test/README.md)).
 
 **Where our rule's past profit came from** (looked at after the test, so for understanding only):
 - It was above zero in every group we checked: sports and not sports, new and old markets, every price band, in both periods.
@@ -89,6 +99,7 @@ Source: [Polymarket's change log](https://docs.polymarket.com/changelog/predicti
 
 ## 8. What we do not know
 
+- Whether the deadline bot's edge is real. It was the best of 54 tries and passed by a hair.
 - Whether the main rule works from now on. None of its live bets have finished.
 - Whether real orders would fill like our pretend ones.
 - Whether you may legally do this. India has blocked Polymarket; see [2-RESEARCH.md](2-RESEARCH.md).

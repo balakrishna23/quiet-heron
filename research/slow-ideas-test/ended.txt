@@ -1,0 +1,24 @@
+deadline, No 75-90c, over 30 days (95% margins)
+  older months, all finished                     1,911 bets, no answer  18% | real money  +1.6% +/-  4.2 | every bet equal  +2.0% +/- 4.3 | won 84.0% at 81.6c
+  older months, date has passed                  1,797 bets, no answer   0% | real money  +2.8% +/-  3.6 | every bet equal  +3.8% +/- 2.7 | won 85.5% at 81.6c
+  older months, date still ahead                   114 bets, no answer  79% | real money -21.6% +/- 15.2 | every bet equal -27.3% +/- 15.1 | won 60.5% at 82.0c
+  exam months (date has passed)                    511 bets, no answer   0% | real money  +6.9% +/-  5.3 | every bet equal  +7.2% +/- 4.6 | won 88.6% at 82.1c
+  both, date has passed                          2,308 bets, no answer   0% | real money  +3.6% +/-  3.2 | every bet equal  +4.6% +/- 2.5 | won 86.2% at 81.7c
+     bought 2024Q1                                  30 bets, no answer   0% | real money  +3.1% +/- 17.8 | every bet equal  -2.5% +/- 18.0 | won 80.0% at 81.0c
+     bought 2024Q2                                  35 bets, no answer   0% | real money +12.1% +/-  6.4 | every bet equal +13.3% +/- 7.0 | won 94.3% at 82.5c
+     bought 2024Q3                                  55 bets, no answer   0% | real money  -7.2% +/- 15.3 | every bet equal  -0.5% +/- 12.1 | won 81.8% at 81.4c
+     bought 2024Q4                                  54 bets, no answer   0% | real money +11.3% +/- 10.8 | every bet equal +10.9% +/- 9.7 | won 90.7% at 81.3c
+     bought 2025Q1                                 210 bets, no answer   0% | real money  +4.0% +/-  7.1 | every bet equal  +4.1% +/- 6.2 | won 86.7% at 82.4c
+     bought 2025Q2                                 144 bets, no answer   0% | real money  +8.1% +/-  7.9 | every bet equal  +8.6% +/- 7.2 | won 88.9% at 81.3c
+     bought 2025Q3                                 180 bets, no answer   0% | real money  -3.2% +/-  9.1 | every bet equal  -0.5% +/- 7.3 | won 81.7% at 81.4c
+     bought 2025Q4                                 349 bets, no answer   0% | real money  +3.3% +/-  8.5 | every bet equal  +2.9% +/- 7.6 | won 84.5% at 81.5c
+     bought 2026Q1                                 560 bets, no answer   0% | real money  +3.6% +/-  8.4 | every bet equal  +4.2% +/- 6.3 | won 85.9% at 81.7c
+     bought 2026Q2                                 329 bets, no answer   0% | real money  +1.0% +/-  6.8 | every bet equal  +4.8% +/- 4.8 | won 86.3% at 81.7c
+     bought 2026Q3                                 255 bets, no answer   0% | real money +11.5% +/-  6.4 | every bet equal +11.0% +/- 5.6 | won 91.8% at 82.1c
+     bought 2026Q4                                  50 bets, no answer   0% | real money  +6.1% +/- 15.0 | every bet equal  -4.6% +/- 16.0 | won 78.0% at 80.9c
+  both, without the 10 best events               2,187 bets, no answer   0% | real money  +2.5% +/-  3.6 | every bet equal  +3.7% +/- 2.6 | won 85.5% at 81.7c
+  both, filled $0-50                             1,086 bets, no answer   0% | real money  +6.4% +/-  3.5 | every bet equal  +5.8% +/- 3.7 | won 87.3% at 81.9c
+  both, filled $50-100                           1,222 bets, no answer   0% | real money  +3.2% +/-  3.8 | every bet equal  +3.5% +/- 3.7 | won 85.2% at 81.6c
+  both, 30-60 days left                          1,140 bets, no answer   0% | real money  +3.9% +/-  3.6 | every bet equal  +4.9% +/- 2.6 | won 86.3% at 81.6c
+  both, 60-120 days left                           738 bets, no answer   0% | real money  +4.3% +/-  4.8 | every bet equal  +4.5% +/- 5.1 | won 86.3% at 81.8c
+  both, 120-400 days left                          427 bets, no answer   0% | real money  +1.8% +/-  8.8 | every bet equal  +4.0% +/- 5.8 | won 85.7% at 81.6c

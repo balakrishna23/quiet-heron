@@ -1,0 +1,17 @@
+market-days that could be bought 1,502,020, markets 176,867
+PRACTICE: 8 of 8 versions had enough markets; reliably above zero 1, reliably below 2
+* favourite, politics, 60-75c, over 30 days                    +4.3% +/-   3.8  markets  1,278 events    695  also our main rule  55%  no result 2.3%
+* favourite, politics, 75-90c, over 30 days                    +1.9% +/-   2.0  markets  2,098 events    951  also our main rule   0%  no result 3.6%
+* favourite, sport, 60-75c, over 30 days                       +3.4% +/-   3.7  markets  1,100 events    501  also our main rule  58%  no result 3.9%
+* favourite, sport, 75-90c, over 30 days                       +0.3% +/-   2.0  markets  1,816 events    576  also our main rule   0%  no result 3.2%
+* favourite, politics, 75-90c, 7-30 days                       +0.2% +/-   3.4  markets    918 events    461  also our main rule   0%  no result 0.0%
+  favourite, politics, 60-75c, 7-30 days                       -0.7% +/-   6.3  markets    649 events    389  also our main rule   0%  no result 0.0%
+  favourite, other, 75-90c, over 30 days                       -1.5% +/-   1.2  markets  8,051 events  3,798  also our main rule   0%  no result 11.3%
+  favourite, other, 60-75c, over 30 days                       -3.7% +/-   2.6  markets  5,644 events  3,107  also our main rule  22%  no result 10.7%
+
+EXAM, 99.4% margins
+FAIL | favourite, politics, 60-75c, over 30 days | +10.2% +/- 4.3 (1,499 markets, 740 events) | halves -3.7 +11.0 | without main-rule bets -3.1% +/- 10.3 (211) | no result 0.6% | failed on: halves, newness
+FAIL | favourite, politics, 75-90c, over 30 days | +2.5% +/- 1.8 (3,129 markets, 846 events) | halves -0.8 +2.6 | without main-rule bets +2.5% +/- 1.3 (3,129) | no result 1.4% | failed on: halves
+FAIL | favourite, sport, 60-75c, over 30 days | +3.3% +/- 8.2 (558 markets, 249 events) | halves +0.4 +7.3 | without main-rule bets +0.2% +/- 7.8 (311) | no result 0.0% | failed on: margin, newness
+FAIL | favourite, sport, 75-90c, over 30 days | +2.9% +/- 3.8 (789 markets, 286 events) | halves +1.4 +4.9 | without main-rule bets +2.9% +/- 2.7 (789) | no result 0.0% | failed on: margin
+FAIL | favourite, politics, 75-90c, 7-30 days | +1.0% +/- 2.3 (2,208 markets, 890 events) | halves +2.5 +0.8 | without main-rule bets +1.0% +/- 1.6 (2,208) | no result 1.0% | failed on: margin, newness

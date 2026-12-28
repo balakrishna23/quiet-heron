@@ -2,7 +2,7 @@
 
 Set up on 27 December 2026.
 
-**Status: do not trade real money with this yet.** We tested many ideas on public data. All failed, including copying winning wallets, except one: buying "No" in slow markets. Its profit is small and uncertain, so it is being followed on paper first. See [research](research/README.md).
+**Status: do not trade real money with this yet.** We tested many ideas on public data. All failed, including copying winning wallets, except one: buying "No" in slow markets. Its profit is small and uncertain, so it was being followed on paper first. **All dummy bots were switched off on 28 December 2026, about 22:00;** no slow-market bet had finished, so there is no verdict yet. See [research](research/README.md).
 
 | Read | What it covers |
 |---|---|

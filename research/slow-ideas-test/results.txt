@@ -1,0 +1,58 @@
+market-days that could be bought 1,502,020, markets 176,867
+PRACTICE: 46 of 46 versions had enough markets; reliably above zero 9, reliably below 13
+* bounce, single yes/no, No, 20c+, over 30 days               +41.7% +/-  13.5  markets  1,190 events    912  also our main rule   0%  no result 7.8%
+  bounce, single yes/no, No, 10c+, over 30 days               +23.4% +/-   8.9  markets  2,869 events  1,794  also our main rule   0%  no result 9.5%
+* crowded, total 110c+, over 30 days                           +3.3% +/-   1.6  markets  3,150 events  1,136  also our main rule  27%  no result 5.3%
+* bounce, single yes/no, No, 10c+, up to 30 days              +12.4% +/-   6.3  markets  4,255 events  2,287  also our main rule   0%  no result 0.0%
+  bounce, single yes/no, No, 20c+, up to 30 days              +18.2% +/-  11.3  markets  1,908 events  1,262  also our main rule   0%  no result 0.0%
+  follow, single yes/no, No, 10c+, over 30 days                +9.5% +/-   6.7  markets  2,958 events  1,785  also our main rule   0%  no result 10.1%
+  deadline, No 25-50c, up to 30 days                          +14.7% +/-  11.1  markets    758 events    561  also our main rule   0%  no result 0.0%
+  bounce, one of several, No, 20c+, over 30 days              +11.2% +/-   8.8  markets    789 events    630  also our main rule  44%  no result 4.0%
+* deadline, No 25-50c, over 30 days                           +26.3% +/-  22.7  markets  1,152 events    769  also our main rule   0%  no result 10.0%
+* follow, single yes/no, No, 20c+, over 30 days                +7.0% +/-   7.3  markets  1,204 events    831  also our main rule   0%  no result 8.4%
+  bounce, one of several, No, 10c+, over 30 days               +3.6% +/-   4.1  markets  2,064 events  1,212  also our main rule  44%  no result 4.6%
+  runner-up, over 30 days                                      +1.8% +/-   2.1  markets  2,441 events  1,327  also our main rule  31%  no result 4.5%
+  crowded, total 125c+, over 30 days                           +2.1% +/-   2.6  markets  1,611 events    701  also our main rule  28%  no result 5.7%
+* runner-up, up to 30 days                                     +1.4% +/-   2.1  markets  4,085 events  2,948  also our main rule   0%  no result 0.0%
+  deadline, No 50-75c, up to 30 days                           +3.5% +/-   5.3  markets  1,242 events    872  also our main rule   0%  no result 0.0%
+  bounce, one of several, Yes, 20c+, over 30 days             +10.7% +/-  16.7  markets    553 events    455  also our main rule   0%  no result 4.2%
+  deadline, No 50-75c, over 30 days                            +6.6% +/-  10.6  markets  1,622 events  1,103  also our main rule   0%  no result 15.7%
+* deadline, No 75-90c, over 30 days                            +2.0% +/-   4.3  markets  1,911 events  1,362  also our main rule   0%  no result 18.3%
+* follow, single yes/no, No, 10c+, up to 30 days               +1.4% +/-   3.5  markets  4,421 events  2,383  also our main rule   0%  no result 0.0%
+  bounce, one of several, Yes, 10c+, over 30 days              +3.0% +/-   8.2  markets  1,437 events    937  also our main rule   0%  no result 3.4%
+  deadline, No 75-90c, up to 30 days                           +0.8% +/-   3.2  markets  1,759 events  1,237  also our main rule   0%  no result 0.0%
+  bounce, one of several, No, 10c+, up to 30 days              +0.4% +/-   2.5  markets  6,020 events  3,517  also our main rule   0%  no result 0.0%
+  follow, single yes/no, No, 20c+, up to 30 days               -1.3% +/-   4.1  markets  1,931 events  1,265  also our main rule   0%  no result 0.0%
+  bounce, one of several, No, 20c+, up to 30 days              -2.0% +/-   5.2  markets  2,274 events  1,861  also our main rule   0%  no result 0.0%
+  bounce, one of several, Yes, 20c+, up to 30 days             -5.8% +/-   9.4  markets  1,556 events  1,303  also our main rule   0%  no result 0.0%
+  follow, one of several, No, 20c+, up to 30 days              -2.9% +/-   3.9  markets  1,082 events    926  also our main rule   0%  no result 0.0%
+  crowded, total 110c+, up to 30 days                          -0.7% +/-   0.8  markets  9,817 events  3,054  also our main rule   0%  no result 0.0%
+  follow, one of several, No, 20c+, over 30 days               -6.2% +/-   6.9  markets    473 events    400  also our main rule  34%  no result 4.1%
+  follow, one of several, No, 10c+, up to 30 days              -2.0% +/-   2.2  markets  3,301 events  2,364  also our main rule   0%  no result 0.0%
+  crowded, total 125c+, up to 30 days                          -1.0% +/-   1.1  markets  5,519 events  1,897  also our main rule   0%  no result 0.0%
+  bounce, single yes/no, Yes, 20c+, up to 30 days              -7.9% +/-   8.6  markets  2,252 events  1,401  also our main rule   0%  no result 0.0%
+  leader, up to 30 days                                        -2.7% +/-   2.9  markets  3,777 events  3,258  also our main rule   0%  no result 0.0%
+  bounce, single yes/no, Yes, 10c+, over 30 days              -10.1% +/-  10.3  markets  3,092 events  1,953  also our main rule   0%  no result 10.4%
+  leader, over 30 days                                         -4.3% +/-   4.3  markets  1,920 events  1,445  also our main rule   0%  no result 3.7%
+  follow, one of several, No, 10c+, over 30 days               -5.0% +/-   3.6  markets  1,402 events    921  also our main rule  34%  no result 4.3%
+  bounce, single yes/no, Yes, 20c+, over 30 days              -15.9% +/-  11.4  markets  1,431 events  1,044  also our main rule   0%  no result 9.1%
+  bounce, one of several, Yes, 10c+, up to 30 days             -9.2% +/-   5.2  markets  3,964 events  2,826  also our main rule   0%  no result 0.0%
+  follow, one of several, Yes, 20c+, over 30 days             -14.8% +/-   7.2  markets    742 events    578  also our main rule   0%  no result 3.9%
+  follow, one of several, Yes, 20c+, up to 30 days             -8.3% +/-   4.0  markets  2,330 events  1,833  also our main rule   0%  no result 0.0%
+  bounce, single yes/no, Yes, 10c+, up to 30 days             -10.2% +/-   4.8  markets  4,816 events  2,543  also our main rule   0%  no result 0.1%
+  follow, single yes/no, Yes, 10c+, over 30 days              -19.5% +/-   8.2  markets  2,818 events  1,726  also our main rule   0%  no result 9.2%
+  follow, single yes/no, Yes, 20c+, over 30 days              -23.6% +/-   9.5  markets  1,253 events    888  also our main rule   0%  no result 6.6%
+  follow, one of several, Yes, 10c+, over 30 days             -14.2% +/-   5.2  markets  1,920 events  1,142  also our main rule   0%  no result 3.6%
+  follow, single yes/no, Yes, 20c+, up to 30 days             -17.9% +/-   6.1  markets  1,821 events  1,215  also our main rule   0%  no result 0.0%
+  follow, one of several, Yes, 10c+, up to 30 days             -9.1% +/-   3.1  markets  5,715 events  3,454  also our main rule   0%  no result 0.0%
+  follow, single yes/no, Yes, 10c+, up to 30 days             -18.5% +/-   4.6  markets  4,237 events  2,299  also our main rule   0%  no result 0.0%
+
+EXAM, 99.4% margins
+FAIL | bounce, single yes/no, No, 20c+, over 30 days | +33.5% +/- 43.1 (199 markets, 145 events) | halves +6.3 +67.8 | without main-rule bets +33.5% +/- 30.7 (199) | no result 0.0% | failed on: margin
+FAIL | crowded, total 110c+, over 30 days | +5.3% +/- 3.3 (1,916 markets, 783 events) | halves +6.1 +5.1 | without main-rule bets +2.2% +/- 3.1 (1,371) | no result 1.4% | failed on: newness
+FAIL | bounce, single yes/no, No, 10c+, up to 30 days | +8.0% +/- 8.5 (2,868 markets, 1,447 events) | halves +8.5 +7.5 | without main-rule bets +8.0% +/- 6.1 (2,868) | no result 0.1% | failed on: margin
+PASS | deadline, No 25-50c, over 30 days | +32.0% +/- 27.4 (340 markets, 237 events) | halves +36.2 +27.4 | without main-rule bets +32.0% +/- 19.5 (340) | no result 0.3% | failed on: -
+PASS | follow, single yes/no, No, 20c+, over 30 days | +19.6% +/- 15.1 (301 markets, 208 events) | halves +16.0 +23.1 | without main-rule bets +19.6% +/- 10.8 (301) | no result 0.7% | failed on: -
+PASS | runner-up, up to 30 days | +3.2% +/- 2.9 (2,957 markets, 2,148 events) | halves +2.4 +3.6 | without main-rule bets +3.2% +/- 2.1 (2,957) | no result 0.2% | failed on: -
+PASS | deadline, No 75-90c, over 30 days | +7.2% +/- 6.4 (511 markets, 320 events) | halves +8.0 +5.7 | without main-rule bets +7.2% +/- 4.6 (511) | no result 0.2% | failed on: -
+FAIL | follow, single yes/no, No, 10c+, up to 30 days | +0.4% +/- 5.2 (3,785 markets, 1,714 events) | halves -0.4 +1.1 | without main-rule bets +0.4% +/- 3.7 (3,785) | no result 0.1% | failed on: margin, halves, newness

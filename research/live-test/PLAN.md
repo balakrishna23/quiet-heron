@@ -33,3 +33,13 @@ Answers take weeks, so a second kind of learning uses price moves, which arrive 
 - It marks each guess when the time comes. Score: the average move of its best fifth of guesses minus its worst fifth, with a 95% margin.
 - **It places no bets.** It earns a dummy bot of its own only if the 24-hour score is above its margin after at least 14 days, and larger than the cost of buying and selling. Looking every day means a lucky day will come sooner or later, so earlier good days do not count.
 - Small moves are not profit: the gap between buyers and sellers is often larger than a day's move.
+
+## Two additions (28 December 2026, before any bet had finished)
+
+They only count the same bets in another way. The rule, its bets and its verdict do not change.
+
+**Side count: sell at 85¢.** In the [selling test](../sell-early-test/README.md), selling once "No" fetches 85¢ was the only early exit that passed its exam in real money (+9.3% ± 4.5 per dollar, against +7.4% for holding). In the older months it made no difference. So the live bot also notes what selling would have brought: at the first check where the best buyer pays 85¢ or more, it "sells" to the buyers within 1¢ of that price and pays the fee. Verdict with the main one, after 300 finished bets. Pass: more profit per dollar for each 30 days tied up than holding, by more than the 95% margin (whole events redrawn at random).
+
+**Finished early is not typical.** Some answers are known long before the planned end, and those may lean one way. The verdict stays as written (300 finished bets), but the same score over only the bets whose planned end has passed will be shown beside it. If the two disagree, we trust the second.
+
+**Prediction: quiet markets do better.** In the past data the rule earned +8.3% ± 4.2 per dollar where little was for sale (fills under $50) and only +1.7% ± 3.5 where our $100 order was mostly filled, which is what our live bets look like. So we predict that live bets in the quieter half of markets (by money traded before we bought) will earn more per dollar than those in the busier half. It is checked once, with the main verdict.

@@ -1,0 +1,16 @@
+
+deadline, No 25-50c, over 30 days
+  practice tactic  +26.3% +/- 22.7 (1,152) | plain No, same prices  +16.8% +/-  7.6 ( 1,824) | without 10 best events  +18.2% | one per event  +32.9% +/- 22.9
+  exam     tactic  +32.0% +/- 19.5 (  340) | plain No, same prices  +26.8% +/- 22.8 (   466) | without 10 best events  +14.1% | one per event  +30.7% +/- 20.3
+
+follow, single yes/no, No, 20c+, over 30 days
+  practice tactic   +7.0% +/-  7.3 (1,204) | plain No, same prices   +5.0% +/-  4.7 ( 6,556) | without 10 best events   +2.8% | one per event   +9.8% +/- 8.4
+  exam     tactic  +19.6% +/- 10.8 (  301) | plain No, same prices  +10.7% +/-  8.0 ( 2,039) | without 10 best events  +11.7% | one per event  +20.2% +/- 13.5
+
+runner-up, up to 30 days
+  practice tactic   +1.4% +/-  2.1 (4,085) | plain No, same prices   -0.5% +/-  0.6 (27,482) | without 10 best events   +0.7% | one per event   +1.2% +/- 2.8
+  exam     tactic   +3.2% +/-  2.1 (2,957) | plain No, same prices   +0.3% +/-  0.6 (30,283) | without 10 best events   +2.3% | one per event   +4.7% +/- 2.8
+
+deadline, No 75-90c, over 30 days
+  practice tactic   +2.0% +/-  4.3 (1,911) | plain No, same prices   +2.6% +/-  2.5 ( 2,491) | without 10 best events   +0.7% | one per event   +3.2% +/- 3.3
+  exam     tactic   +7.2% +/-  4.6 (  511) | plain No, same prices   +2.4% +/-  4.1 (   487) | without 10 best events   +5.3% | one per event   +6.9% +/- 5.4

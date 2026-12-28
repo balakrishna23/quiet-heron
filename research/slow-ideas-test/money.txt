@@ -1,0 +1,41 @@
+blocks 1338, purchases 2,301,218
+
+deadline, No 25-50c, over 30 days | exam: 340 signals
+   $ 20 orders: some fill 100%, average $ 10.90, spent $    3,707, +9.6% +/- 27.6 per dollar
+   $100 orders: some fill 100%, average $ 30.05, spent $   10,217, +1.9% +/- 31.3 per dollar  <-- FAIL
+   $500 orders: some fill 100%, average $ 80.50, spent $   27,369, -2.2% +/- 41.7 per dollar
+
+deadline, No 25-50c, over 30 days | practice: 1,152 signals
+   $ 20 orders: some fill 100%, average $ 13.78, spent $   15,872, +22.5% +/- 24.2 per dollar
+   $100 orders: some fill 100%, average $ 46.66, spent $   53,752, +20.6% +/- 23.8 per dollar
+   $500 orders: some fill 100%, average $124.27, spent $  143,157, +15.9% +/- 27.1 per dollar
+
+follow, single yes/no, No, 20c+, over 30 days | exam: 301 signals
+   $ 20 orders: some fill 100%, average $ 13.32, spent $    4,009, +9.6% +/- 12.7 per dollar
+   $100 orders: some fill 100%, average $ 39.89, spent $   12,006, +6.7% +/- 13.9 per dollar  <-- FAIL
+   $500 orders: some fill 100%, average $103.74, spent $   31,226, +4.9% +/- 20.2 per dollar
+
+follow, single yes/no, No, 20c+, over 30 days | practice: 1,204 signals
+   $ 20 orders: some fill 100%, average $ 14.91, spent $   17,956, +2.8% +/- 7.8 per dollar
+   $100 orders: some fill 100%, average $ 53.13, spent $   63,966, +1.1% +/- 9.1 per dollar
+   $500 orders: some fill 100%, average $154.84, spent $  186,431, +3.1% +/- 10.4 per dollar
+
+runner-up, up to 30 days | exam: 2,957 signals
+   $ 20 orders: some fill 100%, average $ 14.50, spent $   42,866, -0.6% +/- 2.9 per dollar
+   $100 orders: some fill 100%, average $ 43.39, spent $  128,316, -3.1% +/- 3.5 per dollar  <-- FAIL
+   $500 orders: some fill 100%, average $ 98.57, spent $  291,474, -6.0% +/- 5.9 per dollar
+
+runner-up, up to 30 days | practice: 4,085 signals
+   $ 20 orders: some fill 100%, average $ 16.34, spent $   66,733, -1.5% +/- 2.8 per dollar
+   $100 orders: some fill 100%, average $ 61.93, spent $  252,983, -3.7% +/- 3.1 per dollar
+   $500 orders: some fill 100%, average $180.25, spent $  736,326, -6.3% +/- 3.6 per dollar
+
+deadline, No 75-90c, over 30 days | exam: 511 signals
+   $ 20 orders: some fill 100%, average $ 15.10, spent $    7,716, +6.0% +/- 6.3 per dollar
+   $100 orders: some fill 100%, average $ 50.15, spent $   25,627, +6.9% +/- 6.8 per dollar  <-- PASS
+   $500 orders: some fill 100%, average $142.26, spent $   72,693, +5.1% +/- 9.2 per dollar
+
+deadline, No 75-90c, over 30 days | practice: 1,911 signals
+   $ 20 orders: some fill 100%, average $ 15.74, spent $   30,083, +2.3% +/- 4.9 per dollar
+   $100 orders: some fill 100%, average $ 58.31, spent $  111,426, +1.6% +/- 5.4 per dollar
+   $500 orders: some fill 100%, average $170.12, spent $  325,101, +0.9% +/- 6.6 per dollar

@@ -1,7 +1,7 @@
 """Live dummy bets. See PLAN.md. Reads public prices only: there is no login, wallet or order code here.
    python live.py          one round (Windows runs this every 10 minutes)
    python live.py --scan   also look for new bets, even if the last look was under an hour ago"""
-import concurrent.futures as cf, datetime as dt, html, json, os, pathlib, sqlite3, sys, time, traceback
+import concurrent.futures as cf, datetime as dt, html, json, os, pathlib, re, sqlite3, sys, time, traceback
 import numpy as np, pandas as pd, requests
 HERE = pathlib.Path(__file__).parent
 sys.path[:0] = [str(HERE.parent / "learning-test"), str(HERE.parent / "slow-market-test"), str(HERE.parents[1] / "telegram")]
@@ -12,11 +12,12 @@ DB = pathlib.Path(os.environ["LOCALAPPDATA"]) / "polymarket-tracker" / "live.db"
 MODELS = HERE.parent / "slow-market-test" / "tracker" / "models.json"
 DAY, NEW_FROM = 86400, pd.Timestamp("2026-12-24", tz="UTC").timestamp()
 STAKE, SLIP, MAX_GAP = 100., .01, .05
+EARLY = .85                                                  # side count only: sell once "No" fetches this much
 web = requests.Session()
 
 
 def ask(method, url, **k):
-    for a in range(4):
+    for a in range(6):                                       # about 30 seconds of patience in all
         try:
             r = web.request(method, url, timeout=30, **k)
             if r.status_code == 429 or r.status_code >= 500:
@@ -24,7 +25,7 @@ def ask(method, url, **k):
             r.raise_for_status()
             return r.json()
         except (requests.ConnectionError, requests.Timeout, requests.HTTPError) as e:
-            if a == 3 or (getattr(e, "response", None) is not None and e.response.status_code < 500):
+            if a == 5 or (getattr(e, "response", None) is not None and e.response.status_code < 500):
                 raise
             time.sleep(2 * (a + 1))
 
@@ -42,7 +43,7 @@ def pages(lo, hi):
         if cur:
             p["after_cursor"] = cur
         j = ask("GET", GAMMA + "/markets/keyset", params=p)
-        out += [slim(m) for m in j["markets"] if m.get("negRisk")]
+        out += [slim(m) for m in j["markets"]]
         cur = j.get("next_cursor")
         if not cur or not j["markets"]:
             return out
@@ -50,13 +51,13 @@ def pages(lo, hi):
 
 def slim(m):
     t, e = json.loads(m.get("clobTokenIds") or "[]"), (m.get("events") or [{}])[0]
-    return dict(m=int(m["id"]), question=m["question"], slug=m.get("slug") or "", outcomes=m.get("outcomes"), c0=when(m.get("createdAt")), e0=when(m.get("endDate")),
+    return dict(m=int(m["id"]), neg=bool(m.get("negRisk")), question=m["question"], slug=m.get("slug") or "", outcomes=m.get("outcomes"), c0=when(m.get("createdAt")), e0=when(m.get("endDate")),
                 bid=m.get("bestBid"), ask=m.get("bestAsk"), open=bool(m.get("acceptingOrders")), volume=float(m.get("volumeNum") or 0),
                 token=t[1] if len(t) == 2 else None, event_id=str(e.get("id", "")), event=e.get("slug", ""))
 
 
 def scan(now):
-    """All open one-of-several markets with more than 30 days left, read in four date slices at once."""
+    """All open markets with more than 30 days left, read in four date slices at once. neg: one answer of several."""
     iso = lambda d: time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now + d * DAY))
     cuts = [iso(30), iso(90), iso(200), iso(400), None]
     with cf.ThreadPoolExecutor(4) as ex:
@@ -64,12 +65,12 @@ def scan(now):
     return list({m["m"]: m for m in got}.values())
 
 
-def fits(m, now):
+def fits(m, now, low=.50, high=.75):
     if not (m["open"] and m["token"] and m["outcomes"] and json.loads(m["outcomes"]) == ["Yes", "No"] and m["volume"] > 0) or m["bid"] is None:
         return False
     if "updown" in m["slug"].lower() or "up-or-down" in m["slug"].lower():
         return False
-    return now - m["c0"] >= DAY and m["e0"] - m["c0"] >= 3 * DAY and m["e0"] - now > 30 * DAY and .49 <= 1 - m["bid"] < .76
+    return now - m["c0"] >= DAY and m["e0"] - m["c0"] >= 3 * DAY and m["e0"] - now > 30 * DAY and low - .01 <= 1 - m["bid"] < high + .01
 
 
 def books(tokens):
@@ -81,13 +82,13 @@ def books(tokens):
     return out
 
 
-def buy(book):
+def buy(book, low=.50, high=.75):
     """What a $100 order would really get now: (average price, dollars, shares, best bid, best ask), or None."""
     bids, asks = book
     if not bids or not asks:
         return None
     best = asks[0][0]
-    if not .50 - 1e-9 <= best < .75 - 1e-9 or best - bids[0][0] > MAX_GAP + 1e-9:
+    if not low - 1e-9 <= best < high - 1e-9 or best - bids[0][0] > MAX_GAP + 1e-9:
         return None
     left, shares = STAKE, 0.
     for p, s in asks:
@@ -106,6 +107,7 @@ def database(path=None):
       price real, spent real, shares real, bid0 real, ask0 real, chance real, model text, learner integer, bid real, ask real, seen real,
       answer real default -1, answered real, corrected integer default 0);
     create table if not exists prices(m integer, ts real, bid real, ask real);
+    create table if not exists early(m integer primary key, ts real, price real, shares real);
     create table if not exists state(k text primary key, v real);""" + watch.SQL)
     return db
 
@@ -145,18 +147,32 @@ def settled_between(x):
     return a[0] if len(a) == 2 and abs(sum(a) - 1) < .002 else -1.
 
 
+def sell(bids, shares):
+    """What selling these shares would really bring now: (average price, shares sold), at most 1 cent below the best offer."""
+    got, sold = 0., 0.
+    for p, s in bids:
+        if p < bids[0][0] - SLIP - 1e-9 or shares - sold <= 1e-9:
+            break
+        take = min(s, shares - sold)
+        got, sold = got + take * p, sold + take
+    return got / sold, sold
+
+
 def refresh(db, now):
     """New prices for open bets, and answers. Answers from the last 30 days are read again, in case one is corrected."""
     rows = db.execute("select m,token,answer from bets where answer<0 or answered>?", (now - 30 * DAY,)).fetchall()
     if not rows:
         return
     waiting = {t: m for m, t, a in rows if a < 0}
+    keep = dict(db.execute("select m,shares from bets where m not in (select m from early)"))
     for t, bk in books(list(waiting)).items():
         m = waiting[t]
         b, a = bk[0][0][0] if bk[0] else None, bk[1][0][0] if bk[1] else None
         if b is not None and a is not None:
             db.execute("update bets set bid=?,ask=?,seen=? where m=?", (b, a, now, m))
             db.execute("insert into prices values(?,?,?,?)", (m, now, b, a))
+            if b >= EARLY - 1e-9 and m in keep:
+                db.execute("insert into early values(?,?,?,?)", (m, now, *sell(bk[0], keep[m])))
     old = {m: a for m, _, a in rows}
     ids = list(old)
     for i in range(0, len(ids), 100):
@@ -199,6 +215,16 @@ def summary(b):
     return pd.DataFrame(out)
 
 
+def early_words(db, b):
+    """The side count: the same bets, but sold at 85 cents. Shares that found no buyer are held like the rest."""
+    x = b.merge(pd.read_sql("select m, ts as sold_at, price as sold_for, shares as sold from early", db), on="m")
+    if not len(x):
+        return "Side count, selling at 85¢: no bet has reached 85¢ yet."
+    rest = np.where(x.answer < 0, x.bid, 1 - x.answer)
+    early = x.sold * (x.sold_for - .05 * x.sold_for * (1 - x.sold_for)) + (x.shares - x.sold) * rest - x.spent - x.fee
+    return f"Side count, selling at 85¢: {len(x)} bets sold, profit ${early.sum():+,.0f}. The same bets if held: ${x.if_sold.sum():+,.0f} so far."
+
+
 def save(path, text):
     """Reports are copies; the record itself is the database. A file open in Excel must not stop the bot."""
     try:
@@ -219,13 +245,15 @@ def report(db, now, note):
     save(HERE / "live-bets.csv", "\ufeff" + x[["bought", "question", "grp", "price", "spent", "chance", "model", "learning", "bid", "ask", "move", "if_sold", "status", "profit", "ends", "answered", "corrected", "m"]].round(4).to_csv(index=False, lineterminator="\n"))
     n = int((b.answer >= 0).sum())
     e = html.escape
+    side = DB.with_name("deadline.txt")
+    side = side.read_text(encoding="utf-8") if side.exists() else ""
     row = lambda c, tag="td": "<tr>" + "".join(f"<{tag}>{v}</{tag}>" for v in c) + "</tr>"
     head = row([""] + list(t.columns), "th") + "".join(row([k] + [e(v) for v in r]) for k, r in zip(t.index, t.to_numpy()))
     lines = "".join(row([f'<a href="https://polymarket.com/event/{e(r.event)}">{e(r.question)}</a>', f"{100 * r.price:.1f}¢", f"${r.spent:.0f}", f"{100 * r.chance:.0f}% {r.learning}",
                          f"{100 * r['mid']:.1f}¢" if r.answer < 0 else "-", f"{100 * r['move']:+.1f}¢", r.status, f"${r.if_sold:+.2f}", r.bought, r.ends[:11]]) for _, r in x.sort_values("bought", ascending=False).iterrows())
     save(HERE / "live.html", f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="refresh" content="60"><meta name="viewport" content="width=device-width"><title>Live dummy bets</title>
 <style>body{{font:16px/1.5 system-ui,sans-serif;max-width:1200px;margin:2rem auto;padding:0 1rem;color:#1b1f24;background:#fff}}table{{border-collapse:collapse;margin:1rem 0 2rem;font-variant-numeric:tabular-nums}}th,td{{text-align:left;padding:.4rem .9rem .4rem 0;border-bottom:1px solid #d8dde3;vertical-align:top}}th{{font-weight:600}}.wide{{overflow-x:auto}}a{{color:#0b57a4}}@media(prefers-color-scheme:dark){{body{{color:#e6e9ed;background:#15181c}}th,td{{border-color:#363c44}}a{{color:#8ab8ee}}}}</style>
-<h1>Live dummy bets</h1><p>No real money. Last check: {clock}. {e(note)}</p><p><strong>Verdict: {'ready to judge' if n >= 300 else f'too early ({n} of 300 finished bets)'}.</strong> Price moves are only a hint until bets finish.</p>
+<h1>Live dummy bets</h1><p>No real money. Last check: {clock}. {e(note)}</p><p><strong>Verdict: {'ready to judge' if n >= 300 else f'too early ({n} of 300 finished bets)'}.</strong> Price moves are only a hint until bets finish.</p><p>{e(early_words(db, b))}</p><p>{e(side)}</p>
 <div class="wide"><table>{head}</table></div><h2>What the fast learner sees</h2><p>It guesses price moves for every market near our rule and marks itself. It places no bets.</p><ul>{lesson}</ul><h2>Every bet (always on "No")</h2><div class="wide"><table>{row(['Question', 'Paid', 'Amount', 'Learner: chance of No', 'Price now', 'Moved', 'Answer', 'Profit if sold now', 'Bought', 'Ends'], 'th')}{lines}</table></div></html>""")
     return t
 
@@ -261,7 +289,8 @@ def main():
     refresh(db, now)
     note = ""
     if "--scan" in sys.argv or not last or now - last[0] > 3500:
-        markets = scan(now)
+        everything = scan(now)
+        markets = [m for m in everything if m["neg"]]
         k = place(db, now, markets)
         try:                                                # the fast learner must never stop the bets
             seen = watch.record(db, markets, now)
@@ -270,6 +299,12 @@ def main():
             seen = 0
             with open(DB.with_name("live-log.txt"), "a", encoding="utf-8") as f:
                 f.write("FAILED fast learner\n" + traceback.format_exc())
+        try:                                                # nor may the deadline bot
+            import deadline
+            DB.with_name("deadline.txt").write_text(deadline.run(now, everything), encoding="utf-8")
+        except Exception:
+            with open(DB.with_name("live-log.txt"), "a", encoding="utf-8") as f:
+                f.write("FAILED deadline bot\n" + traceback.format_exc())
         db.execute("insert or replace into state values('scan',?)", (now,))
         db.commit()
         note = f"New bets this round: {k}. Markets watched: {seen}."
